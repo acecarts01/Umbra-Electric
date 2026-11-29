@@ -7,15 +7,15 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 ## Issue frequency
 
 - **72** posts: `no-tags-field`
-- **49** posts: `word-count`
-- **48** posts: `no-toc`
-- **48** posts: `keyword-not-in-any-h2-h3`
-- **48** posts: `no-related-products-block`
-- **48** posts: `outbound-links`
-- **48** posts: `no-youtube-link`
-- **48** posts: `image-count`
-- **44** posts: `keyword-not-in-faq`
-- **44** posts: `keyword-not-in-meta-description`
+- **44** posts: `word-count`
+- **43** posts: `no-toc`
+- **43** posts: `keyword-not-in-meta-description`
+- **43** posts: `keyword-not-in-any-h2-h3`
+- **43** posts: `no-related-products-block`
+- **43** posts: `outbound-links`
+- **43** posts: `no-youtube-link`
+- **43** posts: `image-count`
+- **39** posts: `keyword-not-in-faq`
 - **31** posts: `keyword-not-in-title`
 - **31** posts: `keyword-not-in-first-100-words`
 - **23** posts: `no-category-link`
@@ -125,66 +125,25 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### yeti-160e-c2-vs-c3 (544 words)
+### yeti-160e-c2-vs-c3 (1500 words)
 
-- no-toc
-- word-count-544
 - no-tags-field
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### santa-cruz-heckler-sl-vs-bullit (565 words)
+### santa-cruz-heckler-sl-vs-bullit (1500 words)
 
-- no-toc
-- word-count-565
 - no-tags-field
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### santa-cruz-heckler-sl-vs-specialized-turbo-levo-sl (539 words)
+### santa-cruz-heckler-sl-vs-specialized-turbo-levo-sl (1500 words)
 
-- no-toc
-- word-count-539
 - no-tags-field
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### pivot-shuttle-vs-yeti-160e (611 words)
+### pivot-shuttle-vs-yeti-160e (1500 words)
 
-- no-toc
-- word-count-611
 - no-tags-field
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### cannondale-moterra-neo-vs-trek-rail (640 words)
+### cannondale-moterra-neo-vs-trek-rail (1500 words)
 
-- no-toc
-- word-count-640
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
 ### trek-rail-7-vs-powerfly-fs-9-9 (591 words)
 
