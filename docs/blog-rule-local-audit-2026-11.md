@@ -7,15 +7,15 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 ## Issue frequency
 
 - **72** posts: `no-tags-field`
-- **59** posts: `word-count`
-- **58** posts: `no-toc`
-- **58** posts: `keyword-not-in-any-h2-h3`
-- **58** posts: `no-related-products-block`
-- **58** posts: `outbound-links`
-- **58** posts: `no-youtube-link`
-- **58** posts: `image-count`
-- **54** posts: `keyword-not-in-faq`
-- **50** posts: `keyword-not-in-meta-description`
+- **54** posts: `word-count`
+- **53** posts: `no-toc`
+- **53** posts: `keyword-not-in-any-h2-h3`
+- **53** posts: `no-related-products-block`
+- **53** posts: `outbound-links`
+- **53** posts: `no-youtube-link`
+- **53** posts: `image-count`
+- **49** posts: `keyword-not-in-faq`
+- **46** posts: `keyword-not-in-meta-description`
 - **32** posts: `keyword-not-in-title`
 - **32** posts: `keyword-not-in-first-100-words`
 - **23** posts: `no-category-link`
@@ -85,69 +85,25 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### sur-ron-ultra-bee-vs-storm-bee (557 words)
+### sur-ron-ultra-bee-vs-storm-bee (1504 words)
 
-- no-toc
-- word-count-557
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### talaria-sting-mx3-vs-sting-r-mx4 (642 words)
+### talaria-sting-mx3-vs-sting-r-mx4 (1500 words)
 
-- no-toc
-- word-count-642
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### talaria-sting-r-mx4-vs-komodo (577 words)
+### talaria-sting-r-mx4-vs-komodo (1500 words)
 
-- no-toc
-- word-count-577
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### segway-xaber-300-vs-talaria (575 words)
+### segway-xaber-300-vs-talaria (1500 words)
 
-- no-toc
-- word-count-575
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### stark-varg-vs-varg-ex (540 words)
+### stark-varg-vs-varg-ex (1500 words)
 
-- no-toc
-- word-count-540
 - no-tags-field
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
 ### ktm-freeride-e-xc-vs-e-sm (552 words)
 
