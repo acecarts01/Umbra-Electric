@@ -7,19 +7,19 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 ## Issue frequency
 
 - **72** posts: `no-tags-field`
-- **54** posts: `word-count`
-- **53** posts: `no-toc`
-- **53** posts: `keyword-not-in-any-h2-h3`
-- **53** posts: `no-related-products-block`
-- **53** posts: `outbound-links`
-- **53** posts: `no-youtube-link`
-- **53** posts: `image-count`
-- **49** posts: `keyword-not-in-faq`
-- **46** posts: `keyword-not-in-meta-description`
-- **32** posts: `keyword-not-in-title`
-- **32** posts: `keyword-not-in-first-100-words`
+- **49** posts: `word-count`
+- **48** posts: `no-toc`
+- **48** posts: `keyword-not-in-any-h2-h3`
+- **48** posts: `no-related-products-block`
+- **48** posts: `outbound-links`
+- **48** posts: `no-youtube-link`
+- **48** posts: `image-count`
+- **44** posts: `keyword-not-in-faq`
+- **44** posts: `keyword-not-in-meta-description`
+- **31** posts: `keyword-not-in-title`
+- **31** posts: `keyword-not-in-first-100-words`
 - **23** posts: `no-category-link`
-- **13** posts: `product-links`
+- **12** posts: `product-links`
 - **3** posts: `primary-keyword-collides-with-product-or-category`
 
 ## Per-post detail
@@ -105,70 +105,25 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### ktm-freeride-e-xc-vs-e-sm (552 words)
+### ktm-freeride-e-xc-vs-e-sm (1500 words)
 
-- no-toc
-- word-count-552
 - no-tags-field
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### best-electric-dirt-bike-brands-compared (586 words)
+### best-electric-dirt-bike-brands-compared (1500 words)
 
-- no-toc
-- word-count-586
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- product-links-6
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### electric-dirt-bike-weight-rider-fit-guide (592 words)
+### electric-dirt-bike-weight-rider-fit-guide (1510 words)
 
-- no-toc
-- word-count-592
 - no-tags-field
-- keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### zero-xb-vs-xe (551 words)
+### zero-xb-vs-xe (1500 words)
 
-- no-toc
-- word-count-551
 - no-tags-field
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### zero-xe-vs-fx (599 words)
+### zero-xe-vs-fx (1500 words)
 
-- no-toc
-- word-count-599
 - no-tags-field
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
 ### yeti-160e-c2-vs-c3 (544 words)
 
