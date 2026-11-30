@@ -7,15 +7,15 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 ## Issue frequency
 
 - **72** posts: `no-tags-field`
-- **44** posts: `word-count`
-- **43** posts: `no-toc`
-- **43** posts: `keyword-not-in-meta-description`
-- **43** posts: `keyword-not-in-any-h2-h3`
-- **43** posts: `no-related-products-block`
-- **43** posts: `outbound-links`
-- **43** posts: `no-youtube-link`
-- **43** posts: `image-count`
-- **39** posts: `keyword-not-in-faq`
+- **39** posts: `word-count`
+- **38** posts: `no-toc`
+- **38** posts: `keyword-not-in-meta-description`
+- **38** posts: `keyword-not-in-any-h2-h3`
+- **38** posts: `no-related-products-block`
+- **38** posts: `outbound-links`
+- **38** posts: `no-youtube-link`
+- **38** posts: `image-count`
+- **34** posts: `keyword-not-in-faq`
 - **31** posts: `keyword-not-in-title`
 - **31** posts: `keyword-not-in-first-100-words`
 - **23** posts: `no-category-link`
@@ -145,70 +145,25 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### trek-rail-7-vs-powerfly-fs-9-9 (591 words)
+### trek-rail-7-vs-powerfly-fs-9-9 (1500 words)
 
-- no-toc
-- word-count-591
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### carbon-vs-alloy-electric-mountain-bikes (608 words)
+### carbon-vs-alloy-electric-mountain-bikes (1542 words)
 
-- no-toc
-- word-count-608
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### specialized-turbo-creo-sl-comp-carbon-vs-expert-evo (552 words)
+### specialized-turbo-creo-sl-comp-carbon-vs-expert-evo (1500 words)
 
-- no-toc
-- word-count-552
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### rad-power-bikes-vs-aventon (560 words)
+### rad-power-bikes-vs-aventon (1534 words)
 
-- no-toc
-- word-count-560
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### serial-1-vs-trek-allant (547 words)
+### serial-1-vs-trek-allant (1533 words)
 
-- no-toc
-- word-count-547
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
 ### electric-commuter-vs-folding-ebike (549 words)
 
