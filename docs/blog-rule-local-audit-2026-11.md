@@ -7,20 +7,19 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 ## Issue frequency
 
 - **72** posts: `no-tags-field`
-- **24** posts: `word-count`
-- **23** posts: `no-toc`
-- **23** posts: `keyword-not-in-meta-description`
-- **23** posts: `keyword-not-in-any-h2-h3`
-- **23** posts: `no-related-products-block`
-- **23** posts: `outbound-links`
-- **23** posts: `no-youtube-link`
-- **23** posts: `image-count`
-- **21** posts: `keyword-not-in-faq`
-- **20** posts: `keyword-not-in-title`
-- **20** posts: `keyword-not-in-first-100-words`
-- **20** posts: `no-category-link`
+- **19** posts: `word-count`
+- **18** posts: `no-toc`
+- **18** posts: `keyword-not-in-meta-description`
+- **18** posts: `keyword-not-in-any-h2-h3`
+- **18** posts: `no-category-link`
+- **18** posts: `no-related-products-block`
+- **18** posts: `outbound-links`
+- **18** posts: `no-youtube-link`
+- **18** posts: `image-count`
+- **17** posts: `keyword-not-in-title`
+- **17** posts: `keyword-not-in-first-100-words`
+- **17** posts: `keyword-not-in-faq`
 - **3** posts: `primary-keyword-collides-with-product-or-category`
-- **1** posts: `product-links`
 
 ## Per-post detail
 
@@ -227,78 +226,25 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-kids-electric-bikes-under-1500 (346 words)
+### best-kids-electric-bikes-under-1500 (1504 words)
 
-- no-toc
-- word-count-346
 - no-tags-field
-- keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- product-links-5
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### best-electric-dirt-bikes-for-farm-ranch-trail-work (474 words)
+### best-electric-dirt-bikes-for-farm-ranch-trail-work (1509 words)
 
-- no-toc
-- word-count-474
 - no-tags-field
-- keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### stark-varg-vs-ktm-freeride-e-xc (454 words)
+### stark-varg-vs-ktm-freeride-e-xc (1513 words)
 
-- no-toc
-- word-count-454
 - no-tags-field
-- keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### electric-dirt-bike-battery-warranty-and-degradation-explained (426 words)
+### electric-dirt-bike-battery-warranty-and-degradation-explained (1512 words)
 
-- no-toc
-- word-count-426
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### electric-dirt-bike-resale-value-what-actually-holds-up (377 words)
+### electric-dirt-bike-resale-value-what-actually-holds-up (1500 words)
 
-- no-toc
-- word-count-377
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
 
 ### why-electric-dirt-bikes-are-quieter-and-why-that-matters (418 words)
 
