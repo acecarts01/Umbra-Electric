@@ -7,19 +7,19 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 ## Issue frequency
 
 - **72** posts: `no-tags-field`
-- **39** posts: `word-count`
-- **38** posts: `no-toc`
-- **38** posts: `keyword-not-in-meta-description`
-- **38** posts: `keyword-not-in-any-h2-h3`
-- **38** posts: `no-related-products-block`
-- **38** posts: `outbound-links`
-- **38** posts: `no-youtube-link`
-- **38** posts: `image-count`
-- **34** posts: `keyword-not-in-faq`
-- **31** posts: `keyword-not-in-title`
-- **31** posts: `keyword-not-in-first-100-words`
-- **23** posts: `no-category-link`
-- **12** posts: `product-links`
+- **34** posts: `word-count`
+- **33** posts: `no-toc`
+- **33** posts: `keyword-not-in-meta-description`
+- **33** posts: `keyword-not-in-any-h2-h3`
+- **33** posts: `no-related-products-block`
+- **33** posts: `outbound-links`
+- **33** posts: `no-youtube-link`
+- **33** posts: `image-count`
+- **30** posts: `keyword-not-in-faq`
+- **28** posts: `keyword-not-in-title`
+- **28** posts: `keyword-not-in-first-100-words`
+- **22** posts: `no-category-link`
+- **8** posts: `product-links`
 - **3** posts: `primary-keyword-collides-with-product-or-category`
 
 ## Per-post detail
@@ -165,80 +165,25 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### electric-commuter-vs-folding-ebike (549 words)
+### electric-commuter-vs-folding-ebike (1500 words)
 
-- no-toc
-- word-count-549
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### electric-fat-tire-bikes-for-snow-and-sand (546 words)
+### electric-fat-tire-bikes-for-snow-and-sand (1503 words)
 
-- no-toc
-- word-count-546
 - no-tags-field
-- keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- product-links-1
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### kids-electric-dirt-bike-buying-guide-by-age (664 words)
+### kids-electric-dirt-bike-buying-guide-by-age (1501 words)
 
-- no-toc
-- word-count-664
 - no-tags-field
-- keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- product-links-1
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### best-electric-dirt-bikes-under-5000 (426 words)
+### best-electric-dirt-bikes-under-5000 (1508 words)
 
-- no-toc
-- word-count-426
 - no-tags-field
-- keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- product-links-6
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### best-premium-electric-dirt-bikes-over-10000 (438 words)
+### best-premium-electric-dirt-bikes-over-10000 (1501 words)
 
-- no-toc
-- word-count-438
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-category-link
-- product-links-6
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
 
 ### best-electric-mountain-bikes-under-8000 (362 words)
 
