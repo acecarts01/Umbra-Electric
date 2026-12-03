@@ -7,19 +7,19 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 ## Issue frequency
 
 - **72** posts: `no-tags-field`
-- **34** posts: `word-count`
-- **33** posts: `no-toc`
-- **33** posts: `keyword-not-in-meta-description`
-- **33** posts: `keyword-not-in-any-h2-h3`
-- **33** posts: `no-related-products-block`
-- **33** posts: `outbound-links`
-- **33** posts: `no-youtube-link`
-- **33** posts: `image-count`
-- **30** posts: `keyword-not-in-faq`
-- **28** posts: `keyword-not-in-title`
-- **28** posts: `keyword-not-in-first-100-words`
+- **29** posts: `word-count`
+- **28** posts: `no-toc`
+- **28** posts: `keyword-not-in-meta-description`
+- **28** posts: `keyword-not-in-any-h2-h3`
+- **28** posts: `no-related-products-block`
+- **28** posts: `outbound-links`
+- **28** posts: `no-youtube-link`
+- **28** posts: `image-count`
+- **26** posts: `keyword-not-in-faq`
+- **24** posts: `keyword-not-in-title`
+- **24** posts: `keyword-not-in-first-100-words`
 - **22** posts: `no-category-link`
-- **8** posts: `product-links`
+- **4** posts: `product-links`
 - **3** posts: `primary-keyword-collides-with-product-or-category`
 
 ## Per-post detail
@@ -185,82 +185,26 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-electric-mountain-bikes-under-8000 (362 words)
+### best-electric-mountain-bikes-under-8000 (1500 words)
 
-- no-toc
-- word-count-362
 - no-tags-field
-- keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- product-links-6
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### best-electric-gravel-road-bikes-under-6000 (349 words)
+### best-electric-gravel-road-bikes-under-6000 (1500 words)
 
-- no-toc
-- word-count-349
 - no-tags-field
-- keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- product-links-6
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### best-electric-commuter-bikes-under-2000 (334 words)
+### best-electric-commuter-bikes-under-2000 (1510 words)
 
-- no-toc
-- word-count-334
 - no-tags-field
-- keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- product-links-5
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### best-step-through-electric-bikes-for-comfort (390 words)
+### best-step-through-electric-bikes-for-comfort (1500 words)
 
-- no-toc
-- word-count-390
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
 - primary-keyword-collides-with-product-or-category
 
-### best-fat-tire-electric-bikes-under-2000 (329 words)
+### best-fat-tire-electric-bikes-under-2000 (1500 words)
 
-- no-toc
-- word-count-329
 - no-tags-field
-- keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- product-links-5
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
 ### best-folding-electric-bikes-under-1500 (341 words)
 
