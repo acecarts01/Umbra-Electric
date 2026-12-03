@@ -7,20 +7,20 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 ## Issue frequency
 
 - **72** posts: `no-tags-field`
-- **29** posts: `word-count`
-- **28** posts: `no-toc`
-- **28** posts: `keyword-not-in-meta-description`
-- **28** posts: `keyword-not-in-any-h2-h3`
-- **28** posts: `no-related-products-block`
-- **28** posts: `outbound-links`
-- **28** posts: `no-youtube-link`
-- **28** posts: `image-count`
-- **26** posts: `keyword-not-in-faq`
-- **24** posts: `keyword-not-in-title`
-- **24** posts: `keyword-not-in-first-100-words`
-- **22** posts: `no-category-link`
-- **4** posts: `product-links`
+- **24** posts: `word-count`
+- **23** posts: `no-toc`
+- **23** posts: `keyword-not-in-meta-description`
+- **23** posts: `keyword-not-in-any-h2-h3`
+- **23** posts: `no-related-products-block`
+- **23** posts: `outbound-links`
+- **23** posts: `no-youtube-link`
+- **23** posts: `image-count`
+- **21** posts: `keyword-not-in-faq`
+- **20** posts: `keyword-not-in-title`
+- **20** posts: `keyword-not-in-first-100-words`
+- **20** posts: `no-category-link`
 - **3** posts: `primary-keyword-collides-with-product-or-category`
+- **1** posts: `product-links`
 
 ## Per-post detail
 
@@ -206,84 +206,26 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-folding-electric-bikes-under-1500 (341 words)
+### best-folding-electric-bikes-under-1500 (1528 words)
 
-- no-toc
-- word-count-341
 - no-tags-field
-- keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### best-sur-ron-talaria-alternatives-under-5000 (425 words)
+### best-sur-ron-talaria-alternatives-under-5000 (1530 words)
 
-- no-toc
-- word-count-425
 - no-tags-field
-- keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- product-links-6
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 - primary-keyword-collides-with-product-or-category
 
-### how-the-reservation-deposit-works (399 words)
+### how-the-reservation-deposit-works (1620 words)
 
-- no-toc
-- word-count-399
 - no-tags-field
-- keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- product-links-0
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### how-to-buy-an-electric-dirt-bike-online-ordering-guide (418 words)
+### how-to-buy-an-electric-dirt-bike-online-ordering-guide (1509 words)
 
-- no-toc
-- word-count-418
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-category-link
-- product-links-0
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### best-kids-electric-dirt-bikes-under-2000 (417 words)
+### best-kids-electric-dirt-bikes-under-2000 (1535 words)
 
-- no-toc
-- word-count-417
 - no-tags-field
-- keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
 ### best-kids-electric-bikes-under-1500 (346 words)
 
