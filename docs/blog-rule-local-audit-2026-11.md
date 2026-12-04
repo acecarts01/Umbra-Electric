@@ -8,17 +8,17 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 
 - **72** posts: `no-tags-field`
 - **16** posts: `keyword-not-in-title`
-- **14** posts: `word-count`
-- **13** posts: `no-toc`
-- **13** posts: `keyword-not-in-meta-description`
-- **13** posts: `keyword-not-in-first-100-words`
-- **13** posts: `keyword-not-in-any-h2-h3`
-- **13** posts: `no-category-link`
-- **13** posts: `no-related-products-block`
-- **13** posts: `outbound-links`
-- **13** posts: `no-youtube-link`
-- **13** posts: `image-count`
-- **13** posts: `keyword-not-in-faq`
+- **9** posts: `word-count`
+- **8** posts: `no-toc`
+- **8** posts: `keyword-not-in-meta-description`
+- **8** posts: `keyword-not-in-first-100-words`
+- **8** posts: `keyword-not-in-any-h2-h3`
+- **8** posts: `no-category-link`
+- **8** posts: `no-related-products-block`
+- **8** posts: `outbound-links`
+- **8** posts: `no-youtube-link`
+- **8** posts: `image-count`
+- **8** posts: `keyword-not-in-faq`
 - **3** posts: `primary-keyword-collides-with-product-or-category`
 
 ## Per-post detail
@@ -269,85 +269,30 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### ebike-theft-prevention-the-locks-that-actually-work (394 words)
+### ebike-theft-prevention-the-locks-that-actually-work (1500 words)
 
-- no-toc
-- word-count-394
 - no-tags-field
 - keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### night-riding-lighting-guide-for-electric-bikes (388 words)
+### night-riding-lighting-guide-for-electric-bikes (1510 words)
 
-- no-toc
-- word-count-388
 - no-tags-field
 - keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### battery-replacement-and-upgrade-guide-for-electric-bikes (358 words)
+### battery-replacement-and-upgrade-guide-for-electric-bikes (1515 words)
 
-- no-toc
-- word-count-358
 - no-tags-field
 - keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### off-grid-charging-how-to-charge-an-electric-bike-anywhere (344 words)
+### off-grid-charging-how-to-charge-an-electric-bike-anywhere (1503 words)
 
-- no-toc
-- word-count-344
 - no-tags-field
 - keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### riding-gear-by-season-what-changes-and-what-doesnt (328 words)
+### riding-gear-by-season-what-changes-and-what-doesnt (1500 words)
 
-- no-toc
-- word-count-328
 - no-tags-field
 - keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
 ### commuter-ebike-vs-electric-dirt-bike-which-one-actually-fits-you (358 words)
 
