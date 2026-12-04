@@ -8,18 +8,18 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 
 - **72** posts: `no-tags-field`
 - **16** posts: `keyword-not-in-title`
-- **9** posts: `word-count`
-- **8** posts: `no-toc`
-- **8** posts: `keyword-not-in-meta-description`
-- **8** posts: `keyword-not-in-first-100-words`
-- **8** posts: `keyword-not-in-any-h2-h3`
-- **8** posts: `no-category-link`
-- **8** posts: `no-related-products-block`
-- **8** posts: `outbound-links`
-- **8** posts: `no-youtube-link`
-- **8** posts: `image-count`
-- **8** posts: `keyword-not-in-faq`
+- **4** posts: `word-count`
 - **3** posts: `primary-keyword-collides-with-product-or-category`
+- **3** posts: `no-toc`
+- **3** posts: `keyword-not-in-meta-description`
+- **3** posts: `keyword-not-in-first-100-words`
+- **3** posts: `keyword-not-in-any-h2-h3`
+- **3** posts: `no-category-link`
+- **3** posts: `no-related-products-block`
+- **3** posts: `outbound-links`
+- **3** posts: `no-youtube-link`
+- **3** posts: `image-count`
+- **3** posts: `keyword-not-in-faq`
 
 ## Per-post detail
 
@@ -294,85 +294,30 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 - no-tags-field
 - keyword-not-in-title
 
-### commuter-ebike-vs-electric-dirt-bike-which-one-actually-fits-you (358 words)
+### commuter-ebike-vs-electric-dirt-bike-which-one-actually-fits-you (1516 words)
 
-- no-toc
-- word-count-358
 - no-tags-field
 - keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### youth-to-adult-crossover-bikes-when-your-kid-outgrows-the-starter-model (371 words)
+### youth-to-adult-crossover-bikes-when-your-kid-outgrows-the-starter-model (1503 words)
 
-- no-toc
-- word-count-371
 - no-tags-field
 - keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### gps-and-ride-tracking-for-electric-bikes-worth-it-or-not (364 words)
+### gps-and-ride-tracking-for-electric-bikes-worth-it-or-not (1501 words)
 
-- no-toc
-- word-count-364
 - no-tags-field
 - keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### new-for-2026-whats-actually-different-on-this-years-models (380 words)
+### new-for-2026-whats-actually-different-on-this-years-models (1500 words)
 
-- no-toc
-- word-count-380
 - no-tags-field
 - keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### high-voltage-explained-what-72v-actually-means-for-riders (355 words)
+### high-voltage-explained-what-72v-actually-means-for-riders (1500 words)
 
-- no-toc
-- word-count-355
 - no-tags-field
 - keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
 ### electric-dirt-bike-weight-capacity-and-suspension-setup (411 words)
 
