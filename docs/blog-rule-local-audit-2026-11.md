@@ -7,18 +7,18 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 ## Issue frequency
 
 - **72** posts: `no-tags-field`
-- **19** posts: `word-count`
-- **18** posts: `no-toc`
-- **18** posts: `keyword-not-in-meta-description`
-- **18** posts: `keyword-not-in-any-h2-h3`
-- **18** posts: `no-category-link`
-- **18** posts: `no-related-products-block`
-- **18** posts: `outbound-links`
-- **18** posts: `no-youtube-link`
-- **18** posts: `image-count`
-- **17** posts: `keyword-not-in-title`
-- **17** posts: `keyword-not-in-first-100-words`
-- **17** posts: `keyword-not-in-faq`
+- **16** posts: `keyword-not-in-title`
+- **14** posts: `word-count`
+- **13** posts: `no-toc`
+- **13** posts: `keyword-not-in-meta-description`
+- **13** posts: `keyword-not-in-first-100-words`
+- **13** posts: `keyword-not-in-any-h2-h3`
+- **13** posts: `no-category-link`
+- **13** posts: `no-related-products-block`
+- **13** posts: `outbound-links`
+- **13** posts: `no-youtube-link`
+- **13** posts: `image-count`
+- **13** posts: `keyword-not-in-faq`
 - **3** posts: `primary-keyword-collides-with-product-or-category`
 
 ## Per-post detail
@@ -246,82 +246,28 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### why-electric-dirt-bikes-are-quieter-and-why-that-matters (418 words)
+### why-electric-dirt-bikes-are-quieter-and-why-that-matters (1519 words)
 
-- no-toc
-- word-count-418
 - no-tags-field
 - keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
 
-### how-much-weight-can-an-electric-dirt-bike-actually-carry (381 words)
+### how-much-weight-can-an-electric-dirt-bike-actually-carry (1508 words)
 
-- no-toc
-- word-count-381
 - no-tags-field
 - keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### off-road-gear-guide-what-actually-protects-you (389 words)
+### off-road-gear-guide-what-actually-protects-you (1501 words)
 
-- no-toc
-- word-count-389
 - no-tags-field
 - keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### electric-dirt-bike-insurance-what-riders-get-wrong (379 words)
+### electric-dirt-bike-insurance-what-riders-get-wrong (1508 words)
 
-- no-toc
-- word-count-379
 - no-tags-field
-- keyword-not-in-meta-description
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### street-legal-electric-motorcycles-vs-off-road-only-models (376 words)
+### street-legal-electric-motorcycles-vs-off-road-only-models (1506 words)
 
-- no-toc
-- word-count-376
 - no-tags-field
-- keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
 ### ebike-theft-prevention-the-locks-that-actually-work (394 words)
 
