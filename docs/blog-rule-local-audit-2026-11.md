@@ -8,18 +8,8 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 
 - **72** posts: `no-tags-field`
 - **16** posts: `keyword-not-in-title`
-- **4** posts: `word-count`
 - **3** posts: `primary-keyword-collides-with-product-or-category`
-- **3** posts: `no-toc`
-- **3** posts: `keyword-not-in-meta-description`
-- **3** posts: `keyword-not-in-first-100-words`
-- **3** posts: `keyword-not-in-any-h2-h3`
-- **3** posts: `no-category-link`
-- **3** posts: `no-related-products-block`
-- **3** posts: `outbound-links`
-- **3** posts: `no-youtube-link`
-- **3** posts: `image-count`
-- **3** posts: `keyword-not-in-faq`
+- **1** posts: `word-count`
 
 ## Per-post detail
 
@@ -319,53 +309,20 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 - no-tags-field
 - keyword-not-in-title
 
-### electric-dirt-bike-weight-capacity-and-suspension-setup (411 words)
+### electric-dirt-bike-weight-capacity-and-suspension-setup (1532 words)
 
-- no-toc
-- word-count-411
 - no-tags-field
 - keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### entry-level-electric-dirt-bikes-what-separates-the-good-ones (372 words)
+### entry-level-electric-dirt-bikes-what-separates-the-good-ones (1500 words)
 
-- no-toc
-- word-count-372
 - no-tags-field
 - keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
-### sur-ron-alternatives-what-youre-actually-trading-off (340 words)
+### sur-ron-alternatives-what-youre-actually-trading-off (1518 words)
 
-- no-toc
-- word-count-340
 - no-tags-field
 - keyword-not-in-title
-- keyword-not-in-meta-description
-- keyword-not-in-first-100-words
-- keyword-not-in-any-h2-h3
-- no-category-link
-- no-related-products-block
-- outbound-links-0
-- no-youtube-link
-- image-count-1
-- keyword-not-in-faq
 
 
 ## Not locally verifiable (needs a live pass per post)
