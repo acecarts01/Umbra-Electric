@@ -1,13 +1,14 @@
 # Blog rule local structural audit — 2026-11-23
 
-Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Checks everything verifiable from `src/data/posts.json` and the blog page template alone. Does **not** verify live link health, YouTube oEmbed status, or Semrush volume/KD/intent for any keyword -- those need a live pass and are listed separately below.
+Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Checks everything verifiable from `src/data/posts.json` and the blog page template alone. Does **not** verify live link health, YouTube oEmbed status, or Semrush volume/KD/intent for any keyword -- those need a live pass and are listed separately below.
 
-**8/81 posts have zero locally-detectable issues.**
+**8/86 posts have zero locally-detectable issues.**
 
 ## Issue frequency
 
 - **72** posts: `no-tags-field`
 - **16** posts: `keyword-not-in-title`
+- **5** posts: `supporting-count`
 - **3** posts: `primary-keyword-collides-with-product-or-category`
 - **1** posts: `word-count`
 
@@ -26,11 +27,11 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### cold-weather-riding-tips-electric-bikes (1509 words)
+### cold-weather-riding-tips-electric-bikes (1516 words)
 
 - no-tags-field
 
-### choosing-the-right-size-electric-mountain-bike (1510 words)
+### choosing-the-right-size-electric-mountain-bike (1518 words)
 
 - no-tags-field
 
@@ -42,7 +43,7 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### e-bike-vs-electric-dirt-bike-difference (1523 words)
+### e-bike-vs-electric-dirt-bike-difference (1541 words)
 
 - no-tags-field
 
@@ -314,15 +315,35 @@ Local (repo-only) audit of all 81 blog posts against the `blog-post` skill. Chec
 - no-tags-field
 - keyword-not-in-title
 
-### entry-level-electric-dirt-bikes-what-separates-the-good-ones (1500 words)
+### entry-level-electric-dirt-bikes-what-separates-the-good-ones (1524 words)
 
 - no-tags-field
 - keyword-not-in-title
 
-### sur-ron-alternatives-what-youre-actually-trading-off (1518 words)
+### sur-ron-alternatives-what-youre-actually-trading-off (1532 words)
 
 - no-tags-field
 - keyword-not-in-title
+
+### best-electric-dirt-bike-for-adults (1533 words)
+
+- supporting-count-13
+
+### sur-ron-electric-bike-for-sale-buying-guide (1510 words)
+
+- supporting-count-14
+
+### electric-mountain-bike-for-beginners (1507 words)
+
+- supporting-count-14
+
+### best-electric-bike-for-kids (1512 words)
+
+- supporting-count-14
+
+### electric-gravel-bikes-buying-guide (1505 words)
+
+- supporting-count-14
 
 
 ## Not locally verifiable (needs a live pass per post)

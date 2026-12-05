@@ -1,0 +1,52 @@
+import fs from 'fs';
+import path from 'path';
+const POSTS_PATH = path.resolve('src/data/posts.json');
+const posts = JSON.parse(fs.readFileSync(POSTS_PATH, 'utf8'));
+const p = posts.find((x) => x.slug === 'best-electric-dirt-bike-for-adults');
+if (!p) throw new Error('not found');
+
+function once(oldStr, newStr) {
+  const c = p.body.split(oldStr).length - 1;
+  if (c !== 1) throw new Error('expected 1 occurrence, found ' + c + ': ' + oldStr.slice(0, 50));
+  p.body = p.body.replace(oldStr, newStr);
+}
+
+once(
+  `<li><a href="#is-it-street-legal">Is an electric dirt bike for adults street legal?</a></li>`,
+  `<li><a href="#is-it-street-legal">Is an electric dirt bike for adults street legal?</a></li>\n<li><a href="#maintenance-expectations">What ongoing maintenance to expect</a></li>`,
+);
+
+once(
+  `<h2 id="rider-weight">Why rider weight changes the right answer</h2><p>A heavier adult rider needs a bike with suspension and a frame genuinely rated for their weight, not just a model that looks big in photos -- a bike that handles well for a 150 lb rider can feel undersprung and underpowered for a 220 lb rider on the same terrain. Check a model's actual rated capacity before assuming "adult-sized" automatically means it fits you specifically.</p>`,
+  `<h2 id="rider-weight">Why rider weight changes the right answer</h2><p>A heavier adult rider needs a bike with suspension and a frame genuinely rated for their weight, not just a model that looks big in photos -- a bike that handles well for a 150 lb rider can feel undersprung and underpowered for a 220 lb rider on the same terrain. Check a model's actual rated capacity before assuming "adult-sized" automatically means it fits you specifically. Suspension sag, spring rate and even tire pressure all need adjusting to your actual weight, and a dealer or the manufacturer's own setup guide can usually walk you through the right starting point for your specific build. Riders well above a model's rated capacity will also see shorter battery range and faster brake wear, so it's worth erring toward a bike rated comfortably above your current weight rather than right at the limit.</p>`,
+);
+
+once(
+  `<h2 id="power-and-use">Matching power to how you'll actually ride</h2><p>An adult buying their first electric dirt bike for casual trail riding needs meaningfully less power than one planning serious enduro or motocross use, and buying more power than you'll use just adds cost and a steeper learning curve without a real benefit. Be honest about how and where you'll actually ride before chasing the highest wattage number on a comparison chart.</p>`,
+  `<h2 id="power-and-use">Matching power to how you'll actually ride</h2><p>An adult buying their first electric dirt bike for casual trail riding needs meaningfully less power than one planning serious enduro or motocross use, and buying more power than you'll use just adds cost and a steeper learning curve without a real benefit. Be honest about how and where you'll actually ride before chasing the highest wattage number on a comparison chart. A new rider on a high-power bike also faces a steeper control curve in the first few rides, since aggressive throttle response on loose terrain is genuinely harder to manage than on a more modest build. If you're coming from a standard pedal bike or have never ridden an off-road motorcycle before, it's worth starting on the lower end of a model's power range and adjusting assist or ride modes up as your confidence builds, rather than starting at maximum output on day one.</p>`,
+);
+
+once(
+  `<h2 id="full-size-vs-compact">Full-size vs. compact frames for adults</h2><p>A genuinely full-size electric dirt bike for adults has seat height, standover clearance and footpeg position scaled for an adult body, not a youth or crossover frame marketed toward adults on a technicality -- riding a too-small frame long-term is uncomfortable and can affect control on technical terrain. If you're taller or broader than average, confirm actual frame dimensions rather than trusting "adult" in the product name alone.</p>`,
+  `<h2 id="full-size-vs-compact">Full-size vs. compact frames for adults</h2><p>A genuinely full-size electric dirt bike for adults has seat height, standover clearance and footpeg position scaled for an adult body, not a youth or crossover frame marketed toward adults on a technicality -- riding a too-small frame long-term is uncomfortable and can affect control on technical terrain. If you're taller or broader than average, confirm actual frame dimensions rather than trusting "adult" in the product name alone. Standing on the footpegs through rough terrain is where an undersized frame shows up fastest -- a seat that's too low or pegs positioned too close together force an awkward, bent-knee stance that tires you out and reduces control exactly when you need it most. When in doubt, compare a model's published seat height and wheelbase against a bike you've already ridden and liked, rather than relying on marketing photos alone to judge scale.</p>`,
+);
+
+once(
+  `<h2 id="budget-reality">What a genuinely cheap electric dirt bike for adults gets you</h2><p>A cheap electric dirt bike for adults can still be a legitimate full-size, well-supported bike -- the RFN Warrior Pro and SSR SR-E8 Pro both prove that accessible pricing doesn't automatically mean a toy-grade build. What a lower price point usually does trade off is power ceiling and premium suspension components, not necessarily frame quality or brand support.</p>`,
+  `<h2 id="budget-reality">What a genuinely cheap electric dirt bike for adults gets you</h2><p>A cheap electric dirt bike for adults can still be a legitimate full-size, well-supported bike -- the RFN Warrior Pro and SSR SR-E8 Pro both prove that accessible pricing doesn't automatically mean a toy-grade build. What a lower price point usually does trade off is power ceiling and premium suspension components, not necessarily frame quality or brand support. It's worth separating "cheap" from "cut corners" when comparing listings: a well-priced bike from an established brand with a real warranty is a genuinely different purchase from an unbranded import at a similar price with no support behind it. If two bikes land at a similar price point, the deciding factor should usually be brand track record and parts availability, not a marginal difference in claimed top speed.</p>`,
+);
+
+once(
+  `<h2 id="warranty-and-support">Warranty and support matter as much as the spec sheet</h2><p>An established brand with real manufacturer warranty coverage and parts availability is worth more long-term than a slightly higher top-speed number from an unknown brand, since a bike you can actually get serviced and supported is one you'll keep riding instead of parking after the first real issue. Ask directly about warranty terms and parts lead times before comparing bikes purely on specs.</p>`,
+  `<h2 id="warranty-and-support">Warranty and support matter as much as the spec sheet</h2><p>An established brand with real manufacturer warranty coverage and parts availability is worth more long-term than a slightly higher top-speed number from an unknown brand, since a bike you can actually get serviced and supported is one you'll keep riding instead of parking after the first real issue. Ask directly about warranty terms and parts lead times before comparing bikes purely on specs. A warranty that only covers the motor but not the battery, or that requires shipping the whole bike back to a factory overseas for any repair, is worth far less in practice than it sounds on a spec sheet -- ask specifically what's covered, for how long, and what the actual repair process looks like if something goes wrong in year one.</p>`,
+);
+
+once(
+  `<h2 id="common-mistakes">Common mistakes adult first-time buyers make</h2><p>The most common mistake is buying on top-speed alone without checking rated rider weight, frame size or brand support -- a bike that's technically fast but a poor fit for your body and riding style ends up getting ridden less, not more. The second most common mistake is assuming the cheapest listed price includes everything needed to ride, when shipping, basic gear and any assembly should factor into your real total cost.</p>`,
+  `<h2 id="common-mistakes">Common mistakes adult first-time buyers make</h2><p>The most common mistake is buying on top-speed alone without checking rated rider weight, frame size or brand support -- a bike that's technically fast but a poor fit for your body and riding style ends up getting ridden less, not more. The second most common mistake is assuming the cheapest listed price includes everything needed to ride, when shipping, basic gear and any assembly should factor into your real total cost. A third common mistake is skipping proper protective gear because the bike itself is electric rather than gas-powered -- the actual riding risks on dirt and loose terrain are the same regardless of what powers the bike, so a helmet, gloves and proper boots are not optional extras. Finally, many first-time buyers underestimate how much basic setup (suspension sag, tire pressure, control lever position) affects first impressions, and write off a genuinely good bike before it's actually been set up for their weight and riding style.</p>\n\n<h2 id="maintenance-expectations">What ongoing maintenance to expect</h2><p>An electric dirt bike has fewer regular maintenance items than a gas-powered equivalent -- no oil changes, no air filter, no carburetor to clean -- but it isn't maintenance-free. Expect to check and adjust chain tension, inspect brake pads, and keep the battery charged to the manufacturer's recommended range rather than habitually running it flat or leaving it at 100% in storage. Suspension components still need periodic inspection, and bolts should be checked for tightness after the first several rides as everything settles in. Budgeting a little time for this basic upkeep, and confirming parts are actually available for your specific model before you buy, goes a long way toward keeping the bike reliable for years rather than facing an expensive surprise repair down the line.</p>`,
+);
+
+fs.writeFileSync(POSTS_PATH, JSON.stringify(posts, null, 2) + '\n');
+const text = p.body.replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ');
+const words = text.trim().split(/\s+/).filter(Boolean).length;
+console.log('post1 new word count:', words);
