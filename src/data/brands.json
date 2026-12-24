@@ -48,8 +48,8 @@
     ]
   },
   "Cannondale": {
-    "metaDescription": "Shop Cannondale electric mountain, gravel and kids bikes at Umbra Electric — 7 curated models, worldwide shipping and a 10% crypto discount.",
-    "seoIntro": "Cannondale's electric lineup here spans full-suspension eMTBs (the Moterra Neo range), the Topstone Neo electric gravel bike, the Synapse Neo Carbon electric road bike and the Trail Neo Jr. for younger riders. The Moterra Neo Carbon is the one riders most often compare against Trek Rail and Giant Trance X E+, while the Topstone Neo goes head-to-head with Trek Checkpoint+ on the gravel side. Worldwide shipping is available across the range.",
+    "metaDescription": "Shop Cannondale electric mountain, road and gravel bikes at Umbra Electric — 7 curated models, worldwide shipping and a 10% crypto discount.",
+    "seoIntro": "Cannondale's electric lineup here spans full-suspension eMTBs (the Moterra Neo range), the Topstone Neo electric gravel bike, the Synapse Neo Carbon electric road bike and the Trail Neo 1 hardtail. The Moterra Neo Carbon is the one riders most often compare against Trek Rail and Giant Trance X E+, while the Topstone Neo goes head-to-head with Trek Checkpoint+ on the gravel side. Worldwide shipping is available across the range.",
     "primaryKeyword": "Cannondale electric mountain bike",
     "supportingKeywords": [
       "Cannondale Moterra Neo",
@@ -72,7 +72,7 @@
     ]
   },
   "EMORTAL": {
-    "metaDescription": "Shop EMORTAL Rogue MX-01 electric dirt and fat tire bikes at Umbra Electric — price, specs, worldwide shipping and a 10% crypto discount.",
+    "metaDescription": "Shop EMORTAL Rogue MX-01 electric dirt bikes at Umbra Electric — price, specs, worldwide shipping and a 10% crypto discount.",
     "seoIntro": "EMORTAL's Rogue MX-01 comes in a standard electric dirt bike build and a fat tire off-road variant, both aimed at riders comparing entry-flagship options against Sur-Ron. Check price, specs and top speed on either version, with worldwide shipping available.",
     "primaryKeyword": "EMORTAL Rogue MX-01",
     "supportingKeywords": [
@@ -120,8 +120,8 @@
     ]
   },
   "Giant": {
-    "metaDescription": "Shop Giant electric mountain, gravel and kids bikes at Umbra Electric — 7 curated models, worldwide shipping and a 10% crypto discount.",
-    "seoIntro": "Giant's electric range here covers full-suspension eMTBs (Trance X E+, Reign E+), the hardtail Fathom E+, the Defy Advanced E+ road bike, the Revolt E+ electric gravel bike and the Talon E+ Jr. for young riders. The Trance X E+ is the one most often cross-shopped against Trek Rail and Cannondale Moterra Neo, while the Revolt E+ competes directly with Cannondale Topstone Neo. Worldwide shipping is available across the lineup.",
+    "metaDescription": "Shop Giant electric mountain, road and gravel bikes at Umbra Electric — 7 curated models, worldwide shipping and a 10% crypto discount.",
+    "seoIntro": "Giant's electric range here covers full-suspension eMTBs (Trance X E+, Reign E+), the hardtail Fathom E+ and Talon E+, the Defy Advanced E+ road bike and the Revolt E+ electric gravel bike. The Trance X E+ is the one most often cross-shopped against Trek Rail and Cannondale Moterra Neo, while the Revolt E+ competes directly with Cannondale Topstone Neo. Worldwide shipping is available across the lineup.",
     "primaryKeyword": "Giant electric mountain bike",
     "supportingKeywords": [
       "Giant bikes",
@@ -132,13 +132,13 @@
     ]
   },
   "HappyRun": {
-    "metaDescription": "Shop HappyRun electric dirt bikes at Umbra Electric — G300 Pro and SUV E-Bike, price, specs, worldwide shipping and a 10% crypto discount.",
-    "seoIntro": "HappyRun's G300 Pro and SUV E-Bike are built for riders who want serious off-road capability without Sur-Ron pricing. Compare specs, top speed and range across both models here, with worldwide shipping included.",
+    "metaDescription": "Shop HappyRun electric bikes at Umbra Electric — G300 Pro dirt bike and G60 Pro fat tire, price, specs, worldwide shipping and a 10% crypto discount.",
+    "seoIntro": "HappyRun's G300 Pro is an adult electric dirt bike for riders who want real off-road capability without Sur-Ron pricing, while the G60 Pro is a moped-style fat-tire e-bike for relaxed cruising. Compare specs, top speed and range across both models here, with worldwide shipping included.",
     "primaryKeyword": "HappyRun G300 Pro",
     "supportingKeywords": [
       "HappyRun electric dirt bike",
       "HappyRun ebike",
-      "HappyRun SUV E-Bike",
+      "HappyRun G60 Pro",
       "Sur-Ron alternative",
       "HappyRun electric dirt bike price"
     ]
@@ -168,8 +168,8 @@
     ]
   },
   "KTM": {
-    "metaDescription": "Shop KTM electric dirt bikes at Umbra Electric — Freeride E-XC, E-SM, Junior and SX-E 5, worldwide shipping and a 10% crypto discount.",
-    "seoIntro": "KTM's electric dirt bike range runs from the flagship Freeride E-XC and E-SM supermoto down to the Freeride E-XC Junior and SX-E 5 for younger riders — the benchmark the Husqvarna EE 5 and GASGAS MC-E 5 are built to match. Compare price, specs and top speed across the full KTM lineup here, with worldwide shipping available.",
+    "metaDescription": "Shop KTM electric dirt bikes at Umbra Electric — Freeride E-XC, E-SM, SX-E 5 and SX-E 2, worldwide shipping and a 10% crypto discount.",
+    "seoIntro": "KTM's electric dirt bike range runs from the flagship Freeride E-XC and E-SM supermoto down to the SX-E 5 and smaller SX-E 2 for younger riders — the benchmark the Husqvarna EE 5 and GASGAS MC-E 5 are built to match. Compare price, specs and top speed across the full KTM lineup here, with worldwide shipping available.",
     "primaryKeyword": "KTM electric dirt bike",
     "supportingKeywords": [
       "KTM Freeride E-XC",
@@ -288,27 +288,27 @@
     ]
   },
   "Scott": {
-    "metaDescription": "Shop Scott eRIDE electric mountain bikes at Umbra Electric — Patron and Ransom Tuned, worldwide shipping and a 10% crypto discount.",
-    "seoIntro": "Scott's Patron eRIDE and Ransom eRIDE Tuned are enduro-focused eMTBs built to go head-to-head with Trek Rail and Specialized Turbo Levo on descending capability. See specs and travel across both models here, with worldwide shipping included.",
+    "metaDescription": "Shop Scott eRIDE electric mountain bikes at Umbra Electric — Patron and Voltage Tuned, worldwide shipping and a 10% crypto discount.",
+    "seoIntro": "Scott's Patron eRIDE is a full-power enduro eMTB that riders compare with the Trek Rail, while the lighter Voltage eRIDE Tuned is closer in spirit to the Specialized Turbo Levo SL. See specs and travel across both models here, with worldwide shipping included.",
     "primaryKeyword": "Scott eRIDE",
     "supportingKeywords": [
       "Scott Patron eRIDE",
-      "Scott Ransom eRIDE",
+      "Scott Voltage eRIDE",
       "is Scott a good bike brand",
       "electric mountain bike",
       "enduro electric mountain bike"
     ]
   },
   "Segway": {
-    "metaDescription": "Shop Segway electric bikes at Umbra Electric — Xaber 300 electric dirt bike, Myon and Muxi folding and worldwide shipping.",
-    "seoIntro": "Segway spans two very different rides here: the Xaber 300 electric dirt bike, a genuine Sur-Ron and Talaria alternative in two colorways, and the Myon and Muxi Folding for everyday commuting, cross-shopped against Aventon and Rad Power Bikes. Compare specs and pricing across the lineup, with worldwide shipping available.",
+    "metaDescription": "Shop Segway electric bikes at Umbra Electric — Xaber 300 electric dirt bike, Myon and Muxi commuters and worldwide shipping.",
+    "seoIntro": "Segway spans two very different rides here: the Xaber 300 electric dirt bike, a genuine Sur-Ron and Talaria alternative in two colorways, and the Myon and Muxi for everyday commuting, cross-shopped against Aventon and Rad Power Bikes. Compare specs and pricing across the lineup, with worldwide shipping available.",
     "primaryKeyword": "Segway Xaber 300",
     "supportingKeywords": [
       "Segway electric bike",
       "Talaria alternative",
-      "Segway Myon folding",
+      "Segway Muxi",
       "electric dirt bike for sale",
-      "folding electric bike"
+      "electric commuter bike"
     ]
   },
   "Serial 1": {

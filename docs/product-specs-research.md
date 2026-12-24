@@ -195,7 +195,7 @@ Off-Road" version was found, and our two listings use the same photo.
 | cannondale-synapse-neo-carbon-2 | Cannondale Synapse Neo Allroad 2 | Photo matches the grey C67134U; cannondale.com. Retails at $6,049 at REI |
 | husqvarna-ee-5-youth-adult-crossover | Husqvarna EE 5 (Youth Motocross) | Photos 2-4 are the EE 5, photo 1 is a smaller EE model. Same bike as husqvarna-ee-5-kids ($3,199) |
 
-### Still unmatched - needs the supplier's exact model, price and photos
+### Unmatched at the time (all resolved in batch 5, see below)
 
 | Slug | What the photos show | Closest real model |
 |---|---|---|
@@ -205,13 +205,63 @@ Off-Road" version was found, and our two listings use the same photo.
 | aventon-sinch-jr-kids-folding ($799, kids) | Adult Aventon Sinch models and one Orbea | Aventon Sinch.2, already listed |
 | giant-defy-advanced-eplus-0 ($5,500) | Defy Advanced E+ Elite | Elite 1 $9,900 or Elite 0 $12,000 (giant-bicycles.com/us) |
 | happyrun-suv-e-bike ($3,299) | Four different bikes, one branded Likebike | HappyRun G60 / G60 Pro, about $1,100-1,800 |
-| scott-ransom-eride-900-tuned ($9,500) | Not checked | Scott's Ransom eRIDE is 910 / 920; "900 Tuned" is the Patron |
+| scott-ransom-eride-900-tuned ($9,500) | Not checked | Scott's Ransom eRIDE is 910 / 920; "900 Tuned" exists on the Patron and the Voltage |
 
 **segway-muxi-folding**: the Muxi is real but does not fold (it is a compact cargo bike), yet it is named and
 categorised as folding.
 
 ---
 
-## Batch 5 (products 81-100)
+## Batch 5 (products 81-100) + listing and category corrections
+
+### Listings matched to a real model (`scripts/fix-listings-and-categories.mjs`; URLs unchanged)
+
+| Slug | Now | Price and basis | Photo source |
+|---|---|---|---|
+| ktm-freeride-e-xc-junior | KTM SX-E 2 | $2,249, US MSRP, ktm.com 2027 page | ktm.com |
+| aventon-sinch-jr-kids-folding | Aventon Sinch 2.5 (folding) | $1,799, aventon.com | aventon.com |
+| cannondale-trail-neo-1-jr | Cannondale Trail Neo 1 (eMTB) | $5,245, **dealer listing**; no official US price found ($5,190-5,245 seen) | existing photos already showed this bike |
+| giant-talon-eplus-29-jr | Giant Talon E+ (eMTB) | $2,950, US MSRP, giant-bicycles.com/us | giant-bicycles.com |
+| scott-ransom-eride-900-tuned | Scott Voltage eRIDE 900 Tuned | $10,999, **US dealers** ($10,999.99) | bicyclesuperstore.com.au (Scott press images) |
+| giant-defy-advanced-eplus-0 | Giant Defy Advanced E+ Elite 1 | $9,900, giant-bicycles.com/us | giant-bicycles.com |
+| happyrun-suv-e-bike | HappyRun G60 Pro (fat tire) | $1,099 sale price ($1,899 list), happyrunsports.com | happyrunsports.com |
+
+Also: Segway Muxi (dropped "Folding"; it does not fold) moved to commuter.
+KTM does not publish rider size limits for the SX-E 2 that we could confirm; the copy cites its Husqvarna EE 2 twin (90-130 cm, 35 kg) and says so.
+
+### Other products moved
+
+husqvarna-ee-5-youth-adult-crossover (adult -> kids dirt), trek-domaneplus-hp and trek-domaneplus-lt-9 (commuter -> road),
+emortal-rogue-mx-01-fat-tire-off-road (fat tire -> adult dirt), juiced-ripcurrent-s, juiced-hyperscrambler-2 and ride1up-revv-1 (commuter -> fat tire).
+
+### Photos fixed
+
+- ssr-sr-e8-pro showed an RFN-branded bike; replaced with the real SR-E8 Pro. Its photo 4 was badged "SR-e15 PRO" and is now the SR-E15 Pro's photo.
+- serial-1-rush-cty: removed a blurred fragment.
+
+### Specs (`scripts/product-specs-batch5.mjs`)
+
+Read directly on the manufacturer or tester page unless marked (s) = search summary only.
+
+- Vado SL 4.0 / 5.0: specialized.com (weights 15.5 / 14.9 kg, size M), charge time electricbikereview.com
+- Como SL 4.0 (s) / 5.0: 20.1 kg claimed (s); electricbikereview.com measured 47.2 lb
+- Creo SL Comp Carbon: specialized.com, weight electricbikereview.com (s). Expert EVO: weight not confirmed, left out
+- Kenevo Expert: 2023 page (s). Kenevo SL Expert: theloamwolf.com weight
+- Levo SL Comp / Expert Carbon: specialized.com (size S4)
+- Serial 1 Rush/Cty (s) and Step-Thru (s)
+- SSR SR-E8 Pro / SR-E15 Pro: ssrmotorsports.com, dealer listings
+- Stark Varg EX and MX 1.2: starkfuture.com
+- Sur-Ron Light Bee X: surron.ca, **2026 72V model**. Our photo looks like the older 60V generation
+- Sur-Ron Storm Bee: sur-ron.co.uk (page lists 209 / 279 lb; read as without / with battery)
+
+### Left without specs (needs an owner decision)
+
+- **specialized-riprock-comp-e-ages-8-12**: Specialized makes no electric Riprock. The photo is the pedal-powered Riprock, yet it is sold here as an e-bike at $1,199.
+- **serial-1-mosh-cty-evo**: no evidence that an "Evo" trim exists. The photo shows the standard MOSH/CTY.
+- serial-1-rush-cty and its Step-Thru appear to show the same step-through frame.
+
+---
+
+## Batch 6 (products 101-120)
 
 Not yet started.

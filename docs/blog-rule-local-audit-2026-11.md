@@ -9,13 +9,11 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 - **72** posts: `no-tags-field`
 - **16** posts: `keyword-not-in-title`
 - **3** posts: `primary-keyword-collides-with-product-or-category`
-- **1** posts: `word-count`
 
 ## Per-post detail
 
-### electric-dirt-bike-battery-care-guide (1498 words)
+### electric-dirt-bike-battery-care-guide (1526 words)
 
-- word-count-1498
 - primary-keyword-collides-with-product-or-category
 
 ### how-much-does-it-cost-to-charge-an-ebike (1501 words)
@@ -94,7 +92,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### ktm-freeride-e-xc-vs-e-sm (1500 words)
+### ktm-freeride-e-xc-vs-e-sm (1501 words)
 
 - no-tags-field
 
@@ -162,7 +160,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### kids-electric-dirt-bike-buying-guide-by-age (1521 words)
+### kids-electric-dirt-bike-buying-guide-by-age (1543 words)
 
 - no-tags-field
 
@@ -199,7 +197,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-sur-ron-talaria-alternatives-under-5000 (1538 words)
+### best-sur-ron-talaria-alternatives-under-5000 (1534 words)
 
 - no-tags-field
 - primary-keyword-collides-with-product-or-category
@@ -216,11 +214,11 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-kids-electric-bikes-under-1500 (1504 words)
+### best-kids-electric-bikes-under-1500 (1528 words)
 
 - no-tags-field
 
-### best-electric-dirt-bikes-for-farm-ranch-trail-work (1509 words)
+### best-electric-dirt-bikes-for-farm-ranch-trail-work (1548 words)
 
 - no-tags-field
 
