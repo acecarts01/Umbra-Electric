@@ -162,7 +162,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### kids-electric-dirt-bike-buying-guide-by-age (1501 words)
+### kids-electric-dirt-bike-buying-guide-by-age (1521 words)
 
 - no-tags-field
 
@@ -174,11 +174,11 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-electric-mountain-bikes-under-8000 (1502 words)
+### best-electric-mountain-bikes-under-8000 (1508 words)
 
 - no-tags-field
 
-### best-electric-gravel-road-bikes-under-6000 (1500 words)
+### best-electric-gravel-road-bikes-under-6000 (1505 words)
 
 - no-tags-field
 
@@ -199,7 +199,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-sur-ron-talaria-alternatives-under-5000 (1530 words)
+### best-sur-ron-talaria-alternatives-under-5000 (1538 words)
 
 - no-tags-field
 - primary-keyword-collides-with-product-or-category
@@ -212,7 +212,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-kids-electric-dirt-bikes-under-2000 (1535 words)
+### best-kids-electric-dirt-bikes-under-2000 (1624 words)
 
 - no-tags-field
 
@@ -289,7 +289,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 - no-tags-field
 - keyword-not-in-title
 
-### youth-to-adult-crossover-bikes-when-your-kid-outgrows-the-starter-model (1503 words)
+### youth-to-adult-crossover-bikes-when-your-kid-outgrows-the-starter-model (1527 words)
 
 - no-tags-field
 - keyword-not-in-title

@@ -560,7 +560,7 @@
     "categoryName": "Electric Mountain Bikes",
     "price": 4500,
     "description": "The alloy-frame entry point into Cannondale's Moterra Neo range, priced at $4,500 — one of the more accessible full-suspension eMTBs in our 27-model electric mountain bike lineup.",
-    "fullDescription": "At $4,500, the Cannondale Moterra Neo 3 sits close to the floor of our electric mountain bike range, which starts at $4,000 with the Giant Trance X E+ Elite. It's the alloy-frame base of Cannondale's three-tier Moterra Neo family, built to hand riders genuine full-suspension trail capability — real suspension travel paired with pedal-assist power, not a hybrid kit bolted onto a rigid frame — before they commit to the carbon-framed Moterra Neo Carbon 2 or Neo Carbon 1 above it. That makes it a natural first eMTB for someone moving up from a hardtail or an acoustic mountain bike who wants to know the Moterra Neo platform handles before paying carbon prices. At the same $4,500 price point, the Trek Powerfly FS 7 is the closest direct comparison in our lineup, and both are worth cross-shopping if you're deciding between Cannondale and Trek geometry. Umbra Electric ships the Moterra Neo 3 to the United States, Europe and worldwide, with a 10% discount for BTC or USDT payment. Orders go through our email order form or WhatsApp, and our team confirms current stock, color and configuration before anything ships.",
+    "fullDescription": "At $4,500, the Cannondale Moterra Neo 3 sits close to the floor of our electric mountain bike range, which starts at $4,000 with the Giant Trance X Advanced E+ Elite 3. It's the alloy-frame base of Cannondale's three-tier Moterra Neo family, built to hand riders genuine full-suspension trail capability — real suspension travel paired with pedal-assist power, not a hybrid kit bolted onto a rigid frame — before they commit to the carbon-framed Moterra Neo Carbon 2 or Neo Carbon 1 above it. That makes it a natural first eMTB for someone moving up from a hardtail or an acoustic mountain bike who wants to know the Moterra Neo platform handles before paying carbon prices. At the same $4,500 price point, the Trek Powerfly FS 7 is the closest direct comparison in our lineup, and both are worth cross-shopping if you're deciding between Cannondale and Trek geometry. Umbra Electric ships the Moterra Neo 3 to the United States, Europe and worldwide, with a 10% discount for BTC or USDT payment. Orders go through our email order form or WhatsApp, and our team confirms current stock, color and configuration before anything ships.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -586,7 +586,7 @@
       },
       {
         "q": "How does the Moterra Neo 3 compare to other electric mountain bikes in this range?",
-        "a": "At $4,500, the Cannondale Moterra Neo 3 sits close to the Trek Powerfly FS 7 ($4,500) and Giant Trance X E+ Elite ($4,000), all accessible-tier full suspension electric mountain bike options in our eMTB lineup. Choosing between them often comes down to brand preference and fit; our team can help you compare."
+        "a": "At $4,500, the Cannondale Moterra Neo 3 sits close to the Trek Powerfly FS 7 ($4,500) and Giant Trance X Advanced E+ Elite 3 ($4,000), all accessible-tier full suspension electric mountain bike options in our eMTB lineup. Choosing between them often comes down to brand preference and fit; our team can help you compare."
       },
       {
         "q": "What kind of riding is the Moterra Neo 3 built for?",
@@ -708,20 +708,20 @@
   },
   {
     "slug": "cannondale-synapse-neo-carbon-2",
-    "name": "Cannondale Synapse Neo Carbon 2",
+    "name": "Cannondale Synapse Neo Allroad 2",
     "brand": "Cannondale",
     "category": "electric-road-gravel-bikes",
     "categoryName": "Electric Road & Gravel Bikes",
     "price": 4500,
-    "description": "Cannondale's Synapse Neo Carbon electric road bike sits mid-pack in our road and gravel lineup at $4,500 — pedal-assist endurance geometry for riders who want real miles, not a moped feel.",
-    "fullDescription": "The Synapse Neo Carbon 2 is Cannondale's electric road bike in a lineup that also carries the brand's Topstone Neo gravel platform and Moterra Neo eMTBs — proof Cannondale builds assist across every kind of riding, not just one. At $4,500, it lands just below the $5,500 median price across our nine electric road and gravel bikes, ahead of the Trek Domane+ ALR 5 ($4,000) but well short of the $9,500 Specialized Turbo Creo SL Expert EVO at the top of the range. This is drop-bar, road-first geometry: quick handling and genuine pedaling effort, with the motor held in reserve for longer routes, extra climbing, or stringing together back-to-back long days rather than replacing the ride itself. If gravel and mixed surfaces are more your route than pavement, Cannondale's own Topstone Neo Carbon sits right in this same lineup as the adventure-ready counterpart. Umbra Electric ships the Synapse Neo Carbon 2 across the United States, Europe and worldwide, with a 10% discount for BTC or USDT payment. Place an order through our email order form or start a conversation on WhatsApp, and our team confirms current stock, color and exact spec before anything is charged.",
+    "description": "Cannondale's Synapse Neo Allroad 2 sits mid-pack in our electric road and gravel lineup at $4,500 — pedal-assist endurance geometry for riders who want real miles, not a moped feel.",
+    "fullDescription": "The Synapse Neo Allroad 2 is Cannondale's all-road electric bike in a lineup that also carries the brand's Topstone Neo gravel platform and Moterra Neo eMTBs — proof Cannondale builds assist across every kind of riding, not just one. At $4,500, it lands just below the $5,500 median price across our nine electric road and gravel bikes, ahead of the Trek Domane+ ALR 5 ($4,000) but well short of the $9,500 Specialized Turbo Creo SL Expert EVO at the top of the range. This is the all-road version of the carbon Synapse Neo: drop bars, endurance geometry, wider gravel-ready tires and a 12-speed Shimano GRX 800 drivetrain, with a 28 mph Bosch Performance Line Sprint motor and a 400 Wh battery built into the frame. It handles pavement and light gravel on the same ride. If rougher gravel is your main route, Cannondale's own Topstone Neo Carbon sits right in this same lineup as the more adventure-ready counterpart. Umbra Electric ships the Synapse Neo Allroad 2 across the United States, Europe and worldwide, with a 10% discount for BTC or USDT payment. Place an order through our email order form or start a conversation on WhatsApp, and our team confirms current stock, color and exact spec before anything is charged.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
       "cannondale-synapse-neo-carbon-2.webp"
     ],
     "sku": "cannondale-synapse-neo-carbon-2",
-    "primaryKeyword": "Cannondale Synapse Neo Carbon 2",
+    "primaryKeyword": "Cannondale Synapse Neo Allroad 2",
     "supportingKeywords": [
       "electric road bike",
       "lightweight electric road bike",
@@ -731,26 +731,31 @@
     ],
     "faqs": [
       {
-        "q": "How much does the Cannondale Synapse Neo Carbon 2 cost?",
-        "a": "The Cannondale Synapse Neo Carbon 2 is priced at $4,500 through Umbra Electric. Paying with BTC or USDT gets you an automatic 10% crypto discount off the sticker price, and our team confirms final pricing and stock before any payment is taken."
+        "q": "How much does the Cannondale Synapse Neo Allroad 2 cost?",
+        "a": "The Cannondale Synapse Neo Allroad 2 is priced at $4,500 through Umbra Electric. Paying with BTC or USDT gets you an automatic 10% crypto discount off the sticker price, and our team confirms final pricing and stock before any payment is taken."
       },
       {
-        "q": "Does Umbra Electric ship the Synapse Neo Carbon 2 to Europe?",
-        "a": "Yes — we ship this electric road bike across the United States, Europe and worldwide. Because the Synapse Neo Carbon 2 is priced above our $2,000 free-shipping threshold, shipping is included at no extra cost. Orders below that threshold ship for a flat $248, and every order must meet our $500 minimum."
+        "q": "Does Umbra Electric ship the Synapse Neo Allroad 2 to Europe?",
+        "a": "Yes — we ship this electric road bike across the United States, Europe and worldwide. Because the Synapse Neo Allroad 2 is priced above our $2,000 free-shipping threshold, shipping is included at no extra cost. Orders below that threshold ship for a flat $248, and every order must meet our $500 minimum."
       },
       {
-        "q": "How does the Synapse Neo Carbon 2 compare to the Trek Domane+ ALR 5?",
-        "a": "Both are lightweight electric road bikes built for endurance riding, but the Synapse Neo Carbon 2 sits at a higher $4,500 price point than the $4,000 Trek Domane+ ALR 5. If you're comparing electric road bike options in our lineup, the choice often comes down to brand preference and frame material rather than a big difference in riding intent."
+        "q": "How does the Synapse Neo Allroad 2 compare to the Trek Domane+ ALR 5?",
+        "a": "Both are lightweight electric road bikes built for endurance riding, but the Synapse Neo Allroad 2 sits at a higher $4,500 price point than the $4,000 Trek Domane+ ALR 5. If you're comparing electric road bike options in our lineup, the choice often comes down to brand preference and frame material rather than a big difference in riding intent."
       },
       {
-        "q": "What kind of riding is the Synapse Neo Carbon 2 built for?",
+        "q": "What kind of riding is the Synapse Neo Allroad 2 built for?",
         "a": "This is a high-performance electric road bike from Cannondale, built with lightweight pedal assist for endurance and long-distance days rather than short blasts. It rides like a genuine road bike first, with battery support in reserve for extra miles, more climbing, or back-to-back long rides — not a heavy, motorcycle-like feel."
       },
       {
-        "q": "What warranty comes with the Cannondale Synapse Neo Carbon 2?",
-        "a": "Every Synapse Neo Carbon 2 sold through Umbra Electric includes manufacturer warranty coverage. As with every bike we carry, it's selected for build quality and long-term ownership, and our team can walk you through the coverage details, exact spec and color options before you place your order."
+        "q": "What warranty comes with the Cannondale Synapse Neo Allroad 2?",
+        "a": "Every Synapse Neo Allroad 2 sold through Umbra Electric includes manufacturer warranty coverage. As with every bike we carry, it's selected for build quality and long-term ownership, and our team can walk you through the coverage details, exact spec and color options before you place your order."
       }
-    ]
+    ],
+    "specs": {
+      "motorPower": "Bosch Performance Line Sprint mid-drive, 55 Nm torque",
+      "battery": "Bosch Compact PowerTube, 400Wh",
+      "topSpeed": "28 mph pedal-assist (Class 3)"
+    }
   },
   {
     "slug": "cannondale-topstone-neo-carbon-1",
@@ -1292,7 +1297,12 @@
         "q": "How does the Rogue MX-01 compare to the SSR SR-E8 Pro?",
         "a": "The Rogue MX-01 at $2,999 undercuts the SSR SR-E8 Pro's $3,499, making it one of the more affordable electric dirt bikes for sale in this category. Both are mid-tier machines built for trail riding rather than racing; our team can help you weigh price against features."
       }
-    ]
+    ],
+    "specs": {
+      "motorPower": "3,000W mid-drive, 147 Nm torque",
+      "battery": "48V 23Ah (~1,104Wh)",
+      "topSpeed": "37 mph"
+    }
   },
   {
     "slug": "emortal-rogue-mx-01-fat-tire-off-road",
@@ -1338,7 +1348,12 @@
         "q": "Is the EMORTAL Rogue MX-01 covered by warranty?",
         "a": "Yes — the Rogue MX-01 (Fat Tire Off-Road) carries its manufacturer warranty. Umbra Electric selects every bike in this collection, including EMORTAL's lineup, with long-term ownership in mind rather than short-lived novelty. Reach out to our team by email or WhatsApp if you need the specific coverage terms before you order."
       }
-    ]
+    ],
+    "specs": {
+      "motorPower": "3,000W mid-drive, 147 Nm torque",
+      "battery": "48V 23Ah (~1,104Wh)",
+      "topSpeed": "37 mph"
+    }
   },
   {
     "slug": "gasgas-mc-e-5-ages-4-10",
@@ -1449,7 +1464,7 @@
     "categoryName": "Electric Mountain Bikes",
     "price": 4200,
     "description": "Priced at $4,200, the Giant Fathom E+ 1 Pro is the second-most affordable eMTB in our lineup, giving riders a hardtail entry point into Giant's electric mountain bike range.",
-    "fullDescription": "The Giant Fathom E+ 1 Pro sits at $4,200, just above the Trance X E+ Elite as the second-lowest-priced electric mountain bike in our 27-model range. It's Giant's hardtail entry point into eMTB riding, pairing a front suspension fork and a rigid rear end with pedal-assist power for trail use rather than being a stripped-down commuter dressed up with knobby tires. Riders who want to try Giant's electric platform without committing to the pricier Trance X E+ or Reign E+ tend to start here, and the $200 gap to the Trance X E+ Elite is small enough that suspension — the Fathom's simpler hardtail frame versus the Trance X E+'s added rear suspension for rougher trails — matters more than price when choosing between them. Outside Giant, the Fathom E+ 1 Pro is also close in price to the Cannondale Moterra Neo 3 at $4,500, an accessible option worth cross-shopping if you decide you want full suspension. Umbra Electric ships the Fathom E+ 1 Pro to the United States, Europe and worldwide, with free shipping included once you clear our $2,000 threshold. Paying with BTC or USDT brings a 10% discount — order through our email form or WhatsApp and our team will confirm stock before anything ships.",
+    "fullDescription": "The Giant Fathom E+ 1 Pro sits at $4,200, just above the Trance X Advanced E+ Elite 3 as the second-lowest-priced electric mountain bike in our 27-model range. It's Giant's hardtail entry point into eMTB riding, pairing a front suspension fork and a rigid rear end with pedal-assist power for trail use rather than being a stripped-down commuter dressed up with knobby tires. Riders who want to try Giant's electric platform without committing to the pricier Trance X E+ or Reign E+ tend to start here, and the $200 gap to the Trance X Advanced E+ Elite 3 is small enough that suspension — the Fathom's simpler hardtail frame versus the Trance X E+'s added rear suspension for rougher trails — matters more than price when choosing between them. Outside Giant, the Fathom E+ 1 Pro is also close in price to the Cannondale Moterra Neo 3 at $4,500, an accessible option worth cross-shopping if you decide you want full suspension. Umbra Electric ships the Fathom E+ 1 Pro to the United States, Europe and worldwide, with free shipping included once you clear our $2,000 threshold. Paying with BTC or USDT brings a 10% discount — order through our email form or WhatsApp and our team will confirm stock before anything ships.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -1660,7 +1675,7 @@
     "categoryName": "Electric Mountain Bikes",
     "price": 5500,
     "description": "The higher-spec build in Giant's Trance X E+ line, priced at $5,500 — a direct price match for the Trek Rail 7 if you're weighing Giant against Trek.",
-    "fullDescription": "Above the entry-level Trance X E+ Elite sits the Trance X E+ 1 Pro, Giant's higher-component build in the same platform, priced at $5,500. That places it in the middle of our electric mountain bike lineup, between the accessible sub-$4,500 builds and the carbon flagships north of $8,000, and it keeps the Trance X E+'s trail-focused geometry while stepping up the drivetrain and suspension components over the Elite. At exactly $5,500, it's priced the same as the Trek Rail 7, giving Giant-versus-Trek shoppers a clean comparison point — the Trance X E+ 1 Pro is built more for all-around trail riding, while the Rail 7 leans toward enduro. It also sits below Giant's own Reign E+ Pro at $6,000, the more enduro-oriented step up in Giant's range, for riders who find the Trance X E+'s intent too tame. Umbra Electric ships the Trance X E+ 1 Pro to the United States, Europe and worldwide, with free shipping included since it clears our $2,000 threshold. Paying with BTC or USDT saves 10%. Our team confirms current stock and exact configuration through the email order form or WhatsApp before your order is finalized.",
+    "fullDescription": "The Trance X E+ 1 Pro is Giant's aluminum-framed, bigger-battery Trance, priced at $5,500, where the Trance X Advanced E+ Elite 3 is the lighter carbon one with a smaller pack. That places it in the middle of our electric mountain bike lineup, between the accessible sub-$4,500 builds and the carbon flagships north of $8,000, and its 625 Wh battery gives it more range than the Elite 3's 400 Wh pack for longer trail days. At exactly $5,500, it's priced the same as the Trek Rail 7, giving Giant-versus-Trek shoppers a clean comparison point — the Trance X E+ 1 Pro is built more for all-around trail riding, while the Rail 7 leans toward enduro. It also sits below Giant's own Reign E+ Pro at $6,000, the more enduro-oriented step up in Giant's range, for riders who find the Trance X E+'s intent too tame. Umbra Electric ships the Trance X E+ 1 Pro to the United States, Europe and worldwide, with free shipping included since it clears our $2,000 threshold. Paying with BTC or USDT saves 10%. Our team confirms current stock and exact configuration through the email order form or WhatsApp before your order is finalized.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -1709,13 +1724,13 @@
   },
   {
     "slug": "giant-trance-x-eplus-elite",
-    "name": "Giant Trance X E+ Elite",
+    "name": "Giant Trance X Advanced E+ Elite 3",
     "brand": "Giant",
     "category": "electric-mountain-bikes",
     "categoryName": "Electric Mountain Bikes",
     "price": 4000,
-    "description": "At $4,000, the Giant Trance X E+ Elite is the single most accessible full-suspension electric mountain bike in our entire 27-model lineup — the entry point into Giant's Trance X E+ platform.",
-    "fullDescription": "No eMTB in our electric mountain bike range is priced lower than the Giant Trance X E+ Elite at $4,000 — it's the floor of a 27-model lineup that runs all the way to $14,000. That doesn't make it a lesser bike; it's the entry build in Giant's Trance X E+ platform, sitting below the higher-spec Trance X E+ 1 Pro, and it still delivers genuine full-suspension trail capability rather than a hybrid kit bike dressed up as an eMTB. It's the natural starting point for a rider new to electric mountain biking who wants to try the format before committing to carbon frames or premium component groups. Just above it in price is the Giant Fathom E+ 1 Pro at $4,200, Giant's accessible-tier hardtail, and comparing the two is worth doing before you decide between the Fathom's simpler frame with no rear shock and the Trance X E+'s full suspension for rougher trails. Umbra Electric ships the Trance X E+ Elite to the United States, Europe and worldwide, with free shipping included above our $2,000 threshold. BTC or USDT payment earns a 10% discount. Our team confirms stock and configuration by email or WhatsApp before you order.",
+    "description": "At $4,000, the Giant Trance X Advanced E+ Elite 3 is the lowest-priced bike in our 27-model electric mountain bike lineup, with a carbon front frame and full suspension.",
+    "fullDescription": "No eMTB in our electric mountain bike range is priced lower than the Giant Trance X Advanced E+ Elite 3 at $4,000 — it's the floor of a 27-model lineup that runs all the way to $14,000. That doesn't make it a lesser bike; it's the entry build in Giant's lighter Trance X Advanced E+ Elite platform, pairing a carbon composite frame and aluminum rear triangle with a slim 400 Wh battery and an 85 Nm SyncDrive Pro2 motor. That makes it lighter-feeling than a big-battery eMTB, at the cost of range: the aluminum Trance X E+ 1 Pro carries a larger 625 Wh pack. It suits trail riders who care more about handling than about all-day battery life. Just above it in price is the Giant Fathom E+ 1 Pro at $4,200, Giant's accessible-tier hardtail, and comparing the two is worth doing before you decide between the Fathom's simpler frame with no rear shock and the Trance X E+'s full suspension for rougher trails. Umbra Electric ships the Trance X Advanced E+ Elite 3 to the United States, Europe and worldwide, with free shipping included above our $2,000 threshold. BTC or USDT payment earns a 10% discount. Our team confirms stock and configuration by email or WhatsApp before you order.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -1725,7 +1740,7 @@
       "giant-trance-x-eplus-elite-4.webp"
     ],
     "sku": "giant-trance-x-eplus-elite",
-    "primaryKeyword": "Giant Trance X E+ Elite",
+    "primaryKeyword": "Giant Trance X Advanced E+ Elite 3",
     "supportingKeywords": [
       "Giant Trance X E+",
       "Giant bikes",
@@ -1735,26 +1750,31 @@
     ],
     "faqs": [
       {
-        "q": "Is the Trance X E+ Elite the most affordable Giant eMTB here?",
-        "a": "At $4,000, the Giant Trance X E+ Elite is the lowest-priced Giant electric mountain bike in our lineup, just below the Fathom E+ 1 Pro. A 10% discount applies for BTC or USDT payment. Our team confirms stock and pricing before checkout."
+        "q": "Is the Trance X Advanced E+ Elite 3 the most affordable Giant eMTB here?",
+        "a": "At $4,000, the Giant Trance X Advanced E+ Elite 3 is the lowest-priced Giant electric mountain bike in our lineup, just below the Fathom E+ 1 Pro. A 10% discount applies for BTC or USDT payment. Our team confirms stock and pricing before checkout."
       },
       {
-        "q": "Where can the Trance X E+ Elite be shipped?",
-        "a": "The Giant Trance X E+ Elite ships to the United States, Europe and worldwide through Umbra Electric, with free shipping included since it's above our $2,000 threshold. A $500 minimum order applies storewide; our team confirms details before you order."
+        "q": "Where can the Trance X Advanced E+ Elite 3 be shipped?",
+        "a": "The Giant Trance X Advanced E+ Elite 3 ships to the United States, Europe and worldwide through Umbra Electric, with free shipping included since it's above our $2,000 threshold. A $500 minimum order applies storewide; our team confirms details before you order."
       },
       {
-        "q": "How does the Trance X E+ Elite compare to the Fathom E+ 1 Pro?",
-        "a": "The Giant Trance X E+ Elite ($4,000) and Fathom E+ 1 Pro ($4,200) are Giant's two most accessible electric mountain bike builds in our range. The key difference is suspension: the Trance X E+ is full suspension, while the Fathom is a hardtail. Our team can walk through geometry and build kit."
+        "q": "How does the Trance X Advanced E+ Elite 3 compare to the Fathom E+ 1 Pro?",
+        "a": "The Giant Trance X Advanced E+ Elite 3 ($4,000) and Fathom E+ 1 Pro ($4,200) are Giant's two most accessible electric mountain bike builds in our range. The key difference is suspension: the Trance is full suspension, while the Fathom is a hardtail. Our team can walk through geometry and build kit."
       },
       {
-        "q": "What kind of riding suits the Trance X E+ Elite?",
-        "a": "The Giant Trance X E+ Elite is a full-suspension eMTB built for trail riding, giving riders entry into the Trance X E+ platform at a lower price than the 1 Pro build above it. Suspension, motor and battery specifics vary by build — confirm configuration with our team."
+        "q": "What kind of riding suits the Trance X Advanced E+ Elite 3?",
+        "a": "The Giant Trance X Advanced E+ Elite 3 is a full-suspension eMTB built for trail riding, with a carbon front frame, an 85 Nm motor and a 400 Wh battery. It favors light, lively handling over maximum range. Confirm size, color and model year with our team."
       },
       {
-        "q": "What's the warranty on the Trance X E+ Elite?",
-        "a": "The Giant Trance X E+ Elite is backed by manufacturer warranty, the same standard applied across every eMTB we sell. It's selected for build quality and long-term ownership rather than price alone; our team can confirm exact coverage before you order."
+        "q": "What's the warranty on the Trance X Advanced E+ Elite 3?",
+        "a": "The Giant Trance X Advanced E+ Elite 3 is backed by manufacturer warranty, the same standard applied across every eMTB we sell. It's selected for build quality and long-term ownership rather than price alone; our team can confirm exact coverage before you order."
       }
-    ]
+    ],
+    "specs": {
+      "motorPower": "Giant SyncDrive Pro2 Mg mid-drive, 85 Nm torque",
+      "battery": "Giant EnergyPak, 400Wh (200Wh range extender compatible)",
+      "range": "21-80 mi (Giant estimate, extreme to ideal conditions)"
+    }
   },
   {
     "slug": "happyrun-g300-pro",
@@ -1764,7 +1784,7 @@
     "categoryName": "Adult Electric Dirt Bikes",
     "price": 3999,
     "description": "The HappyRun G300 Pro is priced at $3,999, HappyRun's higher tier above the SUV E-Bike, leaning further into serious off-road capability for the money.",
-    "fullDescription": "HappyRun splits its electric dirt bike range into two tiers, and the G300 Pro is the higher one — priced at $3,999, exactly $700 above the SUV E-Bike's $3,299, with the difference going toward more serious off-road capability rather than styling. It also happens to land at the same $3,999 price as the Husqvarna EE 5 crossover, though the two serve very different riders: the EE 5 is sized to work as a youth/adult crossover, while the G300 Pro is a full-size machine built squarely for adults. Sitting well under our $5,200 category median, the G300 Pro is positioned as a genuine Sur-Ron alternative for riders who want real trail performance — instant torque, near-silent operation, low maintenance — without paying flagship prices. HappyRun is chosen here for build quality over gimmicks, which matters at this price point where corners are easy to cut. As an off-highway vehicle, the G300 Pro is intended for private land and trail use, not public roads — street legality would require registration, insurance and licensing your state may or may not provide, so ride with a helmet and proper safety gear and confirm local OHV laws first. It ships free to the US, Europe and worldwide.",
+    "fullDescription": "HappyRun splits its electric dirt bike range into two tiers, and the G300 Pro is the higher one — priced at $3,999, exactly $700 above the SUV E-Bike's $3,299, with the difference going toward more serious off-road capability rather than styling. It also happens to land at the same $3,999 price as the Husqvarna EE 5, though the two serve very different riders: the EE 5 is a small kids' motocross bike, while the G300 Pro is a full-size machine built squarely for adults. Sitting well under our $5,200 category median, the G300 Pro is positioned as a genuine Sur-Ron alternative for riders who want real trail performance — instant torque, near-silent operation, low maintenance — without paying flagship prices. HappyRun is chosen here for build quality over gimmicks, which matters at this price point where corners are easy to cut. As an off-highway vehicle, the G300 Pro is intended for private land and trail use, not public roads — street legality would require registration, insurance and licensing your state may or may not provide, so ride with a helmet and proper safety gear and confirm local OHV laws first. It ships free to the US, Europe and worldwide.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -1870,7 +1890,7 @@
     "categoryName": "Kids & Youth Electric Dirt Bikes",
     "price": 3199,
     "description": "The Husqvarna EE 5 Kids shares its platform with the KTM SX-E 5, priced at $3,199 for a mid-tier youth electric dirt bike with power a parent can scale back as skills build.",
-    "fullDescription": "The Husqvarna EE 5 Kids is the dedicated youth build in Husqvarna's EE 5 platform, which also spans a youth/adult crossover model — evidence of a lineup built to grow with a rider rather than get outgrown overnight. It shares close mechanical DNA with the KTM SX-E 5 and Freeride E-XC Junior, both sold at Umbra Electric, and at $3,199 it lands at exactly the same price as the SX-E 5 and the GASGAS MC-E 5 — three mid-tier machines separated mostly by brand character rather than capability. Families wanting more headroom later can step up to the $4,500 KTM Freeride E-XC Junior; those not ready to commit at this level can start a child on the $399 Razor MX350 first. Like every off-highway youth machine we carry, the EE 5 Kids is built for private-land and trail riding under direct adult supervision — it is not street-legal without the registration, insurance and licensing your state may require, and a properly fitted helmet with full protective gear is non-negotiable every time it's ridden. Worldwide shipping covers the US, Europe and beyond, with a 10% discount for BTC or USDT. Submit an order through our email form or WhatsApp and our team verifies stock and pricing before any payment is taken.",
+    "fullDescription": "The Husqvarna EE 5 Kids is Husqvarna's small electric motocross bike for children, with an adjustable seat and six ride modes that let it grow with a young rider rather than get outgrown overnight. It shares close mechanical DNA with the KTM SX-E 5 and Freeride E-XC Junior, both sold at Umbra Electric, and at $3,199 it lands at exactly the same price as the SX-E 5 and the GASGAS MC-E 5 — three mid-tier machines separated mostly by brand character rather than capability. Families wanting more headroom later can step up to the $4,500 KTM Freeride E-XC Junior; those not ready to commit at this level can start a child on the $399 Razor MX350 first. Like every off-highway youth machine we carry, the EE 5 Kids is built for private-land and trail riding under direct adult supervision — it is not street-legal without the registration, insurance and licensing your state may require, and a properly fitted helmet with full protective gear is non-negotiable every time it's ridden. Worldwide shipping covers the US, Europe and beyond, with a 10% discount for BTC or USDT. Submit an order through our email form or WhatsApp and our team verifies stock and pricing before any payment is taken.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -1914,18 +1934,19 @@
       "weight": "40.5 kg (89 lbs) dry",
       "motorPower": "5kW peak, 13.8 Nm torque",
       "battery": "48V, ~907Wh",
-      "chargeTime": "~70 minutes"
+      "chargeTime": "~70 minutes",
+      "seatHeight": "26.1 in (665 mm) standard, adjustable"
     }
   },
   {
     "slug": "husqvarna-ee-5-youth-adult-crossover",
-    "name": "Husqvarna EE 5 (Youth/Adult Crossover)",
+    "name": "Husqvarna EE 5 (Youth Motocross)",
     "brand": "Husqvarna",
     "category": "adult-electric-dirt-bikes",
     "categoryName": "Adult Electric Dirt Bikes",
     "price": 3999,
-    "description": "The Husqvarna EE 5 Youth/Adult Crossover splits the difference between a kids machine and a full adult bike, sized for a growing teen or smaller adult rider, at $3,999.",
-    "fullDescription": "Husqvarna builds the EE 5 platform in two forms — a dedicated kids version and this youth/adult crossover — and the crossover is the one built to actually grow with a rider, sized to work for a teenager moving up or a smaller adult who finds full-size machines like the $6,500 Bonnell 775 MX too much bike. At $3,999, it sits well under our $5,200 category median and shares real DNA with the KTM SX-E 5, a bike it's frequently cross-shopped against for families deciding between the two brands. It happens to land at the exact same price as the HappyRun G300 Pro, though the two are built for very different riders — the G300 Pro is a full-size adult machine, while the EE 5 crossover is specifically sized down. Husqvarna's positioning here leans on that sizing flexibility rather than raw power claims. As an off-highway vehicle, the EE 5 is intended for private-land and trail use, not public roads — riding it street-legally would require registration, insurance and licensing where your state allows it, so always wear a helmet and proper safety gear and check state OHV laws before heading out. It ships to the US, Europe and worldwide, free once the order clears $2,000.",
+    "description": "The Husqvarna EE 5 is a small kids' electric motocross bike with six ride modes and an adjustable seat, in the same class as the KTM SX-E 5, at $3,999.",
+    "fullDescription": "The Husqvarna EE 5 is a kids' electric motocross bike, not a teen or adult machine. It rolls on 12-inch front and 10-inch rear wheels, weighs about 89 pounds and has a standard seat height of 26.1 inches, so an older teenager or adult will be far too big for it. What it does well is grow with a child: the seat height is adjustable and six ride modes let a parent start gently and add power as skills build, up to a 5 kW peak. The 907 Wh battery charges fully in about 70 minutes, which keeps practice days moving. It's in the same class as the KTM SX-E 5 and GASGAS MC-E 5, and families often compare the three. We also list the EE 5 Kids at $3,199, so ask our team which version and model year each price covers before you order. For a teenager or adult, look at our full-size electric dirt bikes instead. As an off-highway vehicle, the EE 5 is intended for private-land and track use, not public roads, so always have the rider wear a helmet and full protective gear, supervise every session and check state OHV laws before heading out. It ships to the US, Europe and worldwide, free since the order clears our $2,000 threshold.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -1935,7 +1956,7 @@
       "husqvarna-ee-5-youth-adult-crossover-4.webp"
     ],
     "sku": "husqvarna-ee-5-youth-adult-crossover",
-    "primaryKeyword": "Husqvarna EE 5 (Youth/Adult Crossover)",
+    "primaryKeyword": "Husqvarna EE 5 (Youth Motocross)",
     "supportingKeywords": [
       "Husqvarna electric dirt bike",
       "youth electric dirt bike",
@@ -1945,8 +1966,8 @@
     ],
     "faqs": [
       {
-        "q": "Who is the Husqvarna EE 5 Youth/Adult Crossover built for?",
-        "a": "The EE 5 crossover splits the difference between a youth electric dirt bike and a full adult machine — instant torque, near-silent operation and low maintenance for trail and track riding, sized to work for a growing teen or a smaller adult rider. It shares DNA with, and is often compared to, the KTM SX-E 5."
+        "q": "Who is the Husqvarna EE 5 built for?",
+        "a": "Children learning motocross. The EE 5 is a small bike with 12-inch and 10-inch wheels, a 26.1-inch standard seat height and six ride modes a parent can step up over time. It's too small for older teens and adults. It is in the same class as, and often compared to, the KTM SX-E 5."
       },
       {
         "q": "What does the EE 5 cost, and is there a crypto discount?",
@@ -1958,13 +1979,20 @@
       },
       {
         "q": "How does the EE 5 compare to the HappyRun G300 Pro?",
-        "a": "Both are priced at $3,999, but they serve different riders — the EE 5 is a Husqvarna electric dirt bike built as a youth/adult crossover, while the G300 Pro is a full-size mid-tier machine aimed squarely at adults. If you're buying for a teenager or a smaller rider, the EE 5's sizing is worth discussing with our team first."
+        "a": "They only share a price. The Husqvarna EE 5 is a small kids' motocross bike, while the HappyRun G300 Pro is a full-size machine aimed at adults that reaches 50 mph. The G300 Pro isn't a bike for a child, and the EE 5 isn't one for an older teen or adult."
       },
       {
         "q": "Does the EE 5 ship to Europe?",
         "a": "Yes, we ship the Husqvarna EE 5 across the United States, Europe and worldwide, free on orders over $2,000 like this one. Our team confirms stock and final pricing with you before payment."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "40.5 kg (89 lbs) dry",
+      "motorPower": "5kW peak, 13.8 Nm torque",
+      "battery": "48V, ~907Wh",
+      "chargeTime": "~70 minutes",
+      "seatHeight": "26.1 in (665 mm) standard, adjustable"
+    }
   },
   {
     "slug": "juiced-crosscurrent-x",
@@ -2406,7 +2434,7 @@
     "categoryName": "Kids & Youth Electric Dirt Bikes",
     "price": 3199,
     "description": "The KTM SX-E 5 (Ages 4-10) is the mid-tier benchmark the Husqvarna EE 5 and GASGAS MC-E 5 are built to match, priced at $3,199 with adjustable, limitable power.",
-    "fullDescription": "KTM's junior electric lineup is the reference point the rest of this category is measured against, and the SX-E 5 is the mid-tier entry — the bike both the Husqvarna EE 5 Kids and GASGAS MC-E 5 share close mechanical DNA with and are priced to match, all three sitting at $3,199. That makes brand preference and dealer support the real deciding factor between them rather than any meaningful capability gap. For a rider who's outgrown the SX-E 5's ceiling, the $4,500 KTM Freeride E-XC Junior is the natural next step up within the same brand family; for a family not ready to spend four figures, the $399 Razor MX350 is a lower-stakes starting point before working up to this tier. As with every youth machine in this collection, the SX-E 5 is an off-highway vehicle intended for private land and trail use under adult supervision — not street-legal without appropriate registration, insurance and licensing where required, and never ridden without a properly fitted helmet and protective gear; check your state's OHV laws before riding off your own property. At $3,199 it clears our $2,000 free-shipping threshold, and we ship it to the US, Europe and worldwide. A 10% discount applies for BTC or USDT payment, confirmed through our email order form or WhatsApp before any charge is made.",
+    "fullDescription": "KTM's junior electric lineup is the reference point the rest of this category is measured against, and the SX-E 5 is the mid-tier entry — the bike both the Husqvarna EE 5 Kids and GASGAS MC-E 5 share close mechanical DNA with and are priced to match, all three sitting at $3,199. That makes brand preference and dealer support the real deciding factor between them rather than any meaningful capability gap. For a rider who's outgrown the SX-E 5's ceiling, the $4,500 KTM Freeride E-XC Junior is the natural next step up within the same brand family; for a family not ready to spend four figures, the $399 Razor MX350 costs far less, but it's rated for ages 13 and up, or 8 and up only in its low-speed setting, so it doesn't suit younger children. Buy for the child you have now rather than working up to this tier. As with every youth machine in this collection, the SX-E 5 is an off-highway vehicle intended for private land and trail use under adult supervision — not street-legal without appropriate registration, insurance and licensing where required, and never ridden without a properly fitted helmet and protective gear; check your state's OHV laws before riding off your own property. At $3,199 it clears our $2,000 free-shipping threshold, and we ship it to the US, Europe and worldwide. A 10% discount applies for BTC or USDT payment, confirmed through our email order form or WhatsApp before any charge is made.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -2947,7 +2975,15 @@
         "q": "What warranty applies to the RadExpand 5 (Folding)?",
         "a": "The RadExpand 5 (Folding) is backed by manufacturer warranty. Because exact specs, colors and configuration can shift between production runs, our team confirms current details, availability and warranty terms with you directly before the order is placed — just reach out by email or WhatsApp."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "62.5 lbs with battery",
+      "motorPower": "750W",
+      "battery": "48V 14Ah (672Wh)",
+      "topSpeed": "20 mph (Class 2)",
+      "range": "25-45 mi estimated",
+      "chargeTime": "6.5 hours"
+    }
   },
   {
     "slug": "rad-power-bikes-radrover-6-plus",
@@ -3064,13 +3100,13 @@
   },
   {
     "slug": "razor-mx350-ages-7plus",
-    "name": "Razor MX350 (Ages 7+)",
+    "name": "Razor MX350 (Ages 13+)",
     "brand": "Razor",
     "category": "kids-electric-dirt-bikes",
     "categoryName": "Kids & Youth Electric Dirt Bikes",
     "price": 399,
-    "description": "At $399, the Razor MX350 (Ages 7+) is the most accessible entry point in our kids electric dirt bike lineup — a low-stakes way to start before stepping up to a KTM.",
-    "fullDescription": "Razor's MX line — MX350, MX400, MX500 and MX650 — is the most accessible entry point into kids electric dirt bikes in our range, sized and speed-limited by age starting at 7 and up, and the MX350 is where that lineup begins. At $399, it's the lowest price in our entire kids and youth electric dirt bike collection, tied with the MX400 and well under the $3,199 category median set by the KTM SX-E 5, Husqvarna EE 5 Kids and GASGAS MC-E 5. That gap is the point: the MX350 lets a first-time rider learn the fundamentals before a family commits to a mid-tier machine. Once a child outgrows it, the next logical move within the Razor MX line is the $499 MX500 for an older rider, or a jump straight to the $3,199 KTM SX-E 5 for meaningfully more adjustable power. Despite its accessible price, the MX350 is still an off-highway vehicle — intended strictly for private land and supervised trail riding, not street-legal without appropriate registration, insurance and licensing where required, and it should never be ridden without a properly fitted helmet and full protective gear; check your local OHV laws first. Paying with BTC or USDT earns a 10% discount. Because it falls under our $2,000 free-shipping threshold, it ships for a flat $248 to the US, Europe or worldwide — order through our email form or WhatsApp and our team confirms stock before payment.",
+    "description": "At $399, the Razor MX350 is the most accessible bike in our youth electric dirt bike lineup, rated 13+ at full speed, with a parent-set 10 mph mode for ages 8 and up.",
+    "fullDescription": "Razor's MX line — MX350, MX400, MX500 and MX650 — is the most accessible entry point into youth electric dirt bikes in our range, and at $399 the MX350 shares the lowest price in it with the MX400. Age matters more than price here. Razor's owner's manual rates the MX350 for ages 13 and up at its full 14 mph speed. A parent-controlled switch limits it to 10 mph, and only in that low-speed setting does Razor list a minimum age of 8. Razor does not recommend it for children under 8, and the maximum rider weight is 140 pounds. The two sealed lead-acid batteries give up to 30 minutes of continuous riding and take up to 12 hours to recharge, so plan on one session per charge. The next step in the Razor line is the $499 MX500, rated for ages 14 and up. The MX350 is an off-highway vehicle for private land only, not street-legal, and it should be ridden under adult supervision on flat, dry ground with a properly fitted helmet and full protective gear; check your local OHV laws first. Paying with BTC or USDT earns a 10% discount. Because it falls under our $2,000 free-shipping threshold, it ships for a flat $248 to the US, Europe or worldwide — order through our email form or WhatsApp and our team confirms stock before payment.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -3080,7 +3116,7 @@
       "razor-mx350-ages-7plus-4.webp"
     ],
     "sku": "razor-mx350-ages-7plus",
-    "primaryKeyword": "Razor MX350 (Ages 7+)",
+    "primaryKeyword": "Razor MX350 (Ages 13+)",
     "supportingKeywords": [
       "Razor MX350",
       "electric dirt bike for kids",
@@ -3102,8 +3138,8 @@
         "a": "Since it's under our $2,000 free-shipping threshold, the Razor MX350 ships for a flat $248 to the United States, Europe or worldwide. If you're ordering multiple bikes or bundling with other gear to cross $2,000 total, shipping becomes free."
       },
       {
-        "q": "Should I start my child on the Razor MX350 or a KTM?",
-        "a": "The MX350 is our most accessible youth electric dirt bike at $399, built for ages 7 and up as a low-stakes way to learn. Once a rider outgrows it, a mid-tier machine like the KTM SX-E 5 (Ages 4-10) at $3,199 offers more adjustable power for continued progression."
+        "q": "What age is the Razor MX350 for?",
+        "a": "Razor's manual rates the MX350 for ages 13 and up at its full 14 mph speed. With the parent-controlled switch set to the 10 mph low-speed setting, the minimum age is 8. The maximum rider weight is 140 pounds in both settings, and Razor says age is only a guide, so consider your child's size and skill too."
       },
       {
         "q": "What warranty applies to the Razor MX350?",
@@ -3122,13 +3158,13 @@
   },
   {
     "slug": "razor-mx400-ages-12plus",
-    "name": "Razor MX400 (Ages 12+)",
+    "name": "Razor MX400 (Ages 13+)",
     "brand": "Razor",
     "category": "kids-electric-dirt-bikes",
     "categoryName": "Kids & Youth Electric Dirt Bikes",
     "price": 399,
-    "description": "The Razor MX400 (Ages 12+) matches the MX350's $399 price but is sized for an older rider, making it an accessible way to get a preteen started on a real electric dirt bike.",
-    "fullDescription": "The MX400 sits alongside the MX350 at the entry point of Razor's MX line — same $399 price, same accessible positioning, but rated for age 12 and up rather than 7 and up, so it's built around a bigger rider from the start rather than a younger one who'll grow into it. That makes the choice between the two mostly about age fit: a family with a preteen just starting out reaches for the MX400, while a younger sibling would size better into the MX350. Above the MX400 in the Razor line sits the $499 MX500 for age 13+ and the $649 MX650 for age 14+, both natural next steps as a rider grows and wants more bike under them; beyond Razor, the $3,199 KTM SX-E 5 is the jump to a mid-tier machine with genuinely more adjustable power. Like every kids and youth electric dirt bike we carry, the MX400 is an off-highway vehicle for private-land and trail riding only — not street-legal without proper registration, insurance and licensing where required, and it should always be ridden under adult supervision with a properly fitted helmet and full protective gear, checked against your state's OHV rules beforehand. A 10% crypto discount applies for BTC or USDT payment. At $399 it ships for a flat $248 to the US, Europe or worldwide; place your order through our email form or WhatsApp and our team confirms pricing and stock first.",
+    "description": "The Razor MX400 matches the MX350 on price, speed and rider limits: $399, 14 mph, rated 13+ at full speed, with a parent-set 10 mph mode for ages 8 and up.",
+    "fullDescription": "The MX400 sits alongside the MX350 at the entry point of Razor's MX line. The two share the same $399 price, and Razor's owner's manual gives them the same limits: ages 13 and up at the full 14 mph speed, or ages 8 and up only when the parent-controlled switch is set to the 10 mph low-speed setting. Both carry a maximum rider weight of 140 pounds, both run for up to 30 minutes of continuous riding and both take up to 12 hours to recharge. That makes the choice between them mostly about styling and what's in stock, not about one suiting an older rider. Above them in the Razor line sit the $499 MX500, rated for ages 14 and up with a 175-pound limit, and the $649 MX650, rated for ages 16 and up with a 220-pound limit. Like every youth electric dirt bike we carry, the MX400 is an off-highway vehicle for private land only — not street-legal, and it should always be ridden under adult supervision with a properly fitted helmet and full protective gear, checked against your state's OHV rules beforehand. A 10% crypto discount applies for BTC or USDT payment. At $399 it ships for a flat $248 to the US, Europe or worldwide; place your order through our email form or WhatsApp and our team confirms pricing and stock first.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -3138,7 +3174,7 @@
       "razor-mx400-ages-12plus-4.webp"
     ],
     "sku": "razor-mx400-ages-12plus",
-    "primaryKeyword": "Razor MX400 (Ages 12+)",
+    "primaryKeyword": "Razor MX400 (Ages 13+)",
     "supportingKeywords": [
       "Razor MX400",
       "kids electric dirt bike",
@@ -3148,7 +3184,7 @@
     ],
     "faqs": [
       {
-        "q": "Is the Razor MX400 street-legal for my 12-year-old to ride to school?",
+        "q": "Is the Razor MX400 street-legal for my 13-year-old to ride to school?",
         "a": "No — the MX400 is strictly an off-highway vehicle for private-land and trail riding, not street-legal without appropriate registration, insurance and licensing where required. Adult supervision, a properly fitted helmet and protective gear are essential, and you should check your state and local OHV laws before riding anywhere off private property."
       },
       {
@@ -3161,7 +3197,7 @@
       },
       {
         "q": "What's the difference between the Razor MX400 and MX500?",
-        "a": "The MX400 is built for ages 12+ at $399, while the Razor MX500 (Ages 13+) steps up slightly in price to $499 for an older rider. Both sit in the accessible end of our kids electric dirt bike range — the age rating is the main factor in choosing between them."
+        "a": "Razor rates the MX400 for ages 13 and up at full speed with a 140-pound rider limit, at $399. The $499 Razor MX500 is rated for ages 14 and up with a 175-pound limit, a 36V motor and a slightly higher 15 mph top speed. Go by your rider's age, weight and experience when choosing between them."
       },
       {
         "q": "Does the Razor MX400 include a warranty?",
@@ -3180,13 +3216,13 @@
   },
   {
     "slug": "razor-mx500-ages-13plus",
-    "name": "Razor MX500 (Ages 13+)",
+    "name": "Razor MX500 (Ages 14+)",
     "brand": "Razor",
     "category": "kids-electric-dirt-bikes",
     "categoryName": "Kids & Youth Electric Dirt Bikes",
     "price": 499,
-    "description": "The Razor MX500 (Ages 13+) is a $499 step up from the MX400, giving a slightly older teen a bit more bike while staying at the accessible end of the range.",
-    "fullDescription": "The MX500 is the third rung in Razor's MX line, rated for age 13 and up and priced $100 above the $399 MX400 — a modest step that matches a modest jump in rider age rather than a leap in category. It sits below the $649 MX650, which tops out the Razor lineup for age 14+, so a family working through the MX line in order typically moves from the MX350 or MX400 to the MX500 and then the MX650 as a child ages up, without ever leaving the accessible end of our kids and youth electric dirt bike range. For a rider ready for meaningfully more power than any Razor offers, the $3,199 KTM SX-E 5 or Husqvarna EE 5 Kids mark the jump to our mid-tier machines. As with every bike in this category, the MX500 is an off-highway vehicle built for private land and trail use, ridden under adult supervision with a properly fitted helmet and full protective gear — it is not street-legal without appropriate registration, insurance and licensing where required, so check your state and local OHV laws before riding. Paying with BTC or USDT gets a 10% discount. At $499 it falls under our $2,000 free-shipping threshold and ships for a flat $248 to the US, Europe or worldwide — order through our email form or WhatsApp and our team confirms current stock and pricing before any payment is taken.",
+    "description": "The Razor MX500 (Ages 14+) is a $499 step up from the MX400, with a 36V motor, a 15 mph top speed and a 175-pound rider weight limit.",
+    "fullDescription": "The MX500 is the third rung in Razor's MX line. Razor's owner's manual rates it for ages 14 and up with a maximum rider weight of 175 pounds, and it's priced $100 above the $399 MX400. The step up is real but modest: a 36V system in place of the smaller bikes' 24V, a 15 mph top speed against 14 mph, and up to 40 minutes of continuous riding against 30. Unlike the MX350 and MX400, it has no lower age rating for younger children, so it isn't a bike to buy early for a child to grow into. It sits below the $649 MX650, which tops out the Razor lineup for ages 16 and up. Riders who want far more power than any Razor offers should look at a properly sized adult machine once they're old enough, not at the small kids' motocross bikes from KTM or Husqvarna, which are built for much younger children. The MX500 is an off-highway vehicle for private land, ridden under adult supervision with a properly fitted helmet and full protective gear — it is not street-legal, so check your state and local OHV laws before riding. Paying with BTC or USDT gets a 10% discount. At $499 it falls under our $2,000 free-shipping threshold and ships for a flat $248 to the US, Europe or worldwide — order through our email form or WhatsApp and our team confirms current stock and pricing before any payment is taken.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -3206,7 +3242,7 @@
     "faqs": [
       {
         "q": "Does the Razor MX500 ship to Europe?",
-        "a": "Yes, we ship the Razor MX500 (Ages 13+) to the United States, Europe and worldwide. At $499 it's well under our $2,000 free-shipping threshold, so it ships for a flat $248 unless bundled with other orders to reach that amount."
+        "a": "Yes, we ship the Razor MX500 (Ages 14+) to the United States, Europe and worldwide. At $499 it's well under our $2,000 free-shipping threshold, so it ships for a flat $248 unless bundled with other orders to reach that amount."
       },
       {
         "q": "Is the Razor MX500 street-legal?",
@@ -3218,7 +3254,7 @@
       },
       {
         "q": "Is the Razor MX500 a step up from the MX400?",
-        "a": "Yes — the MX500 is rated for ages 13+ at $499, just above the $399 Razor MX400 (Ages 12+), making it a natural next step as a rider gets a little older. Both are part of our accessible Razor MX electric dirt bike range for teens still building confidence."
+        "a": "Yes — Razor rates the MX500 for ages 14 and up at $499, just above the $399 Razor MX400, which is rated for ages 13 and up at full speed. The MX500 also raises the rider weight limit from 140 to 175 pounds and runs a 36V motor instead of 24V."
       },
       {
         "q": "What warranty comes with the Razor MX500?",
@@ -3237,13 +3273,13 @@
   },
   {
     "slug": "razor-mx650-ages-14plus",
-    "name": "Razor MX650 (Ages 14+)",
+    "name": "Razor MX650 (Ages 16+)",
     "brand": "Razor",
     "category": "kids-electric-dirt-bikes",
     "categoryName": "Kids & Youth Electric Dirt Bikes",
     "price": 649,
-    "description": "At $649, the Razor MX650 (Ages 14+) tops the Razor MX lineup — the last accessible step before a teen moves up to a $3,199 mid-tier machine like the KTM SX-E 5.",
-    "fullDescription": "The MX650 is the top of the Razor MX line we carry, rated for age 14 and up and priced at $649 — the highest of the four Razor models, though still far below the $3,199 median for this category. It's the natural endpoint for a family that's worked up through the MX350, MX400 and MX500 as a rider aged up, each step a modest price increase matched to a modest bump in age rating rather than a jump in class. Riders who outgrow the MX650's ceiling move next to a mid-tier machine like the $3,199 KTM SX-E 5 or Husqvarna EE 5 Kids, both of which offer meaningfully more adjustable power for a more experienced teen. Even at the top of the Razor range, the MX650 remains an off-highway vehicle intended for private land and supervised trail riding — not street-legal without appropriate registration, insurance and licensing where required, and a properly fitted helmet with full protective gear is essential every time it's ridden; check local OHV laws beforehand. A 10% discount applies for BTC or USDT payment. At $649 it ships for a flat $248 to the US, Europe or worldwide, since it falls under our $2,000 free-shipping threshold; order through our email form or WhatsApp and our team confirms stock and pricing before anything is charged.",
+    "description": "At $649, the Razor MX650 (Ages 16+) tops the Razor MX lineup, with a 17 mph top speed and a 220-pound rider weight limit.",
+    "fullDescription": "The MX650 is the top of the Razor MX line we carry. Razor's owner's manual rates it for ages 16 and up with a maximum rider weight of 220 pounds, and at $649 it's the highest priced of the four Razor models, though still far below most bikes in this category. It's also the fastest, at up to 17 mph, with up to 40 minutes of continuous riding per charge. That 16+ rating is two years above the MX500's, so it isn't the next bike for a 14-year-old who has just got comfortable on a smaller Razor. The higher weight limit makes it the one Razor here that suits many older teens and some adults. Riders who outgrow it should move to a properly sized adult electric dirt bike, not to the small kids' motocross bikes from KTM or Husqvarna, which are built for much younger children. The MX650 remains an off-highway vehicle intended for private land — not street-legal, and a properly fitted helmet with full protective gear is essential every time it's ridden; check local OHV laws beforehand. A 10% discount applies for BTC or USDT payment. At $649 it ships for a flat $248 to the US, Europe or worldwide, since it falls under our $2,000 free-shipping threshold; order through our email form or WhatsApp and our team confirms stock and pricing before anything is charged.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -3267,7 +3303,7 @@
         "a": "Yes — at $649, the Razor MX650 comfortably clears our $500 minimum order on its own, so it can be ordered by itself rather than needing to be paired with another item."
       },
       {
-        "q": "Can a 14-year-old ride the Razor MX650 on the street?",
+        "q": "Can a 16-year-old ride the Razor MX650 on the street?",
         "a": "No — the MX650 is an off-highway vehicle for private-land and trail use only, not street-legal without appropriate registration, insurance and licensing where required. Riding should always be supervised by an adult, with a properly fitted helmet and full protective gear, and local OHV laws checked beforehand."
       },
       {
@@ -3276,7 +3312,7 @@
       },
       {
         "q": "How does the Razor MX650 compare to the MX500?",
-        "a": "The MX650 is rated for ages 14+ at $649, a step up from the $499 Razor MX500 (Ages 13+) for an older, more experienced teen rider. Both sit at the accessible end of our kids electric dirt bike range before stepping up to a mid-tier machine like the KTM SX-E 5."
+        "a": "Razor rates the MX650 for ages 16 and up with a 220-pound rider limit at $649. The $499 Razor MX500 is rated for ages 14 and up with a 175-pound limit. The MX650 is also faster, at up to 17 mph against 15 mph, so it suits an older, more experienced teen."
       },
       {
         "q": "Does the Razor MX650 come with a warranty?",
@@ -3285,7 +3321,11 @@
     ],
     "specs": {
       "recommendedAge": "16+ (Razor manual)",
-      "maxRiderWeight": "220 lbs"
+      "maxRiderWeight": "220 lbs",
+      "weight": "92.7 lbs (retailer-listed)",
+      "battery": "36V sealed lead-acid",
+      "topSpeed": "17 mph",
+      "range": "up to 40 minutes of continuous riding"
     }
   },
   {
@@ -3335,7 +3375,15 @@
         "q": "Does the Warrior Pro ship to Europe?",
         "a": "Yes, we ship the RFN Warrior Pro across the United States, Europe and worldwide, free on orders over $2,000 like this one. Our team confirms stock and pricing before payment, wherever you're located."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~200 lbs (dealer-listed)",
+      "motorPower": "15kW peak",
+      "battery": "74V 40Ah (2,960Wh), quick-swap",
+      "topSpeed": "56 mph",
+      "range": "up to 50 mi claimed",
+      "chargeTime": "2-4 hours"
+    }
   },
   {
     "slug": "ride1up-lmt-d",
@@ -3384,7 +3432,14 @@
         "q": "Is the LMT'D covered by warranty?",
         "a": "Yes — the LMT'D carries the manufacturer warranty. Umbra Electric selects every Ride1Up model for build quality and long-term ownership, and our team confirms current spec and warranty terms before your order is placed. Reach out by email or WhatsApp if any questions come up after delivery."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "55 lbs (advertised)",
+      "motorPower": "750W, 90 Nm torque",
+      "battery": "48V 14Ah (672Wh)",
+      "topSpeed": "28 mph pedal-assist, 20 mph throttle",
+      "range": "30-50 mi (manufacturer estimate)"
+    }
   },
   {
     "slug": "ride1up-portola-folding",
@@ -3433,7 +3488,15 @@
         "q": "What warranty comes with the Ride1Up Portola Folding?",
         "a": "The Ride1Up Portola Folding carries manufacturer warranty coverage. Exact specifications and configuration options can vary, so our team verifies current details, color availability and warranty terms with you before the order is confirmed — reach out by email or WhatsApp to check current stock."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~71 lbs with 15Ah battery",
+      "motorPower": "750W, 90 Nm torque",
+      "battery": "48V 10Ah (480Wh) or 15Ah (720Wh)",
+      "topSpeed": "28 mph pedal-assist, 20 mph throttle",
+      "range": "25-45 mi (10Ah) or 30-60 mi (15Ah), manufacturer estimate",
+      "chargeTime": "~5 hours (10Ah) or ~7.5 hours (15Ah)"
+    }
   },
   {
     "slug": "ride1up-prodigy",
@@ -3482,7 +3545,14 @@
         "q": "What warranty comes with the Prodigy?",
         "a": "The Prodigy is backed by the manufacturer warranty. Umbra Electric chooses every Ride1Up model for build quality and long-term ownership, and current spec and warranty terms are confirmed with our team before your order ships. Our team stays reachable by email or WhatsApp for any post-purchase questions."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~58 lbs",
+      "motorPower": "Brose TF Sprinter mid-drive, 250W nominal, 950W peak, 90 Nm torque",
+      "battery": "36V 14Ah (504Wh)",
+      "topSpeed": "28 mph pedal-assist (Class 3)",
+      "range": "30-50 mi (manufacturer estimate)"
+    }
   },
   {
     "slug": "ride1up-prodigy-st",
@@ -3531,7 +3601,14 @@
         "q": "Is the Prodigy ST covered by warranty?",
         "a": "Yes, it's covered under the manufacturer warranty. Umbra Electric selects every Ride1Up model for build quality and long-term ownership, and our team confirms exact spec and current warranty terms before you order. Our team is happy to answer any follow-up questions by email or WhatsApp."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~58 lbs",
+      "motorPower": "Brose TF Sprinter mid-drive, 250W nominal, 950W peak, 90 Nm torque",
+      "battery": "36V 14Ah (504Wh)",
+      "topSpeed": "28 mph pedal-assist (Class 3)",
+      "range": "30-50 mi (manufacturer estimate)"
+    }
   },
   {
     "slug": "ride1up-revv-1",
@@ -3577,7 +3654,14 @@
         "q": "What warranty applies to the Revv 1?",
         "a": "The Revv 1 carries the manufacturer warranty. Umbra Electric selects every Ride1Up model for build quality and long-term ownership, and our team confirms current spec and warranty terms before your order is finalized. Reach out by email or WhatsApp if any questions come up after delivery."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "93 lbs (full-suspension version)",
+      "motorPower": "Bafang 52V geared hub motor, 100 Nm torque",
+      "battery": "52V 20Ah (1,040Wh)",
+      "topSpeed": "28 mph pedal-assist (off-road mode is faster)",
+      "range": "30-60 mi (manufacturer estimate)"
+    }
   },
   {
     "slug": "ride1up-rift",
@@ -3626,7 +3710,13 @@
         "q": "Is the Ride1Up Rift covered by warranty?",
         "a": "Yes — the Ride1Up Rift comes with its manufacturer warranty. Every bike we carry, including this one, is chosen for long-term ownership rather than short-lived novelty. If you need specific coverage documentation, reach out to our team by email or WhatsApp before placing your order."
       }
-    ]
+    ],
+    "specs": {
+      "motorPower": "750W, 95 Nm torque",
+      "battery": "48V 20Ah (960Wh)",
+      "topSpeed": "28 mph pedal-assist, 20 mph throttle",
+      "range": "45-60 mi (manufacturer estimate)"
+    }
   },
   {
     "slug": "ride1up-turris",
@@ -3675,7 +3765,14 @@
         "q": "What warranty comes with the Turris?",
         "a": "The Turris is backed by the manufacturer warranty. Umbra Electric chooses every Ride1Up model for build quality and long-term ownership, and our team confirms current spec and warranty terms with you before your order ships. Our team stays reachable by email or WhatsApp for any post-purchase questions."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "61 lbs",
+      "motorPower": "750W, 90 Nm torque",
+      "battery": "48V 14Ah (672Wh)",
+      "topSpeed": "28 mph pedal-assist, 20 mph throttle",
+      "range": "30-50 mi (manufacturer estimate)"
+    }
   },
   {
     "slug": "santa-cruz-bullit-cc-x0-axs",
@@ -3724,7 +3821,12 @@
         "q": "What warranty does the Bullit CC X0 AXS carry?",
         "a": "The Santa Cruz Bullit CC X0 AXS is backed by manufacturer warranty, consistent with every eMTB we sell. It's selected for build quality and long-term ownership rather than spec-sheet claims alone; reach out to our team before ordering to confirm the specific warranty terms and coverage."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "49.1 lbs (22.3 kg) air shock, 49.9 lbs (22.6 kg) coil",
+      "motorPower": "Shimano EP801 mid-drive, 85 Nm torque",
+      "battery": "Shimano 630Wh, integrated"
+    }
   },
   {
     "slug": "santa-cruz-heckler-carbon-cc-x0-axs",
@@ -3773,7 +3875,12 @@
         "q": "What warranty comes with the Heckler Carbon CC X0 AXS?",
         "a": "The Santa Cruz Heckler Carbon CC X0 AXS is covered by manufacturer warranty, the same standard held across our full eMTB lineup. It's chosen for build quality and long-term ownership; contact our team before ordering to confirm exact coverage terms."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "47.4 lbs (21.5 kg)",
+      "motorPower": "Shimano EP801 mid-drive, 85 Nm torque",
+      "battery": "720Wh"
+    }
   },
   {
     "slug": "santa-cruz-heckler-sl-c-gx-axs",
@@ -3822,7 +3929,12 @@
         "q": "What warranty applies to the Heckler SL C GX AXS?",
         "a": "The Santa Cruz Heckler SL C GX AXS is backed by manufacturer warranty, in line with every eMTB we carry. It's selected for build quality and long-term ownership rather than headline specs alone; our team can confirm exact coverage terms before you order."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "42.6 lbs (19.3 kg)",
+      "motorPower": "Fazua Ride 60 mid-drive, 60 Nm torque",
+      "battery": "430Wh, integrated"
+    }
   },
   {
     "slug": "santa-cruz-heckler-sl-cc-x0-axs",
@@ -3832,7 +3944,7 @@
     "categoryName": "Electric Mountain Bikes",
     "price": 14000,
     "description": "At $14,000, the Santa Cruz Heckler SL CC X0 AXS is the single most expensive electric mountain bike in our entire 27-model lineup — Santa Cruz's flagship SL build.",
-    "fullDescription": "No eMTB in our range costs more than the Santa Cruz Heckler SL CC X0 AXS, priced at $14,000 against a category that starts at $4,000 with the Giant Trance X E+ Elite. It's the top of the Heckler SL line, pairing the top-tier CC carbon frame with an X0 AXS wireless drivetrain — a step above the Heckler SL C GX AXS at $10,500 and the standard, full-power Heckler Carbon CC X0 AXS at $9,500 in the same family. At this price it sits closest to the Trek Rail 9.9 XTR at $11,500 and the Yeti 160E T2 at $12,500, the other two flagship-tier builds nearest the top of our range, all aimed at riders who want the single best component spec their brand offers rather than the best value. Santa Cruz's Heckler SL is generally cross-shopped against Yeti's 160E and Pivot's Shuttle LT by riders unwilling to compromise on suspension feel at any price. Umbra Electric ships the Heckler SL CC X0 AXS to the United States, Europe and worldwide, with free shipping included well above our $2,000 threshold. A 10% discount applies for BTC or USDT payment. At this price point especially, our team confirms stock and exact configuration before any payment is taken.",
+    "fullDescription": "No eMTB in our range costs more than the Santa Cruz Heckler SL CC X0 AXS, priced at $14,000 against a category that starts at $4,000 with the Giant Trance X Advanced E+ Elite 3. It's the top of the Heckler SL line, pairing the top-tier CC carbon frame with an X0 AXS wireless drivetrain — a step above the Heckler SL C GX AXS at $10,500 and the standard, full-power Heckler Carbon CC X0 AXS at $9,500 in the same family. At this price it sits closest to the Trek Rail 9.9 XTR at $11,500 and the Yeti 160E T2 at $12,500, the other two flagship-tier builds nearest the top of our range, all aimed at riders who want the single best component spec their brand offers rather than the best value. Santa Cruz's Heckler SL is generally cross-shopped against Yeti's 160E and Pivot's Shuttle LT by riders unwilling to compromise on suspension feel at any price. Umbra Electric ships the Heckler SL CC X0 AXS to the United States, Europe and worldwide, with free shipping included well above our $2,000 threshold. A 10% discount applies for BTC or USDT payment. At this price point especially, our team confirms stock and exact configuration before any payment is taken.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -3871,7 +3983,12 @@
         "q": "What warranty does the Heckler SL CC X0 AXS carry?",
         "a": "The Santa Cruz Heckler SL CC X0 AXS is covered by manufacturer warranty, the same standard applied across our full range. At this price point especially, it's chosen for build quality and long-term ownership; our team can confirm exact terms before you order."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "41.9 lbs (19.0 kg)",
+      "motorPower": "Fazua Ride 60 mid-drive, 60 Nm torque",
+      "battery": "430Wh, integrated"
+    }
   },
   {
     "slug": "scott-patron-eride-900-tuned",
@@ -3920,7 +4037,12 @@
         "q": "What warranty comes with the Patron eRIDE 900 Tuned?",
         "a": "The Scott Patron eRIDE 900 Tuned is covered by manufacturer warranty, consistent with every eMTB in our range. It's chosen for build quality and long-term ownership rather than headline numbers; reach out to our team for exact coverage terms and duration before you order."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~24 kg (53 lbs)",
+      "motorPower": "Bosch Performance Line CX mid-drive",
+      "battery": "Bosch PowerTube, 750Wh"
+    }
   },
   {
     "slug": "scott-ransom-eride-900-tuned",
@@ -4018,7 +4140,15 @@
         "q": "What warranty is included with the Segway Muxi Folding?",
         "a": "The Segway Muxi Folding is covered by manufacturer warranty. Because exact specs, colors and configuration can vary by production run, our team confirms current details and availability with you directly before your order is placed — get in touch by email or WhatsApp to check current stock."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "84 lbs with battery",
+      "motorPower": "750W nominal, 1,500W peak, 80 Nm torque",
+      "battery": "48V 15Ah (717Wh)",
+      "topSpeed": "20 mph (23 mph in Class 3 mode)",
+      "range": "38-59 mi tested, up to 80 mi claimed",
+      "chargeTime": "~5.5 hours"
+    }
   },
   {
     "slug": "segway-myon",
@@ -4067,7 +4197,15 @@
         "q": "Is the Myon covered by warranty?",
         "a": "Yes, the Myon is backed by the manufacturer warranty. Umbra Electric selects every Segway model for build quality and long-term ownership, and our team confirms current spec and warranty terms before your order is finalized. Our team is happy to answer any follow-up questions by email or WhatsApp."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~73-75 lbs",
+      "motorPower": "500W nominal, 1,500W peak, 85 Nm torque",
+      "battery": "48V 15Ah (720Wh)",
+      "topSpeed": "28 mph (Class 3) / 20 mph (Class 1 and 2)",
+      "range": "up to 80 mi claimed",
+      "chargeTime": "~5.5 hours"
+    }
   },
   {
     "slug": "segway-xaber-300-black-diamond",
@@ -4116,7 +4254,16 @@
         "q": "Is the Segway Xaber 300 street legal?",
         "a": "No — it's an off-highway vehicle for private-land and trail use, not public roads. It isn't street-legal without the registration, insurance and licensing your state may require, so always wear a helmet and proper gear and check local OHV laws first."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "187 lbs (85 kg) with battery",
+      "motorPower": "8kW nominal, 21kW peak",
+      "battery": "72V 44Ah (~3,170Wh)",
+      "topSpeed": "60 mph",
+      "range": "31-44 mi depending on ride mode (up to 62 mi claimed)",
+      "chargeTime": "6 hours",
+      "recommendedAge": "18+ (Segway)"
+    }
   },
   {
     "slug": "segway-xaber-300-shred-velvet",
@@ -4165,7 +4312,16 @@
         "q": "Does the Shred Velvet ship to Europe?",
         "a": "Yes, it ships across the United States, Europe and worldwide, free on this order since it's over $2,000. Our team always confirms stock and pricing before you pay."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "187 lbs (85 kg) with battery",
+      "motorPower": "8kW nominal, 21kW peak",
+      "battery": "72V 44Ah (~3,170Wh)",
+      "topSpeed": "60 mph",
+      "range": "31-44 mi depending on ride mode (up to 62 mi claimed)",
+      "chargeTime": "6 hours",
+      "recommendedAge": "18+ (Segway)"
+    }
   },
   {
     "slug": "serial-1-mosh-cty",
@@ -4214,7 +4370,15 @@
         "q": "What warranty applies to the Mosh/Cty?",
         "a": "The Mosh/Cty is covered under the manufacturer warranty. Umbra Electric selects every Serial 1 model for build quality and long-term ownership, and our team confirms exact spec and current warranty terms before your order is finalized. Reach out by email or WhatsApp if any questions come up after delivery."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "48.3 lbs (21.9 kg), size L",
+      "motorPower": "Brose S Mag mid-drive, 250W continuous, 90 Nm torque",
+      "battery": "529Wh, removable",
+      "topSpeed": "20 mph pedal-assist",
+      "range": "35-105 mi (manufacturer estimate)",
+      "chargeTime": "4.7 hours (full), 2.6 hours (75%)"
+    }
   },
   {
     "slug": "serial-1-mosh-cty-evo",
@@ -4567,7 +4731,7 @@
     "categoryName": "Electric Road & Gravel Bikes",
     "price": 9500,
     "description": "At $9,500, the Turbo Creo SL Expert EVO is the highest-priced model across our entire electric road and gravel lineup — Specialized's flagship build on the Creo SL platform.",
-    "fullDescription": "The Turbo Creo SL Expert EVO is Specialized's flagship build on the Turbo Creo SL platform, and at $9,500 it's the most expensive bike across all nine models in our electric road and gravel category — nearly $2,000 above the next-highest model, its own sibling the Turbo Creo SL Comp Carbon at $7,500, and more than double the price of bikes like the Giant Revolt E+ Pro or Cannondale Synapse Neo Carbon 2, both $4,500. That gap buys the top component spec on the same lightweight-assist platform, part of a Specialized Turbo range that also covers eMTBs, gravel and commuter builds. It rides as a genuine electric road bike — real drop-bar handling and pedaling effort, with assist tuned for endurance and long-distance days rather than short errands, extending range on bigger routes and steeper climbs instead of replacing the ride. If the flagship price is more than you need, the Comp Carbon shares the same Turbo Creo SL platform at a lower tier. Umbra Electric ships the Expert EVO to the United States, Europe and worldwide at no extra cost. Our team confirms current spec, color and stock over email or WhatsApp before any payment is taken.",
+    "fullDescription": "The Turbo Creo SL Expert EVO is Specialized's flagship build on the Turbo Creo SL platform, and at $9,500 it's the most expensive bike across all nine models in our electric road and gravel category — nearly $2,000 above the next-highest model, its own sibling the Turbo Creo SL Comp Carbon at $7,500, and more than double the price of bikes like the Giant Revolt E+ Pro or Cannondale Synapse Neo Allroad 2, both $4,500. That gap buys the top component spec on the same lightweight-assist platform, part of a Specialized Turbo range that also covers eMTBs, gravel and commuter builds. It rides as a genuine electric road bike — real drop-bar handling and pedaling effort, with assist tuned for endurance and long-distance days rather than short errands, extending range on bigger routes and steeper climbs instead of replacing the ride. If the flagship price is more than you need, the Comp Carbon shares the same Turbo Creo SL platform at a lower tier. Umbra Electric ships the Expert EVO to the United States, Europe and worldwide at no extra cost. Our team confirms current spec, color and stock over email or WhatsApp before any payment is taken.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -4595,8 +4759,8 @@
         "a": "Yes, this electric road bike ships to the United States, Europe and worldwide, and at $9,500 it qualifies for free shipping under our $2,000 threshold policy. Orders below that threshold ship for a flat $248, with a $500 minimum on every order."
       },
       {
-        "q": "How does the Turbo Creo SL Expert EVO compare to the Cannondale Synapse Neo Carbon 2?",
-        "a": "Both are electric road bikes for endurance riding, but the Expert EVO is Specialized's flagship at $9,500, while the Synapse Neo Carbon 2 is a more accessible entry point at $4,500. If you want the highest-spec build in our road lineup, the Expert EVO is it."
+        "q": "How does the Turbo Creo SL Expert EVO compare to the Cannondale Synapse Neo Allroad 2?",
+        "a": "Both are electric road bikes for endurance riding, but the Expert EVO is Specialized's flagship at $9,500, while the Synapse Neo Allroad 2 is a more accessible entry point at $4,500. If you want the highest-spec build in our road lineup, the Expert EVO is it."
       },
       {
         "q": "What makes the Expert EVO a flagship model?",
@@ -5630,7 +5794,7 @@
     "categoryName": "Electric Road & Gravel Bikes",
     "price": 4000,
     "description": "Trek's Domane+ ALR 5 electric road bike is one of the more affordable models in our lineup at $4,000 — the bike Trek positions directly against Specialized's Turbo Creo SL.",
-    "fullDescription": "The Domane+ ALR 5 is Trek's electric road bike, and Trek's own lineup describes the Domane+ as the model built to compete directly with Specialized's Turbo Creo SL platform — here, that means going up against the $7,500 Turbo Creo SL Comp Carbon and $9,500 Expert EVO at a considerably lower $4,000. That makes the Domane+ ALR 5 one of the more accessible entries in our nine-model electric road and gravel range, undercutting even the Giant Defy Advanced E+ 0 ($5,500) and its own Cannondale rival, the Synapse Neo Carbon 2 ($4,500). It's built as a genuine road bike first — quick handling, drop bars, real pedaling effort — with lightweight assist held in reserve for longer days, more climbing, or stringing together back-to-back rides rather than replacing the work of pedaling. If gravel and mixed surfaces are more your route, Trek's own Checkpoint+ SL 5 sits in the same lineup as the adventure-ready counterpart. Umbra Electric ships the Domane+ ALR 5 to the United States, Europe and worldwide, with a 10% discount for paying in BTC or USDT. Our team confirms exact pricing, color and current stock over email or WhatsApp before any payment is collected.",
+    "fullDescription": "The Domane+ ALR 5 is Trek's electric road bike, and Trek's own lineup describes the Domane+ as the model built to compete directly with Specialized's Turbo Creo SL platform — here, that means going up against the $7,500 Turbo Creo SL Comp Carbon and $9,500 Expert EVO at a considerably lower $4,000. That makes the Domane+ ALR 5 one of the more accessible entries in our nine-model electric road and gravel range, undercutting even the Giant Defy Advanced E+ 0 ($5,500) and its own Cannondale rival, the Synapse Neo Allroad 2 ($4,500). It's built as a genuine road bike first — quick handling, drop bars, real pedaling effort — with lightweight assist held in reserve for longer days, more climbing, or stringing together back-to-back rides rather than replacing the work of pedaling. If gravel and mixed surfaces are more your route, Trek's own Checkpoint+ SL 5 sits in the same lineup as the adventure-ready counterpart. Umbra Electric ships the Domane+ ALR 5 to the United States, Europe and worldwide, with a 10% discount for paying in BTC or USDT. Our team confirms exact pricing, color and current stock over email or WhatsApp before any payment is collected.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [

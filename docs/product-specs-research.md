@@ -99,7 +99,7 @@ Batch 1 was mostly built from search summaries, not direct page reads. Reading t
 
 ### No specs added - no matching real model found
 
-- **emortal-rogue-mx-01**, **emortal-rogue-mx-01-fat-tire-off-road**: no EMORTAL brand or model found.
+- **emortal-rogue-mx-01**, **emortal-rogue-mx-01-fat-tire-off-road**: WRONG, see the correction under Batch 4.
 - **giant-defy-advanced-eplus-0**: closest is the Defy Advanced E+ Elite 0, listed by Giant US at
   $9,900-12,000 against $5,500 here.
 - **giant-talon-eplus-29-jr**: Giant's junior Talon E+ comes in 24 and 26 only.
@@ -164,6 +164,54 @@ kids-electric-dirt-bike-buying-guide-by-age) still use the lower ages.
 
 ---
 
-## Batch 4 (products 61-80)
+## Batch 4 (products 61-80) and listing identification - done 2026-12-24
+
+19/20 got specs (`scripts/specs-batch4.mjs`).
+
+| Product | Source | Read directly? |
+|---|---|---|
+| Razor MX650 | Razor manual (age, limit); weight, speed, battery from search summary | Partly |
+| RFN Warrior Pro | howlingmoto.com, chargedcycleworks.com (SX-E15) | Yes |
+| Ride1Up LMT'D, Portola, Prodigy (x2), Revv 1, Rift, Turris | ride1up.com, electricbikereview.com (current V2 / 02 / FS versions) | Yes |
+| Santa Cruz Bullit, Heckler SL (x2) | santacruzbicycles.com MY24 pages | Yes |
+| Santa Cruz Heckler | santacruzbicycles.com via search summary | No |
+| Scott Patron eRIDE 900 Tuned | bike-magazin.de | Yes |
+| Segway Muxi, Myon | electricbikereview.com | Yes |
+| Segway Xaber 300 (x2) | segway.com; mode-by-mode range from search summary | Mostly |
+| Serial 1 Mosh/Cty | Serial 1 support page and Locally via search summary | No |
+| RadExpand 5 | electricbikereview.com. Owner confirmed with supplier and chose to keep selling; CPSC warning above still stands | Yes |
+
+### Correction: EMORTAL is a real brand
+
+Batch 2 wrongly said no EMORTAL brand or model exists. It does: emortalbikes.com sells the Rogue MX-01
+(3,000W mid-drive, 48V 23Ah, 37 mph) at $959, list $1,499, against $2,999 here. No separate "Fat Tire
+Off-Road" version was found, and our two listings use the same photo.
+
+### Listings now matched to a real model (`scripts/fix-razor-ages-and-model-names.mjs`)
+
+| Slug | Now named | Evidence |
+|---|---|---|
+| giant-trance-x-eplus-elite | Giant Trance X Advanced E+ Elite 3 | Main photo is the Helios Orange Elite 3 (giant-bicycles.com/ca, 2024). Photos 2-4 are other Elite trims |
+| cannondale-synapse-neo-carbon-2 | Cannondale Synapse Neo Allroad 2 | Photo matches the grey C67134U; cannondale.com. Retails at $6,049 at REI |
+| husqvarna-ee-5-youth-adult-crossover | Husqvarna EE 5 (Youth Motocross) | Photos 2-4 are the EE 5, photo 1 is a smaller EE model. Same bike as husqvarna-ee-5-kids ($3,199) |
+
+### Still unmatched - needs the supplier's exact model, price and photos
+
+| Slug | What the photos show | Closest real model |
+|---|---|---|
+| ktm-freeride-e-xc-junior ($4,500, kids) | The full-size adult Freeride E-XC (245 lbs) | KTM's kids range is SX-E 2, 3 and 5 |
+| giant-talon-eplus-29-jr ($1,299, kids) | Four different non-electric Giant Talon bikes | Giant Talon E+ Jr 24 or 26 (2023) |
+| cannondale-trail-neo-1-jr ($1,599, kids) | The adult Trail Neo 1 | Trail Neo 1, about GBP 4,300; not sold in the US at launch |
+| aventon-sinch-jr-kids-folding ($799, kids) | Adult Aventon Sinch models and one Orbea | Aventon Sinch.2, already listed |
+| giant-defy-advanced-eplus-0 ($5,500) | Defy Advanced E+ Elite | Elite 1 $9,900 or Elite 0 $12,000 (giant-bicycles.com/us) |
+| happyrun-suv-e-bike ($3,299) | Four different bikes, one branded Likebike | HappyRun G60 / G60 Pro, about $1,100-1,800 |
+| scott-ransom-eride-900-tuned ($9,500) | Not checked | Scott's Ransom eRIDE is 910 / 920; "900 Tuned" is the Patron |
+
+**segway-muxi-folding**: the Muxi is real but does not fold (it is a compact cargo bike), yet it is named and
+categorised as folding.
+
+---
+
+## Batch 5 (products 81-100)
 
 Not yet started.
