@@ -104,9 +104,10 @@
       }
     ],
     "specs": {
-      "weight": "88 kg (194 lbs) with battery",
-      "motorPower": "23kW (31 hp) peak, 601 Nm torque",
-      "battery": "97.2V 35Ah (~3,402Wh)",
+      "weight": "185-198 lbs with battery (dealer listings vary)",
+      "motorPower": "25kW (34 hp) peak",
+      "battery": "98V 35Ah (~3,400Wh)",
+      "topSpeed": "up to 65 mph (MX) / up to 80 mph (Standard)",
       "chargeTime": "~2 hours (20-80%)"
     }
   },
@@ -385,7 +386,8 @@
       "motorPower": "500W nominal, 750W peak",
       "battery": "48V 14Ah (672Wh)",
       "topSpeed": "20 mph (Class 2)",
-      "range": "up to 55 mi PAS claimed"
+      "range": "up to 55 mi PAS claimed",
+      "chargeTime": "4-5 hours"
     }
   },
   {
@@ -748,12 +750,7 @@
         "q": "What warranty comes with the Cannondale Synapse Neo Carbon 2?",
         "a": "Every Synapse Neo Carbon 2 sold through Umbra Electric includes manufacturer warranty coverage. As with every bike we carry, it's selected for build quality and long-term ownership, and our team can walk you through the coverage details, exact spec and color options before you place your order."
       }
-    ],
-    "specs": {
-      "motorPower": "600W (Bosch Performance Line Sprint, 55 Nm)",
-      "battery": "Bosch Compact PowerTube, 400Wh (+250Wh range extender optional)",
-      "topSpeed": "assist cuts out at 28 mph (US)"
-    }
+    ]
   },
   {
     "slug": "cannondale-topstone-neo-carbon-1",
@@ -805,7 +802,6 @@
       "weight": "17.8 kg (39.2 lbs)",
       "motorPower": "250W nominal, 850W peak in Turbo (Bosch Performance Line CX, up to 85 Nm)",
       "battery": "Bosch PowerTube, 500Wh",
-      "topSpeed": "assist cuts out at ~15.5 mph (25 km/h, EU spec)",
       "range": "~45-141 km (28-88 mi) claimed, Turbo to Eco"
     }
   },
@@ -959,12 +955,12 @@
       }
     ],
     "specs": {
-      "weight": "~183 lbs",
-      "motorPower": "10kW rated, 25kW peak (dealer listings vary: 10-16kW rated)",
-      "battery": "72V 50Ah (~3,600Wh)",
-      "topSpeed": "~60-70 mph (dealer listings vary)",
-      "range": "~62 mi @ 25 mph, 93+ mi @ 15 mph (dealer claim)",
-      "chargeTime": "~3.5 hours (20-90%)"
+      "weight": "183 lbs",
+      "motorPower": "25kW peak",
+      "battery": "72V 50Ah (3,600Wh)",
+      "topSpeed": "62 mph (dealer-listed)",
+      "range": "62 mi @ 25 mph, 100 mi @ 15 mph (dealer claim)",
+      "chargeTime": "3.5 hours (20-90%)"
     }
   },
   {
@@ -1016,12 +1012,12 @@
       }
     ],
     "specs": {
-      "weight": "~139 lbs",
+      "weight": "155 lbs (dealer-listed)",
       "motorPower": "5kW rated, 12kW peak",
-      "battery": "72V 40Ah (~2,880Wh)",
-      "topSpeed": "60 mph (off-road) / 20 mph (city mode)",
-      "range": "50+ mi @ 25 mph, 90+ mi @ 15 mph (dealer claim)",
-      "chargeTime": "~2-3 hours (20-90%)"
+      "battery": "72V 40Ah (2,880Wh)",
+      "topSpeed": "60 mph (off-road only)",
+      "range": "50+ mi @ 25 mph (dealer claim)",
+      "chargeTime": "2 hours (20-90%)"
     }
   },
   {
@@ -1128,7 +1124,15 @@
         "q": "What makes the Model R different from the Model C?",
         "a": "The Model R sits a step up from the Model C in Electric Bike Company's mid-tier commuter range, built for everyday range, comfort and effortless riding. It's a long range electric bike option for riders who want extra range headroom on top of the brand's signature cruiser feel."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "57 lbs (25.9 kg)",
+      "motorPower": "500W nominal, 1,250W peak, 60 Nm torque",
+      "battery": "48V 11.6Ah (557Wh) standard, larger packs optional",
+      "topSpeed": "20 mph as shipped, programmable to 28 mph pedal-assist",
+      "range": "25-100 mi estimated (depends on battery option and assist level)",
+      "chargeTime": "3.5 hours (standard battery)"
+    }
   },
   {
     "slug": "electric-bike-company-model-s",
@@ -1177,7 +1181,15 @@
         "q": "Is the Model S backed by a warranty?",
         "a": "Yes, the Model S carries the manufacturer warranty. As with every model Umbra Electric carries, it's selected for build quality and long-term ownership, and exact configuration and color options are confirmed with our team before your order ships. Our team stays reachable by email or WhatsApp for any post-purchase questions."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "60.6 lbs (27.5 kg)",
+      "motorPower": "500W nominal, 1,280W peak",
+      "battery": "48V 10Ah (480Wh) as reviewed, larger packs optional",
+      "topSpeed": "28 mph pedal-assist (Class 3)",
+      "range": "20-80 mi estimated (depends on battery option and assist level)",
+      "chargeTime": "5 hours (as reviewed)"
+    }
   },
   {
     "slug": "electro-and-co-etm-rtr-pit-bike",
@@ -1226,7 +1238,15 @@
         "q": "Does the ETM RTR ship worldwide?",
         "a": "Yes — Umbra Electric ships the ETM RTR to the United States, Europe and worldwide, free on this order since it's over $2,000. Our team always confirms stock and final pricing with you before payment."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "130 lbs",
+      "motorPower": "8,000W peak",
+      "battery": "72V 25Ah (~1,800Wh), hot-swappable",
+      "topSpeed": "55+ mph (dealer-listed)",
+      "range": "up to 50 mi claimed",
+      "chargeTime": "1-4 hours (depends on charger)"
+    }
   },
   {
     "slug": "emortal-rogue-mx-01",
@@ -1367,7 +1387,13 @@
         "q": "What warranty comes with the GASGAS MC-E 5?",
         "a": "The GASGAS MC-E 5 carries manufacturer warranty coverage, in keeping with every machine Umbra Electric selects for build quality and long-term ownership. As always, exact terms and configuration options can vary, so confirm current warranty specifics with our team before you order."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "40.5 kg (89 lbs)",
+      "motorPower": "2kW rated, 5kW peak, 13.8 Nm torque",
+      "battery": "48V 21Ah (907Wh)",
+      "chargeTime": "70 minutes (full), 45 minutes (80%)"
+    }
   },
   {
     "slug": "giant-defy-advanced-eplus-0",
@@ -1462,7 +1488,11 @@
         "q": "What condition and warranty does the Fathom E+ 1 Pro come with?",
         "a": "The Giant Fathom E+ 1 Pro is backed by manufacturer warranty, the same standard we hold every eMTB in our range to for build quality and long-term ownership. Contact our team before ordering if you'd like the specific coverage terms confirmed."
       }
-    ]
+    ],
+    "specs": {
+      "motorPower": "Giant SyncDrive Pro mid-drive, 80 Nm torque",
+      "battery": "Giant EnergyPak Smart, 625Wh"
+    }
   },
   {
     "slug": "giant-reign-eplus-pro",
@@ -1511,7 +1541,13 @@
         "q": "Is the Reign E+ Pro new, and what warranty applies?",
         "a": "The Giant Reign E+ Pro is covered by manufacturer warranty and, like every eMTB we carry, is selected for build quality and long-term ownership. Reach out through our email order form or WhatsApp if you want warranty terms confirmed before you order."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "24.4 kg (53.8 lbs), size M without pedals",
+      "motorPower": "Giant SyncDrive Pro mid-drive, 80 Nm torque",
+      "battery": "Giant EnergyPak Smart, 500Wh",
+      "range": "31-99 mi (Giant estimate, extreme to ideal conditions)"
+    }
   },
   {
     "slug": "giant-revolt-eplus-pro",
@@ -1560,7 +1596,12 @@
         "q": "What warranty does the Revolt E+ Pro carry?",
         "a": "It comes with manufacturer warranty coverage. Like every model Umbra Electric carries, the Revolt E+ Pro is selected for build quality and long-term ownership. Reach out to our team to confirm exact coverage terms, current color options and configuration before you order."
       }
-    ]
+    ],
+    "specs": {
+      "motorPower": "Giant SyncDrive Pro mid-drive (powered by Yamaha)",
+      "battery": "Giant EnergyPak Smart Compact, 375Wh",
+      "range": "21-68 mi (Giant estimate, extreme to ideal conditions)"
+    }
   },
   {
     "slug": "giant-talon-eplus-29-jr",
@@ -1658,7 +1699,13 @@
         "q": "What warranty does the Trance X E+ 1 Pro carry?",
         "a": "The Giant Trance X E+ 1 Pro comes with manufacturer warranty, in line with every eMTB in our lineup. It's chosen for build quality and long-term ownership rather than headline numbers; contact our team before ordering for the exact coverage terms and duration."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~24.9 kg (54.9 lbs), size L as tested",
+      "motorPower": "Giant SyncDrive Pro mid-drive, 80 Nm torque",
+      "battery": "Giant EnergyPak Smart, 625Wh",
+      "range": "32-111 mi (Giant estimate, extreme to ideal conditions)"
+    }
   },
   {
     "slug": "giant-trance-x-eplus-elite",
@@ -1756,7 +1803,15 @@
         "q": "Does the G300 Pro ship to Europe?",
         "a": "Yes — the G300 Pro ships across the United States, Europe and worldwide, free on this order since it's over $2,000. Our team confirms stock and pricing before you pay, wherever you're ordering from."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "136.8 lbs",
+      "motorPower": "3,000W continuous, 6,500W peak, 120 Nm torque",
+      "battery": "72V 30Ah (2,160Wh)",
+      "topSpeed": "50 mph (off-road mode) / 28 mph (city mode)",
+      "range": "70+ mi claimed",
+      "chargeTime": "5-6 hours"
+    }
   },
   {
     "slug": "happyrun-suv-e-bike",
@@ -1854,7 +1909,13 @@
         "q": "How does the Husqvarna EE 5 Kids stack up against the Razor MX350?",
         "a": "The EE 5 Kids is a $3,199 mid-tier machine sharing DNA with the KTM SX-E 5 platform, aimed at riders who want more adjustable power from the start. The Razor MX350 is a far more accessible entry point at $399 — a good starting point if you're not ready to commit to Husqvarna-level pricing yet."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "40.5 kg (89 lbs) dry",
+      "motorPower": "5kW peak, 13.8 Nm torque",
+      "battery": "48V, ~907Wh",
+      "chargeTime": "~70 minutes"
+    }
   },
   {
     "slug": "husqvarna-ee-5-youth-adult-crossover",
@@ -1952,7 +2013,14 @@
         "q": "What warranty comes with the CrossCurrent X?",
         "a": "The CrossCurrent X is backed by the manufacturer warranty. Umbra Electric selects every Juiced Bikes model for build quality and long-term ownership, and our team confirms current spec, color and warranty terms with you before your order is placed. Our team is happy to answer any follow-up questions by email or WhatsApp."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~65 lbs with battery",
+      "motorPower": "750W nominal, 1,300W peak",
+      "battery": "52V 19.2Ah (~1,000Wh)",
+      "topSpeed": "28 mph (Class 3)",
+      "range": "65-80+ mi claimed"
+    }
   },
   {
     "slug": "juiced-hyperscrambler-2",
@@ -1998,7 +2066,14 @@
         "q": "Is the HyperScrambler 2 covered by warranty?",
         "a": "Yes, it's covered under the manufacturer warranty. As with every bike Umbra Electric carries, it's chosen for build quality and long-term ownership, and current spec, color and warranty details are confirmed with our team before you order. Reach out by email or WhatsApp if any questions come up after delivery."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "119 lbs with both batteries (96 lbs without)",
+      "motorPower": "1,000W continuous, 2,000W peak",
+      "battery": "Dual 52V 19.2Ah (~1,000Wh each)",
+      "topSpeed": "20 mph as shipped, 30+ mph in Race Mode (private property)",
+      "range": "100+ mi claimed (dual battery)"
+    }
   },
   {
     "slug": "juiced-ripcurrent-s",
@@ -2047,7 +2122,15 @@
         "q": "What warranty does the RipCurrent S carry?",
         "a": "The RipCurrent S is backed by the manufacturer warranty. Umbra Electric chooses every Juiced Bikes model for build quality and long-term ownership, and our team confirms exact configuration and current warranty terms before your order is placed. Our team stays reachable by email or WhatsApp for any post-purchase questions."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "76-80 lbs with battery (varies by frame and test)",
+      "motorPower": "750W nominal, 1,300W peak, 80 Nm torque",
+      "battery": "52V 19.2Ah (~998Wh)",
+      "topSpeed": "28 mph (Class 3)",
+      "range": "70+ mi claimed",
+      "chargeTime": "8-10 hours (stock charger)"
+    }
   },
   {
     "slug": "juiced-ripcurrent-s-fat-tire",

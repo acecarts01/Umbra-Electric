@@ -38,8 +38,8 @@ session if needed); summary of what's solid vs. hedged:
 
 ### Catalog-accuracy flags (not a specs problem — a product-identity problem)
 
-Four products in this batch could not be matched to anything Cannondale/Aventon currently or ever sells
-under that exact name, by two independent research passes each:
+Four products in this batch could not be matched to a current listing under that exact name (one research
+pass each):
 
 - **`aventon-sinch-jr-kids-folding`** ("Aventon Sinch Jr.") — no kids'/youth model by this name exists
   anywhere in Aventon's lineup (adult Sinch/Sinch.2/Sinch 2.5 only). **No specs added.**
@@ -61,6 +61,61 @@ discontinued/regional SKUs, mislabeled catalog entries, or need renaming/removal
 
 ---
 
-## Batch 2 (products 21-40)
+### Batch 1 corrections (made during batch 2)
+
+Batch 1 was mostly built from search summaries, not direct page reads. Reading the cited pages changed:
+
+- **E Ride Pro SS 2.0**: weight 139 lbs -> 155 lbs (chargedcycleworks.com listing).
+- **E Ride Pro SR**: top speed now 62 mph as listed; unsupported "10kW rated" removed.
+- **Altis Sigma**: 25kW peak, 98V 35Ah, top speed added (altispowersports.com, 2027 US version). Weight is
+  185-198 lbs across dealers.
+- **Cannondale Synapse Neo Carbon 2**: specs REMOVED. They came from a different, current Synapse Neo.
+- **Cannondale Topstone Neo Carbon 1**: EU-only assist cut-off removed.
+- **Aventon Sinch.2**: charge time 4-5 h added (Electrek).
+- Confirmed directly: Aventon Level 3, Bonnell 775 MX. Soltera.2 figures match Aventon's page, which now
+  shows the Soltera 2.5. Still secondary-source only: Aventure.2, Pace 500.3 (both), Sinch.2 (Aventon's
+  pages now show newer models), 79Bike Falcon Pro.
+
+---
+
+## Batch 2 (products 21-40) - done 2026-12-24
+
+13/20 got specs (`scripts/specs-batch2.mjs`).
+
+| Product | Source | Read directly? |
+|---|---|---|
+| EBC Model R, Model S | electricbikereview.com spec tables | Yes (28 mph programmable figure: search summary) |
+| Electro & Co ETM RTR | electroandcompany.com/etm (8kW version); speed from chargedcycleworks.com | Yes |
+| GASGAS MC-E 5 | gasgas.com 2025 page | Yes |
+| Giant Fathom E+ 1 Pro | bike-magazin.de (2021 model) | Yes |
+| Giant Reign E+ Pro | giant-bicycles.com Reign E+ 1 Pro 2020 (same $6,000 price); torque/weight Flow MTB | Giant yes, Flow no |
+| Giant Revolt E+ Pro | giant-bicycles.com 2020 page | Yes |
+| Giant Trance X E+ 1 Pro | giant-bicycles.com Trance X E+ Pro 29 1 (2021); weight ebike-mtb.com | Giant yes, weight no |
+| HappyRun G300 Pro | happyrunsports.com; 3,000W continuous from Electrek | HappyRun yes, Electrek no |
+| Husqvarna EE 5 Kids | 1000ps.com; charge time/peak power from search summary | Partly |
+| Juiced CrossCurrent X | T3, Ride Review and others | No (search summaries) |
+| Juiced HyperScrambler 2 | cleantechnica.com | Yes (battery: search summary) |
+| Juiced RipCurrent S | electricbikereview.com, cleantechnica.com | Yes (10 h charge: search summary) |
+
+### No specs added - no matching real model found
+
+- **emortal-rogue-mx-01**, **emortal-rogue-mx-01-fat-tire-off-road**: no EMORTAL brand or model found.
+- **giant-defy-advanced-eplus-0**: closest is the Defy Advanced E+ Elite 0, listed by Giant US at
+  $9,900-12,000 against $5,500 here.
+- **giant-talon-eplus-29-jr**: Giant's junior Talon E+ comes in 24 and 26 only.
+- **giant-trance-x-eplus-elite**: Giant's Elite is the carbon Trance X Advanced E+ Elite; no alloy match.
+- **happyrun-suv-e-bike**: not a model name; HappyRun sells several bikes it could be.
+- **husqvarna-ee-5-youth-adult-crossover**: the EE 5 is one small kids bike. No teen/adult version found,
+  yet the page sells it for teens and smaller adults.
+
+### Wrong claim in existing copy
+
+The **Fathom E+ 1 Pro is a hardtail** (bike-magazin.de; Giant describes the Fathom E+ line the same way).
+Its page, several other Giant pages and two posts (best-electric-mountain-bikes-under-8000,
+electric-mountain-bike-for-beginners) call it full-suspension.
+
+---
+
+## Batch 3 (products 41-60)
 
 Not yet started.
