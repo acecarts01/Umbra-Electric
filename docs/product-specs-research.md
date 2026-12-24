@@ -114,8 +114,56 @@ The **Fathom E+ 1 Pro is a hardtail** (bike-magazin.de; Giant describes the Fath
 Its page, several other Giant pages and two posts (best-electric-mountain-bikes-under-8000,
 electric-mountain-bike-for-beginners) call it full-suspension.
 
+Fixed 2026-12-24 (`scripts/fix-fathom-hardtail.mjs`): product pages, Giant brand intro, both posts, and one
+Fathom keyword ("full suspension electric mountain bike" -> "hardtail emtb", Commercial, vol 320, KD 8).
+
 ---
 
-## Batch 3 (products 41-60)
+## Batch 3 (products 41-60) - done 2026-12-24
+
+18/20 got specs (`scripts/specs-batch3.mjs`).
+
+| Product | Source | Read directly? |
+|---|---|---|
+| Juiced RipCurrent S (Fat Tire) | Same bike as batch 2 entry | Yes |
+| Kayo eC2i | Dealer listings, weight only. Power/battery figures found were for the eC2, so left out | No |
+| KTM Freeride E-SM | ultimatespecs.com 2016-17 | No (site blocked) |
+| KTM Freeride E-XC | bikez.com 2023; 80% charge time from search summary | Yes |
+| KTM SX-E 5 | ktm.com 2027 US spec page | Yes |
+| Lectric ONE, XP 3.0 (x2), XP Lite 2.0 | electricbikereview.com, lectricebikes.com; charge times and some ranges from search summaries | Mostly |
+| Pivot Shuttle LT Team XTR | mbr.co.uk; weight from search summary (Bikerumor) | Mostly |
+| Pivot Shuttle SL Pro XT/XTR | bikeradar.com, range-wide figures. No Shuttle SL build with this exact name found | Yes |
+| RadCity 5 Plus (x2), RadRover 6 Plus | electricbikereview.com | Yes |
+| RadRunner 3 Plus | electrek.co; weight from search summary | Mostly |
+| Razor MX350, MX400 | Razor manual PDF; motor/battery from search summary of manuals | Mostly |
+| Razor MX500 | manualsdir.com copy of the Razor manual (age, weight limit); rest from search summaries | Partly |
+
+No specs: **ktm-freeride-e-xc-junior** (no such KTM model found) and **rad-power-bikes-radexpand-5-folding**
+(held back, see below).
+
+### Safety: Rad Power batteries
+
+CPSC warning, 24 Nov 2025: stop using battery models RP-1304, RAD-S1304Y and HL-RP-S1304 (31 fires). "Do not
+sell or give away these hazardous batteries." The **RadExpand 5** is on the list. RadRover 6 Plus, RadCity 5
+Plus and RadRunner 3 Plus are not. The RadRover spare battery (gear) is an unnamed third-party pack listed
+for "the RadRover line"; older RadRovers are on the CPSC list.
+https://www.cpsc.gov/Warnings/2026/CPSC-Warns-Consumers-to-Immediately-Stop-Using-Batteries-for-E-Bikes-from-Rad-Power-Bikes-Due-to-Fire-Hazard-Risk-of-Serious-Injury-or-Death
+
+### Safety: Razor age ratings
+
+| Model | Our listing | Razor manual |
+|---|---|---|
+| MX350 | 7+ | 13+ (8+ only in low-speed setting) |
+| MX400 | 12+ | 13+ (8+ only in low-speed setting) |
+| MX500 | 13+ | 14+ |
+| MX650 | 14+ | 16+ |
+
+Razor's age and rider-weight limits were added to all four spec tables. Product names, URLs, copy and three
+posts (electric-dirt-bikes-for-kids-guide, best-kids-electric-dirt-bikes-under-2000,
+kids-electric-dirt-bike-buying-guide-by-age) still use the lower ages.
+
+---
+
+## Batch 4 (products 61-80)
 
 Not yet started.

@@ -174,7 +174,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-electric-mountain-bikes-under-8000 (1500 words)
+### best-electric-mountain-bikes-under-8000 (1502 words)
 
 - no-tags-field
 
