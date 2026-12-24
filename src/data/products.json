@@ -46,7 +46,14 @@
         "q": "Who is the 79Bike Falcon Pro built for?",
         "a": "The Falcon Pro suits riders who want genuine electric dirt bike performance — instant torque, near-silent operation, low maintenance — for trail and track riding, without paying flagship prices. 79Bike is positioned as one of the more value-focused electric dirt bikes for sale here, chosen for build quality and long-term ownership rather than gimmicks. Confirm exact specs and configuration with our team before ordering."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~130 lbs (59 kg) assembled",
+      "motorPower": "10,000W peak",
+      "battery": "72V 35Ah (~2,520Wh)",
+      "topSpeed": "~56 mph",
+      "range": "50-75 mi (retailer listings vary)"
+    }
   },
   {
     "slug": "altis-sigma",
@@ -95,7 +102,13 @@
         "q": "Can I ride the Altis Sigma on public roads?",
         "a": "No — the Sigma is an off-highway vehicle intended for private-land and trail use, not street riding. It isn't street-legal without appropriate registration, insurance and licensing where required, so always wear a helmet and proper gear and check your state and local OHV laws before riding."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "88 kg (194 lbs) with battery",
+      "motorPower": "23kW (31 hp) peak, 601 Nm torque",
+      "battery": "97.2V 35Ah (~3,402Wh)",
+      "chargeTime": "~2 hours (20-80%)"
+    }
   },
   {
     "slug": "aventon-aventure-2-fat-tire",
@@ -144,7 +157,15 @@
         "q": "What warranty comes with the Aventon Aventure.2?",
         "a": "The Aventon Aventure.2 (Fat Tire) is backed by its manufacturer warranty, and every bike sold through Umbra Electric is chosen for build quality and long-term ownership rather than short-term gimmicks. If you have questions about coverage specifics, our team can confirm the exact terms by email before you order."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "77 lbs with battery",
+      "motorPower": "750W continuous, 1,130W peak",
+      "battery": "48V 15Ah (720Wh)",
+      "topSpeed": "20 mph (Class 2) / 28 mph (Class 3, app-unlockable)",
+      "range": "up to 60 mi claimed",
+      "chargeTime": "5 hours (full charge)"
+    }
   },
   {
     "slug": "aventon-level-3",
@@ -190,7 +211,14 @@
         "q": "What warranty comes with the Aventon Level 3?",
         "a": "Every Aventon Level 3 sold through Umbra Electric is backed by the manufacturer warranty. Exact specifications and color options can vary by batch, so our team confirms current configuration and warranty terms with you before your order is finalized. Reach out by email or WhatsApp if questions come up after delivery."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "67 lbs",
+      "motorPower": "500W continuous, 864W peak, 60 Nm torque",
+      "battery": "36V 20Ah (733Wh)",
+      "topSpeed": "20 mph (Class 2) / 28 mph (Class 3, app-unlockable)",
+      "range": "up to 70 mi claimed"
+    }
   },
   {
     "slug": "aventon-pace-500-3",
@@ -239,7 +267,14 @@
         "q": "What's the warranty on the Aventon Pace 500.3?",
         "a": "The Aventon Pace 500.3 carries the manufacturer warranty, and every unit is chosen by Umbra Electric for long-term ownership rather than a one-season bike. Colors, accessories and exact configuration can vary, so confirm current details with our team before you order, and reach out by email or WhatsApp with any follow-up questions."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "54 lbs with battery",
+      "motorPower": "500W, 35 Nm torque",
+      "battery": "48V 12.8Ah (614Wh)",
+      "topSpeed": "20 mph (throttle) / 28 mph (Class 2/3, app-switchable)",
+      "range": "up to 60 mi claimed"
+    }
   },
   {
     "slug": "aventon-pace-500-3-step-through",
@@ -288,7 +323,14 @@
         "q": "Who should buy the step-through version of the Pace 500.3?",
         "a": "The step-through frame is built for riders who want easier mounting and dismounting — shorter riders, anyone carrying panniers or a bag, or riders who just prefer not to swing a leg over a top tube. It's the same accessible, everyday-range Pace 500.3 platform in a step-through electric bike layout."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "54 lbs with battery",
+      "motorPower": "500W nominal, 864W peak",
+      "battery": "48V 12.8Ah (614Wh)",
+      "topSpeed": "20 mph (Class 2) / 28 mph (Class 3, app-unlockable)",
+      "range": "up to 60 mi claimed"
+    }
   },
   {
     "slug": "aventon-sinch-2-folding",
@@ -337,7 +379,14 @@
         "q": "What warranty comes with the Aventon Sinch.2 (Folding)?",
         "a": "The Aventon Sinch.2 (Folding) is covered by manufacturer warranty. Exact specifications, color options and configurations can vary by production run, so our team confirms current details before your order is finalized — reach out by email or WhatsApp and we'll verify stock and warranty terms together."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "68 lbs with battery",
+      "motorPower": "500W nominal, 750W peak",
+      "battery": "48V 14Ah (672Wh)",
+      "topSpeed": "20 mph (Class 2)",
+      "range": "up to 55 mi PAS claimed"
+    }
   },
   {
     "slug": "aventon-sinch-jr-kids-folding",
@@ -435,7 +484,15 @@
         "q": "What warranty does the Aventon Soltera.2 carry?",
         "a": "The Soltera.2 is backed by the manufacturer warranty. As with every bike Umbra Electric sells, it's chosen for build quality and long-term ownership, and our team confirms exact configuration, color and current warranty terms before your order is placed. Reach out by email or WhatsApp if any questions come up after delivery."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "46 lbs with battery",
+      "motorPower": "350W nominal, 540W peak",
+      "battery": "36V 9.6Ah (~346Wh)",
+      "topSpeed": "20 mph (Class 2)",
+      "range": "up to 46 mi claimed",
+      "chargeTime": "~4-5 hours (full charge)"
+    }
   },
   {
     "slug": "bonnell-775-mx",
@@ -484,7 +541,14 @@
         "q": "What warranty comes with the Bonnell 775 MX?",
         "a": "The 775 MX ships with manufacturer warranty coverage, the same standard applied across our adult electric dirt bike lineup. Our team can walk you through exactly what's covered and confirm current specs before you order."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~75 lbs",
+      "motorPower": "6,000W peak, 280 Nm torque",
+      "battery": "1,300Wh",
+      "topSpeed": "40 mph claimed",
+      "range": "12-37 mi (wide range, terrain-dependent, manufacturer claim)"
+    }
   },
   {
     "slug": "cannondale-moterra-neo-3",
@@ -530,7 +594,11 @@
         "q": "What warranty comes with the Cannondale Moterra Neo 3?",
         "a": "The Cannondale Moterra Neo 3 is covered by manufacturer warranty. As with every eMTB we carry, it's selected for build quality and long-term ownership rather than just spec-sheet numbers. If you have questions about coverage or claims before you buy, reach out via our email order form or WhatsApp."
       }
-    ]
+    ],
+    "specs": {
+      "motorPower": "250W nominal (Bosch Performance Line CX, 85 Nm)",
+      "battery": "Bosch PowerTube, 750Wh"
+    }
   },
   {
     "slug": "cannondale-moterra-neo-carbon-1",
@@ -577,7 +645,12 @@
         "q": "What's the warranty and condition of the Moterra Neo Carbon 1?",
         "a": "Every Cannondale Moterra Neo Carbon 1 sold through Umbra Electric is covered by manufacturer warranty. It's chosen, like every machine in our range, for build quality and long-term ownership rather than headline specs alone. Reach out to our team before ordering if you want the specific warranty terms confirmed."
       }
-    ]
+    ],
+    "specs": {
+      "motorPower": "250W nominal (Bosch Performance Line CX, 85 Nm)",
+      "battery": "Bosch PowerTube, 625Wh",
+      "range": "up to 108 km (67 mi) claimed"
+    }
   },
   {
     "slug": "cannondale-moterra-neo-carbon-2",
@@ -624,7 +697,12 @@
         "q": "Is the Moterra Neo Carbon 2 covered by warranty?",
         "a": "Yes, the Cannondale Moterra Neo Carbon 2 carries manufacturer warranty, consistent with every eMTB in our catalog. We select each model for build quality and long-term ownership; if you'd like warranty terms confirmed before ordering, our team is reachable through the email order form or WhatsApp."
       }
-    ]
+    ],
+    "specs": {
+      "motorPower": "250W nominal (Bosch Performance Line CX, 85 Nm)",
+      "battery": "Bosch PowerTube, 625Wh",
+      "range": "up to 108 km (67 mi) claimed"
+    }
   },
   {
     "slug": "cannondale-synapse-neo-carbon-2",
@@ -670,7 +748,12 @@
         "q": "What warranty comes with the Cannondale Synapse Neo Carbon 2?",
         "a": "Every Synapse Neo Carbon 2 sold through Umbra Electric includes manufacturer warranty coverage. As with every bike we carry, it's selected for build quality and long-term ownership, and our team can walk you through the coverage details, exact spec and color options before you place your order."
       }
-    ]
+    ],
+    "specs": {
+      "motorPower": "600W (Bosch Performance Line Sprint, 55 Nm)",
+      "battery": "Bosch Compact PowerTube, 400Wh (+250Wh range extender optional)",
+      "topSpeed": "assist cuts out at 28 mph (US)"
+    }
   },
   {
     "slug": "cannondale-topstone-neo-carbon-1",
@@ -717,7 +800,14 @@
         "q": "Does the Topstone Neo Carbon 1 include a warranty?",
         "a": "Yes, it comes with manufacturer warranty coverage. Umbra Electric selects every model, including the Topstone Neo Carbon 1, for durability and long-term ownership rather than just spec-sheet numbers. Reach out to our team by email or WhatsApp to confirm exact coverage terms, color and build options before ordering."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "17.8 kg (39.2 lbs)",
+      "motorPower": "250W nominal, 850W peak in Turbo (Bosch Performance Line CX, up to 85 Nm)",
+      "battery": "Bosch PowerTube, 500Wh",
+      "topSpeed": "assist cuts out at ~15.5 mph (25 km/h, EU spec)",
+      "range": "~45-141 km (28-88 mi) claimed, Turbo to Eco"
+    }
   },
   {
     "slug": "cannondale-topstone-neo-carbon-3",
@@ -764,7 +854,12 @@
         "q": "What condition and warranty does the Topstone Neo Carbon 3 come in?",
         "a": "The Topstone Neo Carbon 3 includes manufacturer warranty coverage and is chosen, like every bike Umbra Electric carries, for build quality and long-term ownership rather than just a lower price tag. Confirm exact spec, color and current availability with our team before placing your order."
       }
-    ]
+    ],
+    "specs": {
+      "motorPower": "250W nominal (Bosch Performance Line, exact peak not published)",
+      "battery": "Bosch PowerTube, 500Wh",
+      "range": "~78-110 mi (sources vary)"
+    }
   },
   {
     "slug": "cannondale-trail-neo-1-jr",
@@ -862,7 +957,15 @@
         "q": "Is the E Ride Pro SR street legal?",
         "a": "No. It's an off-highway vehicle meant for private-land and trail riding, not public roads. Riding it street-legally would require registration, insurance and licensing your area may not offer for this class of machine, so always wear a helmet and proper gear and check local OHV laws first."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~183 lbs",
+      "motorPower": "10kW rated, 25kW peak (dealer listings vary: 10-16kW rated)",
+      "battery": "72V 50Ah (~3,600Wh)",
+      "topSpeed": "~60-70 mph (dealer listings vary)",
+      "range": "~62 mi @ 25 mph, 93+ mi @ 15 mph (dealer claim)",
+      "chargeTime": "~3.5 hours (20-90%)"
+    }
   },
   {
     "slug": "e-ride-pro-ss-2-0",
@@ -911,7 +1014,15 @@
         "q": "How does the SS 2.0 stack up against the Talaria Sting R MX5 Pro?",
         "a": "Both sit close in price — $6,500 for the SS 2.0 versus $5,800 for the Sting R MX5 Pro — and both are built for serious trail and track riding. The SS 2.0 leans on its 72V value-premium platform, while the Sting R MX5 Pro represents Talaria's higher-spec Sting line; a good Talaria alternative comparison to run past our team before deciding."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~139 lbs",
+      "motorPower": "5kW rated, 12kW peak",
+      "battery": "72V 40Ah (~2,880Wh)",
+      "topSpeed": "60 mph (off-road) / 20 mph (city mode)",
+      "range": "50+ mi @ 25 mph, 90+ mi @ 15 mph (dealer claim)",
+      "chargeTime": "~2-3 hours (20-90%)"
+    }
   },
   {
     "slug": "electric-bike-company-model-c",
@@ -960,7 +1071,15 @@
         "q": "Does the Model C come with a warranty?",
         "a": "Yes, it's covered by the manufacturer warranty. Umbra Electric selects every Electric Bike Company model for build quality and long-term ownership, though exact specs and colors can vary — confirm current configuration with our team before ordering, and reach out by email or WhatsApp with any follow-up questions."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "56.8 lbs",
+      "motorPower": "500W nominal, 1,200W peak",
+      "battery": "48V 11.6Ah (~557Wh)",
+      "topSpeed": "28 mph (Class 3)",
+      "range": "25-50 mi estimated (up to 110 mi claimed with optional dual-battery)",
+      "chargeTime": "7.5 hours"
+    }
   },
   {
     "slug": "electric-bike-company-model-r",

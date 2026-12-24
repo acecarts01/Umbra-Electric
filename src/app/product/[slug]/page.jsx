@@ -9,6 +9,46 @@ import { SITE, PRODUCTS, getProduct, getCategory, relatedProducts, absUrl, fmtPr
 
 const DIRT_BIKE_CATEGORIES = ['adult-electric-dirt-bikes', 'kids-electric-dirt-bikes'];
 
+// Human-readable labels for `p.specs` keys. Vehicles and gear/accessories use
+// different key sets (see docs/product-specs-research.md for the research
+// process and per-product sourcing) -- this map covers both so the table
+// renders correctly regardless of product type. SPEC_ORDER controls display
+// order for the common keys; any key not listed falls back to a
+// title-cased label, so a less common spec still renders sensibly.
+const SPEC_LABELS = {
+  weight: 'Weight',
+  motorPower: 'Motor Power',
+  battery: 'Battery',
+  topSpeed: 'Top Speed',
+  range: 'Range',
+  chargeTime: 'Charge Time',
+  certification: 'Certification',
+  material: 'Material',
+  shellMaterial: 'Shell Material',
+  capacity: 'Capacity',
+  lumens: 'Lumens',
+  batteryLife: 'Battery Life',
+  securityRating: 'Security Rating',
+  compatibility: 'Compatibility',
+  output: 'Output',
+  connector: 'Connector',
+  lensType: 'Lens Type',
+};
+const SPEC_ORDER = ['weight', 'motorPower', 'battery', 'topSpeed', 'range', 'chargeTime'];
+
+function specLabel(key) {
+  if (SPEC_LABELS[key]) return SPEC_LABELS[key];
+  return key.replace(/([A-Z])/g, ' $1').replace(/^./, (c) => c.toUpperCase());
+}
+
+function orderedSpecEntries(specs) {
+  if (!specs) return [];
+  const keys = Object.keys(specs).filter((k) => specs[k] != null && specs[k] !== '');
+  const ordered = SPEC_ORDER.filter((k) => keys.includes(k));
+  const rest = keys.filter((k) => !SPEC_ORDER.includes(k));
+  return [...ordered, ...rest].map((k) => [specLabel(k), specs[k]]);
+}
+
 export function generateStaticParams() {
   return PRODUCTS.map((p) => ({ slug: p.slug }));
 }
@@ -162,6 +202,9 @@ export default async function ProductPage({ params }) {
                 <tr><td>Category</td><td>{p.categoryName}</td></tr>
                 <tr><td>Model</td><td>{p.name}</td></tr>
                 {p.highlight && <tr><td>Highlight</td><td>{p.highlight}</td></tr>}
+                {orderedSpecEntries(p.specs).map(([label, value]) => (
+                  <tr key={label}><td>{label}</td><td>{value}</td></tr>
+                ))}
                 <tr><td>Condition</td><td>New</td></tr>
                 <tr><td>Drivetrain</td><td>Electric</td></tr>
                 <tr><td>Availability</td><td>In stock — ships worldwide</td></tr>
