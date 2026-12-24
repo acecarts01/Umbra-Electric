@@ -113,7 +113,7 @@ In `src/data/site.json` unless noted:
 
 ## Brand facts (only these are true — never invent more)
 
-Umbra Electric: founded 2022, Seattle WA. Ships United States, Europe, Worldwide. 128 curated models across
+Umbra Electric: founded 2022, Seattle WA. Ships United States, Europe, Worldwide. 123 curated models across
 8 categories from ~100 brands, $399–$14,000. Min order $500, free shipping over $2,000, flat $248 under that,
 10% crypto discount. No invented statistics, awards, press mentions, or named clients — the previous
 build's intake explicitly withheld an unverifiable "Auto Dealers of the Year" claim; do not add it back

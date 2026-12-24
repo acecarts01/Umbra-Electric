@@ -32,7 +32,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### fat-tire-vs-standard-ebike (1527 words)
+### fat-tire-vs-standard-ebike (1523 words)
 
 - no-tags-field
 
@@ -156,7 +156,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### electric-fat-tire-bikes-for-snow-and-sand (1503 words)
+### electric-fat-tire-bikes-for-snow-and-sand (1527 words)
 
 - no-tags-field
 
@@ -189,7 +189,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 - no-tags-field
 - primary-keyword-collides-with-product-or-category
 
-### best-fat-tire-electric-bikes-under-2000 (1500 words)
+### best-fat-tire-electric-bikes-under-2000 (1523 words)
 
 - no-tags-field
 
@@ -197,7 +197,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-sur-ron-talaria-alternatives-under-5000 (1534 words)
+### best-sur-ron-talaria-alternatives-under-5000 (1540 words)
 
 - no-tags-field
 - primary-keyword-collides-with-product-or-category
@@ -214,11 +214,11 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-kids-electric-bikes-under-1500 (1528 words)
+### best-kids-electric-bikes-under-1500 (1542 words)
 
 - no-tags-field
 
-### best-electric-dirt-bikes-for-farm-ranch-trail-work (1548 words)
+### best-electric-dirt-bikes-for-farm-ranch-trail-work (1553 words)
 
 - no-tags-field
 
@@ -287,7 +287,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 - no-tags-field
 - keyword-not-in-title
 
-### youth-to-adult-crossover-bikes-when-your-kid-outgrows-the-starter-model (1527 words)
+### youth-to-adult-crossover-bikes-when-your-kid-outgrows-the-starter-model (1525 words)
 
 - no-tags-field
 - keyword-not-in-title

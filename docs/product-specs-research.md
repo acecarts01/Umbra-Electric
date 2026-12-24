@@ -262,6 +262,48 @@ Read directly on the manufacturer or tester page unless marked (s) = search summ
 
 ---
 
-## Batch 6 (products 101-120)
+## Owner-approved clean-up, 2026-12-24 (`scripts/merge-duplicates-and-reprice.mjs`)
 
-Not yet started.
+- Removed: specialized-riprock-comp-e-ages-8-12 (no electric Riprock exists).
+- Merged, old URL redirects to the keeper (`src/data/redirects.json`, read by next.config): emortal-rogue-mx-01-fat-tire-off-road, juiced-ripcurrent-s-fat-tire, lectric-xp-3-0-fat-tire, husqvarna-ee-5-youth-adult-crossover.
+- serial-1-mosh-cty-evo: owner confirmed the $5,500 price. No published specs found for an "Evo", so none are shown.
+
+| Listing | Old | New | Basis |
+|---|---|---|---|
+| KTM SX-E 5 | $3,199 | $5,799 | US MSRP, ktm.com 2027 page (+$425 freight) |
+| Husqvarna EE 5 Kids | $3,199 / $3,999 | $5,849 | motorcycle.com 2027 spec page |
+| HappyRun G300 Pro | $3,999 | $1,899 | happyrunsports.com, Camo color; Black and Orange are $1,799 (seen 2026-12-24) |
+| EMORTAL Rogue MX-01 | $2,999 | $959 | emortalbikes.com sale price, list $1,499 (seen 2026-12-24) |
+
+GASGAS MC-E 5 is still $3,199 here. US list price is $5,449 (cyclenews.com, dealer listings). Owner decision pending.
+
+---
+
+## Batch 6 (products 101-120, `scripts/product-specs-batch6.mjs`)
+
+Read on the page unless marked (s) = search summary only.
+
+- Sur-Ron Ultra Bee: cyclenews.com HP review, sur-ron.co.uk. Figures are for the **HP model**
+- Talaria Komodo: electrek.co, notebookcheck.net, freshlycharged.com; weight 98 kg from several dealers (s)
+- Talaria MX3 / MX4 / MX5 Pro: freshlycharged.com, electrek.co (MX5 Pro power, battery), factory limits riderguide.com (s), MX3 47 mph and 44 mi (s), MX4 range and charge time (s)
+- Tork: chargedcycleworks.com and tbelectricmoto.com, listed there as the **Pro Sport** (same 72V 16.8 kW)
+- Allant+ 7: electricbikereview.com (weight, range, charge), trekbikes.com (85 Nm, 500Wh). Allant+ 9S: bike-magazin.de 23 kg, 99spokes 52 lb (s)
+- Checkpoint+ SL 5: trekbikes.com. Domane+ ALR 5: bikemart.com. Domane+ HP: bikerumor.com (s). Domane+ LT 9: granfondo-cycling.com 13.42 kg, fazua.com 13.6 kg
+- FX+ 2: trekbikes.com; weight and range tomsguide.com (s)
+- Powerfly FS 7 Gen 2, Rail 7 Gen 2, Rail 9.8 XT Gen 4, Rail 9.9 XTR Gen 4: trekbikes.com; weights (s), 9.9 XTR 22 kg bike-magazin.de
+
+### Left without specs (needs an owner decision)
+
+- **trek-precaliberplus-20 / -24**: no electric Precaliber found in any Trek source. Both listings use photos of the pedal-powered Precaliber.
+- **trek-powerfly-fs-9-9**: no "FS 9.9" found. Photos show the aluminum Powerfly FS 9 Equipped (rack, fenders, lights): 59.9 lb, 625Wh, 85 Nm, 20 mph (electricbikereview.com).
+
+### Other flags
+
+- talaria-sting-mx3-xxx joins two different bikes. The XXX is a smaller model (110 lb, 4.2 kW, 60V 25Ah); specs shown are the MX3's.
+- US prices seen are well below ours: MX3 $2,799, Sting R MX4 $2,899, MX5 Pro $3,700 (freshlycharged.com). Domane+ ALR 5 lists at $4,999 (ours $4,000).
+
+---
+
+## Batch 7 (products 121 on)
+
+Not yet started. Woom, Yeti, Zero, then the 40 gear items.

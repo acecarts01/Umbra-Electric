@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+
 // CSP is scoped to this site's actual external dependencies -- Tawk (live
 // chat widget + its websocket) and Web3Forms (contact/order form submit).
 // 'unsafe-inline' is required for script-src/style-src because the app has
@@ -34,11 +36,17 @@ const SECURITY_HEADERS = [
   { key: 'Content-Security-Policy', value: CSP },
 ];
 
+// Retired product URLs (merged duplicates, removed listings). Permanent.
+const REDIRECTS = JSON.parse(readFileSync(new URL('./src/data/redirects.json', import.meta.url), 'utf8'));
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   trailingSlash: true,
   images: {
     formats: ['image/avif', 'image/webp'],
+  },
+  async redirects() {
+    return REDIRECTS.map((r) => ({ source: r.from, destination: r.to, permanent: true }));
   },
   async headers() {
     return [{ source: '/:path*', headers: SECURITY_HEADERS }];
