@@ -4257,8 +4257,8 @@
     "category": "electric-commuter-bikes",
     "categoryName": "Electric Commuter & Urban Bikes",
     "price": 5500,
-    "description": "Serial 1's upgraded Mosh/Cty at $5,500 — $500 above the standard build — priced close to the Trek Allant+ 9S for comparing premium moto-styled commuters.",
-    "fullDescription": "At $5,500, the Mosh/Cty Evo is the top build in Serial 1's Mosh/Cty line, priced $500 above the standard Mosh/Cty and among the highest-priced models in this 29-bike commuter category. It carries forward Serial 1's Harley-Davidson electric bike heritage with more range headroom than the base Mosh/Cty, aimed at riders who want the brand's distinctive moto-inspired styling with extra everyday capability. Priced close to the Trek Allant+ 9S at $5,000, the two are a natural comparison for buyers deciding between Serial 1's genuine moto pedigree and Trek's more conventional premium commuter platform — both sit well above this category's $2,299 median, aimed at riders who want the most capable version their chosen brand offers. It clears our $2,000 free-shipping threshold comfortably, so shipping is included to the United States, Europe or worldwide. Paying with BTC or USDT saves 10%. Umbra Electric confirms current spec and warranty terms by email before your order is placed, and stays reachable by WhatsApp for anything that comes up after delivery.",
+    "description": "A moto-styled Serial 1 commuter at $5,500 with a 90 Nm Brose mid-drive, a removable 529Wh battery and a quiet Gates Carbon belt drive.",
+    "fullDescription": "The Mosh/Cty Evo is our top Serial 1 Mosh/Cty listing, priced at $5,500. Serial 1 began as Harley-Davidson's electric bike project, and you can see that in the low frame, the wide 2.8-inch tires and the headlight built into the front of the frame.\n\nIt's a simple bike to live with. A Gates Carbon belt replaces the chain, so there's no oil on your trousers and very little to maintain. There's only one gear, and the Brose mid-drive makes up for that with 90 Nm of torque, which gets you moving quickly from traffic lights and up most city hills. Assistance runs to 20 mph. Hydraulic disc brakes with 203 mm rotors handle the stopping.\n\nThe 529Wh battery sits inside the frame and comes out for charging. Serial 1 estimates 35 to 105 miles per charge, depending on ride mode and terrain, and a full charge takes about 4.7 hours. The bike weighs 48.3 pounds in size large and has a total weight limit of 280 pounds, including the bike.\n\nOne thing to know before you order: the figures on this page are Serial 1's published specifications for the MOSH/CTY (Gen 2), which is the bike in our photos. Serial 1 doesn't publish a separate spec sheet under the Evo name, so our team confirms the exact version, color and equipment with you by email before you pay.\n\nAt $5,500 it ships free to the United States, Europe or worldwide. Paying with BTC or USDT saves 10%. If you want gears for a hillier commute, compare it with the Trek Allant+ 9S at $5,000.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -4287,17 +4287,35 @@
       },
       {
         "q": "How does the Mosh/Cty Evo compare to the Specialized Turbo Vado SL 4.0?",
-        "a": "The Mosh/Cty Evo carries Serial 1's Harley Davidson electric bike heritage at a similar price point to the Specialized Turbo Vado SL 4.0 — both are premium electric bike brands worth cross-shopping if you want a high-performance commuter with genuine engineering pedigree behind it."
+        "a": "They suit different riders. The Mosh/Cty Evo is a 48-pound, single-speed belt-drive bike with 90 Nm of torque and wide tires, at $5,500. The Turbo Vado SL 4.0 is a much lighter geared bike with a smaller motor, at $3,500."
       },
       {
-        "q": "What sets the Evo apart from the standard Mosh/Cty?",
-        "a": "The Mosh/Cty Evo is Serial 1's upgraded, high-performance electric commuter bike, built with more range headroom than the base Mosh/Cty. It's positioned as a long range electric bike for riders who want the moto-inspired Serial 1 look with extra everyday capability."
+        "q": "Where do the Mosh/Cty Evo specs come from?",
+        "a": "They are Serial 1's published specs for the MOSH/CTY (Gen 2), the bike shown in our photos. Serial 1 doesn't publish a separate sheet under the Evo name, so our team confirms the exact version and equipment by email before you pay."
       },
       {
         "q": "Is the Mosh/Cty Evo under warranty?",
         "a": "Yes, it's backed by the manufacturer warranty. Umbra Electric selects every Serial 1 model for build quality and long-term ownership, and our team confirms current spec and warranty terms before your order is placed. Our team stays reachable by email or WhatsApp for any post-purchase questions."
+      },
+      {
+        "q": "Does the Mosh/Cty Evo have gears?",
+        "a": "No. It's a single-speed with a Gates Carbon belt, which keeps it quiet and low maintenance. The 90 Nm Brose motor does the work on starts and hills. If your commute is very hilly, a geared bike may suit you better."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "48.3 lbs (size L)",
+      "motorPower": "Brose S Mag mid-drive, 90 Nm (66 lb-ft) torque",
+      "battery": "529Wh, removable",
+      "topSpeed": "20 mph pedal-assist",
+      "range": "35-105 mi (manufacturer estimate)",
+      "chargeTime": "4.7 hours (full), 2.6 hours (75%)",
+      "drivetrain": "Single-speed Gates Carbon belt",
+      "brakes": "TRP hydraulic disc, 203 mm rotors",
+      "tires": "Schwalbe Super Moto-X, 27.5 x 2.8 in",
+      "frame": "Hydroformed aluminum",
+      "weightLimit": "280 lbs, including bike and cargo",
+      "specSource": "Serial 1 MOSH/CTY (Gen 2), the bike pictured"
+    }
   },
   {
     "slug": "serial-1-rush-cty",
@@ -8072,7 +8090,7 @@
     "brand": "Topeak",
     "category": "gear-accessories",
     "categoryName": "Gear & Accessories",
-    "price": 110,
+    "price": 195,
     "description": "A Topeak Super Tourist DX rear rack with a matching MTX trunk bag that slides on and off, for commuters who carry a laptop, lunch and groceries.",
     "fullDescription": "This set gives you two Topeak products that are made to work together: the Super Tourist DX rear rack and the MTX TrunkBag DX. The bag slides onto a rail on top of the rack and clicks into place, so you can take it off with one hand when you park and carry it inside.\n\nThe rack is made from 6061-T6 aluminum tubing and carries up to 55 pounds. Its side bars sit below the top deck, so you can hang panniers as well and still use the trunk bag. The bag holds 12.3 liters, expands upward when you need more room, and weighs 985 grams. That's enough for a laptop, a change of shoes and a small grocery run.\n\nIt suits commuter and hybrid bikes with 26-inch, 27.5-inch or 700c wheels and disc brakes. Your frame needs threaded eyelets near the rear axle and the seat stays. It isn't made for full-suspension bikes, 20-inch folding bikes or 4-inch fat tires. Several of our electric commuter bikes already come with their own rack, so send us your model and our team will confirm the fit by email before you order.\n\nWe ship this set to the United States, Europe, and Worldwide. Paying in BTC or USDT takes 10% off, and buying it with any bike takes 5% off that bike. Email is our primary ordering channel, with WhatsApp available as a secondary option.",
     "highlight": "",
@@ -8098,7 +8116,7 @@
       },
       {
         "q": "What's the price, and is there a crypto discount?",
-        "a": "It's $110, with 10% off when you pay in BTC or USDT."
+        "a": "It's $195, with 10% off when you pay in BTC or USDT."
       },
       {
         "q": "Do I get a discount buying this with a bike?",

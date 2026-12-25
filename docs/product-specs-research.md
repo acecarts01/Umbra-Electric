@@ -380,3 +380,7 @@ Low end of the ranges above: Thule EasyFold XT 2 $1,000, Hiplok D1000 $300, Garm
 - Owner confirmed both spare batteries (eWatt 60V 53Ah, Grin 48V 21Ah) are in stock and ready to ship.
 - Topeak set: owner asked for the best matching rack. Chosen: Super Tourist DX disc, MTX 1.0/2.0 (truebicycles.com: 55 lb, 6061-T6; laidbackcycles.com $74). The MTX TrunkBag DX sells for about $123, so the two retail near $197 against our $110.
 - reserve-27-5-carbon-gravel-wheelset is now the Reserve 40|44 GR at $1,799 (URL kept). Specs: mikesbikes.com, eu.reservewheels.com, backcountry.com (search summary). Photo 365cycles.com. The old photo showed a Reserve 48|53.
+
+- Topeak set price set to $195 by the owner; supplier can ship the Super Tourist DX.
+- serial-1-mosh-cty-evo (`scripts/topeak-price-and-mosh-evo-specs.mjs`): searched again at the owner's request. No "Evo" exists on serial1.com (full product list checked 2026-12-25) or anywhere else. Specs shown are the official MOSH/CTY (Gen 2) figures from serial1.com, labelled on the page. The Evo photos and the standard Mosh/Cty photos show the same bike.
+- Serial 1's own store prices, 2026-12-25: MOSH/CTY (Gen 2) $2,499, RUSH/CTY STEP-THRU (Gen 2) $2,999, RUSH/CTY SPEED (Gen 2) $3,499.
