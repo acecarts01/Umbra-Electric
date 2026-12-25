@@ -24,7 +24,7 @@ export default function AboutPage() {
     <>
       <JsonLd data={aboutLd} />
       <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'About', href: '/about/' }]} />
-      <section className="photo-banner" style={{ '--pos-d': '50% 50%', '--pos-m': '50% 50%' }}>
+      <section className="photo-banner" style={{ '--pos-d': '50% 24%', '--pos-m': '50% 50%' }}>
         <SmartImage src="/images/hero/hero-1.webp" alt={`The ${SITE.name} team — Umbra Electric`} fill fit="cover" priority sizes="100vw" />
         <div className="photo-banner-scrim" />
         <div className="container photo-banner-in">

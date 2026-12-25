@@ -205,7 +205,7 @@ button{font-family:inherit}
 /* aspect-ratio (not vh) bounds how extreme the crop of the 2:1 banner
    source can get -- vh alone let a totally standard 1920x1080 desktop
    produce a ~4.7:1 box, cropping away most of the photo's height */
-.photo-banner{position:relative;aspect-ratio:2.4/1;min-height:280px;max-height:540px;display:flex;align-items:flex-end;overflow:hidden;background:var(--night)}
+.photo-banner{position:relative;width:100%;aspect-ratio:2.4/1;min-height:280px;max-height:540px;display:flex;align-items:flex-end;overflow:hidden;background:var(--night)}
 .photo-banner-scrim{position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,18,16,.86) 0%,rgba(20,18,16,.45) 55%,rgba(20,18,16,.15) 100%);z-index:1}
 .photo-banner-in{position:relative;z-index:2;padding:2.4rem 20px 2rem}
 .photo-banner h1{color:var(--ivory);margin:.3rem 0 .5rem;text-shadow:0 2px 16px rgba(0,0,0,.4)}
