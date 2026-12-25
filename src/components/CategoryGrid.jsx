@@ -1,5 +1,6 @@
 import SmartImage from './SmartImage';
 import { CATEGORIES, PRODUCTS } from '@/config/site';
+import { categoryImage } from '@/lib/categoryImage';
 
 export default function CategoryGrid() {
   return (
@@ -10,7 +11,7 @@ export default function CategoryGrid() {
           <a key={c.slug} className="cat-tile" href={`/shop/${c.slug}/`}>
             <div className="cimg">
               <SmartImage
-                src={`/images/categories/${c.slug}.webp`}
+                src={categoryImage(c.slug)}
                 alt={`${c.title} — Umbra Electric`}
                 fill
                 fit="cover"

@@ -3,6 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import nextEnv from '@next/env';
+import { categoryImage } from '../src/lib/categoryImage.js';
 const { loadEnvConfig } = nextEnv;
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -63,8 +64,8 @@ if (!missingImages) pass(`All ${PRODUCTS.reduce((a, p) => a + p.images.length, 0
 // src/app/shop/[cat]/page.jsx for the hand-tuned crop position per photo.
 let missingCatImages = 0;
 for (const c of CATEGORIES) {
-  if (!fs.existsSync(rel(`public/images/categories/${c.slug}.webp`))) { fail(`Missing category tile image: ${c.slug}.webp`); missingCatImages++; }
-  if (!fs.existsSync(rel(`public/images/categories/${c.slug}-banner.webp`))) { fail(`Missing category banner image: ${c.slug}-banner.webp`); missingCatImages++; }
+  if (!fs.existsSync(rel(`public${categoryImage(c.slug)}`))) { fail(`Missing category tile image: ${categoryImage(c.slug)}`); missingCatImages++; }
+  if (!fs.existsSync(rel(`public${categoryImage(c.slug, { banner: true })}`))) { fail(`Missing category banner image: ${categoryImage(c.slug, { banner: true })}`); missingCatImages++; }
 }
 if (!missingCatImages) pass(`All ${CATEGORIES.length} category tile + banner images present.`);
 
@@ -88,11 +89,11 @@ if (!missingBlog) pass('All 3 homepage blog card images present.');
 const sharp = (await import('sharp')).default;
 let lowResCat = 0;
 for (const c of CATEGORIES) {
-  for (const suffix of ['', '-banner']) {
-    const p = rel(`public/images/categories/${c.slug}${suffix}.webp`);
+  for (const file of [categoryImage(c.slug), categoryImage(c.slug, { banner: true })]) {
+    const p = rel(`public${file}`);
     if (!fs.existsSync(p)) continue;
     const meta = await sharp(p).metadata();
-    if (meta.width < 2800) { fail(`Category image ${c.slug}${suffix}.webp is only ${meta.width}px wide (want >=2800 to avoid upscale blur).`); lowResCat++; }
+    if (meta.width < 2800) { fail(`Category image ${file} is only ${meta.width}px wide (want >=2800 to avoid upscale blur).`); lowResCat++; }
   }
 }
 if (!lowResCat) pass('All category tile + banner images are high enough resolution to avoid upscale blur.');

@@ -317,6 +317,35 @@ Read on the page unless marked (s) = search summary only.
 
 ---
 
-## Batch 7 (products 121 on)
+## Owner prices, 2026-12-25 (`scripts/reprice-and-specs-batch7.mjs`)
 
-Not yet started. Woom, Yeti, Zero, then the 40 gear items.
+Set by the owner: Talaria Sting MX3 $3,200, Sting R MX4 $3,800, Sting R MX5 Pro $4,250, Trek Powerfly FS 9 Equipped $5,400.
+
+Category photos: four pages showed gas motorcycles. Replaced on the banner and the category tile (`scripts/electric-category-photos.mjs`, Unsplash License).
+
+---
+
+## Batch 7 (Woom, Yeti, Zero, first gear items)
+
+Read on the page unless marked (s) = search summary only.
+
+- Woom UP 5 / UP 6: woom.com and rei.com (s). Woom lists the UP range as **discontinued, no restock planned** (s)
+- Yeti 160E C2 (tredz.co.uk, vitalmtb.com), C3 (competitivecyclist.com), T2 (vitalmtb.com), all (s). US list prices seen: C2 $8,500, C3 $10,600, T2 $10,800-11,800
+- Zero XB / XE: zeromotorcycles.com and cyclenews.com. Zero now lists the XB at $3,995 and the XE at $6,295. XE top speed is 53 mph for 2026 (Cycle News) and 60 mph on Zero's current page
+- Zero FX: zeromotorcycles.com, autotrader, 1000ps.com (s)
+- zero-xe-2026-2.webp removed from the XE gallery: it shows the XB
+- Bell Moto-10: bellhelmets.com (s). Fox V3 RS: revzilla.com, vitalmtb.com (s). Tech 7: alpinestars.com (s)
+- Armega: bikeradar.com (s); sells for $88-120. Klim Dakar: revzilla.com (s); sells for about $45. USWE Raw 12: speedaddicts.com (s)
+- Levo range extender: excelsports.com, specialized.com (s); US price $699.99. Giant EnergyPak Plus: bike24.com, giant-bicycles.com (s)
+- EcoFlow: photo matches the DELTA 3 series; adorama.com, currys.co.uk (s). The photo shows Australian sockets
+
+### Left without specs (needs an owner decision)
+
+- **leatt-3df-50-chest-protector**: no "3DF 5.0" found. The photo is a Leatt ReaFlex (Level 1 chest and back, 727 g, about $219)
+- **surron-talaria-60v-spare-battery** and **universal-48v-commuter-ebike-battery**: capacity (Ah) and weight must come from the supplier. Sur-Ron and Talaria packs are different shapes, so one battery is unlikely to fit both
+
+---
+
+## Batch 8 (remaining 28 gear items)
+
+Not yet started.

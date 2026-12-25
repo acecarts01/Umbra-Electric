@@ -76,11 +76,11 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### talaria-sting-mx3-vs-sting-r-mx4 (1513 words)
+### talaria-sting-mx3-vs-sting-r-mx4 (1526 words)
 
 - no-tags-field
 
-### talaria-sting-r-mx4-vs-komodo (1527 words)
+### talaria-sting-r-mx4-vs-komodo (1518 words)
 
 - no-tags-field
 
@@ -132,7 +132,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### trek-rail-7-vs-powerfly-fs-9-9 (1528 words)
+### trek-rail-7-vs-powerfly-fs-9-9 (1553 words)
 
 - no-tags-field
 
@@ -164,7 +164,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-electric-dirt-bikes-under-5000 (1533 words)
+### best-electric-dirt-bikes-under-5000 (1531 words)
 
 - no-tags-field
 
@@ -172,7 +172,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-electric-mountain-bikes-under-8000 (1510 words)
+### best-electric-mountain-bikes-under-8000 (1506 words)
 
 - no-tags-field
 

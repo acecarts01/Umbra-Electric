@@ -4,6 +4,7 @@ import ProductGrid from '@/components/ProductGrid';
 import JsonLd from '@/components/JsonLd';
 import SmartImage from '@/components/SmartImage';
 import { SITE, CATEGORIES, PRODUCTS, POSTS, getCategory, absUrl } from '@/config/site';
+import { categoryImage } from '@/lib/categoryImage';
 
 export function generateStaticParams() {
   return CATEGORIES.map((c) => ({ cat: c.slug }));
@@ -14,14 +15,18 @@ export function generateStaticParams() {
 // stays in frame -- see scripts/process-hero-images.mjs for how the master
 // 2:1 banner crop itself was generated. Default (unlisted) is "50% 50%".
 const BANNER_POSITION = {
-  'adult-electric-dirt-bikes': '50% 10%',
+  'adult-electric-dirt-bikes': '50% 32%',
   'electric-road-gravel-bikes': '50% 0%',
-  'gear-accessories': '50% 0%',
+  'gear-accessories': '50% 35%',
   'electric-commuter-bikes': '50% 0%',
-  'electric-mountain-bikes': '50% 0%',
+  'electric-mountain-bikes': '50% 50%',
   'electric-fat-tire-bikes': '50% 15%',
   'folding-electric-bikes': '50% 0%',
-  'kids-electric-dirt-bikes': '50% 5%',
+  'kids-electric-dirt-bikes': '50% 10%',
+};
+// Phones crop the sides instead of the top, so off-centre subjects need a horizontal nudge.
+const BANNER_POSITION_MOBILE = {
+  'electric-mountain-bikes': '88% 50%',
 };
 
 export async function generateMetadata({ params }) {
@@ -58,8 +63,8 @@ export default async function CategoryPage({ params }) {
     <>
       <JsonLd data={collectionLd} />
       <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Shop', href: '/shop/' }, { label: cat.title, href: `/shop/${cat.slug}/` }]} />
-      <section className="photo-banner" style={{ '--pos-d': BANNER_POSITION[cat.slug] || '50% 50%', '--pos-m': '50% 50%' }}>
-        <SmartImage src={`/images/categories/${cat.slug}-banner.webp`} alt={`${cat.title} — ${SITE.name}`} fill fit="cover" priority sizes="100vw" />
+      <section className="photo-banner" style={{ '--pos-d': BANNER_POSITION[cat.slug] || '50% 50%', '--pos-m': BANNER_POSITION_MOBILE[cat.slug] || '50% 50%' }}>
+        <SmartImage src={categoryImage(cat.slug, { banner: true })} alt={`${cat.title} — ${SITE.name}`} fill fit="cover" priority sizes="100vw" />
         <div className="photo-banner-scrim" />
         <div className="container photo-banner-in">
           <span className="eyebrow">Category</span>
