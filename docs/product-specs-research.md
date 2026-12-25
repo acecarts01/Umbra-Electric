@@ -374,3 +374,9 @@ US prices seen that differ a lot from ours: Hiplok D1000 $300-345 (ours $200), T
 ### Gear prices approved 2026-12-25 (`scripts/reprice-gear-2026-12-25.mjs`)
 
 Low end of the ranges above: Thule EasyFold XT 2 $1,000, Hiplok D1000 $300, Garmin charging pack $180, Leatt Youth $252, Bosch PowerTube 750 $1,050, Stan's Flow MK4 $995, Kryptonite 1415 $168, Leatt ReaFlex $219, Grin 48V battery $600. Owner confirmed the Topeak set includes the rack. Still open: Reserve gravel wheelset model.
+
+### Closed 2026-12-25 (`scripts/topeak-rack-and-reserve-40-44.mjs`)
+
+- Owner confirmed both spare batteries (eWatt 60V 53Ah, Grin 48V 21Ah) are in stock and ready to ship.
+- Topeak set: owner asked for the best matching rack. Chosen: Super Tourist DX disc, MTX 1.0/2.0 (truebicycles.com: 55 lb, 6061-T6; laidbackcycles.com $74). The MTX TrunkBag DX sells for about $123, so the two retail near $197 against our $110.
+- reserve-27-5-carbon-gravel-wheelset is now the Reserve 40|44 GR at $1,799 (URL kept). Specs: mikesbikes.com, eu.reservewheels.com, backcountry.com (search summary). Photo 365cycles.com. The old photo showed a Reserve 48|53.
