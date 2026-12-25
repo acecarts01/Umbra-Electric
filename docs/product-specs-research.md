@@ -304,6 +304,19 @@ Read on the page unless marked (s) = search summary only.
 
 ---
 
+## Owner decisions, 2026-12-25 (`scripts/talaria-gasgas-trek-corrections.mjs`)
+
+- Removed trek-precaliberplus-20 and -24 (no electric version exists). Old URLs redirect to the kids e-bikes category.
+- trek-powerfly-fs-9-9 renamed "Trek Powerfly FS 9 Equipped" (URL kept), specs added from electricbikereview.com. That review lists the bike at $5,999 (2021 model); ours is $6,500.
+- talaria-sting-mx3-xxx: owner confirmed it is the MX3. "(XXX)" dropped from the name (URL kept).
+- GASGAS MC-E 5: $3,199 -> $5,449.
+- Talaria US prices from freshlycharged.com, chosen by the owner: MX3 $4,900 -> $2,799, Sting R MX4 $5,200 -> $2,899, Sting R MX5 Pro $5,800 -> $3,700. Komodo unchanged at $5,699. Other sellers list the MX3 at $3,000-3,499, the MX4 at $3,499-4,500 and the MX5 Pro at $3,700-4,600.
+- Adult dirt bike median is now $5,000.
+- Woom UP 5 facts used in the kids posts: ~35 lb, ~250Wh, Fazua mid-drive, 50-57 in riders (woom.com and rei.com via search summary, upway.co).
+- Woom UP 5 / UP 6 photos replaced: the old ones showed the pedal-only Woom Explore. New ones are Woom's own product photos (assets.woom.com; UP 6 copies via goodbuygear.com and sportano.pl).
+
+---
+
 ## Batch 7 (products 121 on)
 
 Not yet started. Woom, Yeti, Zero, then the 40 gear items.

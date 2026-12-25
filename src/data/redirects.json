@@ -18,5 +18,13 @@
   {
     "from": "/product/husqvarna-ee-5-youth-adult-crossover/",
     "to": "/product/husqvarna-ee-5-kids/"
+  },
+  {
+    "from": "/product/trek-precaliberplus-20-ages-6-10/",
+    "to": "/shop/kids-electric-bikes/"
+  },
+  {
+    "from": "/product/trek-precaliberplus-24-ages-8-12/",
+    "to": "/shop/kids-electric-bikes/"
   }
 ]

@@ -76,15 +76,15 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### talaria-sting-mx3-vs-sting-r-mx4 (1500 words)
+### talaria-sting-mx3-vs-sting-r-mx4 (1513 words)
 
 - no-tags-field
 
-### talaria-sting-r-mx4-vs-komodo (1500 words)
+### talaria-sting-r-mx4-vs-komodo (1527 words)
 
 - no-tags-field
 
-### segway-xaber-300-vs-talaria (1500 words)
+### segway-xaber-300-vs-talaria (1502 words)
 
 - no-tags-field
 
@@ -128,11 +128,11 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### cannondale-moterra-neo-vs-trek-rail (1500 words)
+### cannondale-moterra-neo-vs-trek-rail (1512 words)
 
 - no-tags-field
 
-### trek-rail-7-vs-powerfly-fs-9-9 (1500 words)
+### trek-rail-7-vs-powerfly-fs-9-9 (1528 words)
 
 - no-tags-field
 
@@ -164,7 +164,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-electric-dirt-bikes-under-5000 (1508 words)
+### best-electric-dirt-bikes-under-5000 (1533 words)
 
 - no-tags-field
 
@@ -172,7 +172,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-electric-mountain-bikes-under-8000 (1508 words)
+### best-electric-mountain-bikes-under-8000 (1510 words)
 
 - no-tags-field
 
@@ -197,7 +197,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-sur-ron-talaria-alternatives-under-5000 (1540 words)
+### best-sur-ron-talaria-alternatives-under-5000 (1577 words)
 
 - no-tags-field
 - primary-keyword-collides-with-product-or-category
@@ -210,11 +210,11 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### best-kids-electric-dirt-bikes-under-2000 (1624 words)
+### best-kids-electric-dirt-bikes-under-2000 (1627 words)
 
 - no-tags-field
 
-### best-kids-electric-bikes-under-1500 (1542 words)
+### best-kids-electric-bikes-under-1500 (1517 words)
 
 - no-tags-field
 
