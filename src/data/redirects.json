@@ -26,5 +26,9 @@
   {
     "from": "/product/trek-precaliberplus-24-ages-8-12/",
     "to": "/shop/kids-electric-bikes/"
+  },
+  {
+    "from": "/product/serial-1-mosh-cty-evo/",
+    "to": "/product/serial-1-mosh-cty/"
   }
 ]

@@ -384,3 +384,10 @@ Low end of the ranges above: Thule EasyFold XT 2 $1,000, Hiplok D1000 $300, Garm
 - Topeak set price set to $195 by the owner; supplier can ship the Super Tourist DX.
 - serial-1-mosh-cty-evo (`scripts/topeak-price-and-mosh-evo-specs.mjs`): searched again at the owner's request. No "Evo" exists on serial1.com (full product list checked 2026-12-25) or anywhere else. Specs shown are the official MOSH/CTY (Gen 2) figures from serial1.com, labelled on the page. The Evo photos and the standard Mosh/Cty photos show the same bike.
 - Serial 1's own store prices, 2026-12-25: MOSH/CTY (Gen 2) $2,499, RUSH/CTY STEP-THRU (Gen 2) $2,999, RUSH/CTY SPEED (Gen 2) $3,499.
+
+### Serial 1 merge and prices, 2026-12-26 (`scripts/merge-mosh-cty-and-reprice-serial-1.mjs`)
+
+- serial-1-mosh-cty-evo merged into serial-1-mosh-cty, now "Serial 1 MOSH/CTY (Gen 2)" at $2,499 (was $5,000 / $5,500). Old URL redirects.
+- Rush/Cty Step-Thru $3,800 -> $2,999. Both prices are from serial1.com, 2026-12-25.
+- Rush/Cty stays $3,800: Serial 1's store no longer lists that version.
+- Commuter category is now 28 bikes, median $2,149. Catalog is 120 bikes and 40 gear items.

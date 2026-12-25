@@ -34,7 +34,7 @@ category. What sets Umbra apart is ruthless curation — only bikes worth owning
 Home · Shop · Premium · Finance · About · Blog · Contact (+ footer: Wholesale, FAQ, Compare, Track Order,
 Finance Calculator, Legal)
 
-## Catalog (121 vehicles + 40 gear items, 8 vehicle categories, 36 brands, 23 blog posts, ~36 pages)
+## Catalog (120 vehicles + 40 gear items, 8 vehicle categories, 36 brands, 23 blog posts, ~36 pages)
 - Adult Electric Dirt Bikes (31) · Kids & Youth Electric Dirt Bikes (8) · Electric Mountain Bikes (27)
 - Electric Commuter & Urban Bikes (33) · Electric Road & Gravel Bikes (9) · Electric Fat Tire Bikes (6)
 - Kids & Youth E-Bikes (8) · Folding E-Bikes (6)
