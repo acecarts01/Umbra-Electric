@@ -346,6 +346,27 @@ Read on the page unless marked (s) = search summary only.
 
 ---
 
-## Batch 8 (remaining 28 gear items)
+## Batch 8 (last 28 gear items) and owner changes, 2026-12-25 (`scripts/reprice-batteries-and-specs-batch8.mjs`)
 
-Not yet started.
+Owner decisions: Woom UP 5 / UP 6 are in stock with the supplier. Prices set to the US figures listed under batch 7: Zero XB $3,995, XE $6,295, Yeti C2 $8,500, C3 $10,600, T2 $10,800 (low end of the $10,800-11,800 range), Armega $120 (top of its $88-120 range, mirrored lens), Klim Dakar $45, Levo range extender $700. "Leatt 3DF 5.0" renamed "Leatt ReaFlex" (price still $180; sells for about $219). Bonnell 775 MX photos replaced (bfdmoto.com press images, studio grey removed).
+
+Owner asked for the best real battery on each spare-battery listing. URLs kept:
+
+- surron-talaria-60v-spare-battery is now the **eWatt 60V 53Ah for Sur-Ron Light Bee** (chargedcycleworks.com: 3,180Wh, 36 lb, $1,600, 2-year warranty; that shop ships to the lower 48 states only). It does not fit Talaria.
+- universal-48v-commuter-ebike-battery is now the **Grin 48V 21Ah, UL listed** (grintech.com: ~1,010Wh, 5 kg, Samsung 53G, 50A). Grin sells it for **$600**, ours is $450.
+
+Photos corrected: NiteRider listing showed the Lumina 1400; Bosch PowerTube 750 listing showed the 500. Bosch 6A charger copy said it works with the Smart System; canyon.com states it does not, so the copy was corrected.
+
+Sources, search summary unless noted: anker.com, motosport.com, flyracing.com, bike24.com, poc.com, outdoorgearlab.com, foxracing.com, bikeradar.com, garmin via the5krunner.com, rei.com (Peak Design), support.quadlockcase.com, kryptonitelock.com, hiplok catalogue, niterider.com, topeak.com, canyon.com, bike.shimano.com, em3ev.com, blisterreview.com, dtswiss.com, notubes.com, thule.com, bikerumor.com.
+
+US prices seen that differ a lot from ours: Hiplok D1000 $300-345 (ours $200), Thule EasyFold XT 2 $1,000-1,100 ($600), Garmin Charge power pack $180 ($90), Leatt youth protector ~$252 ($150), Bosch PowerTube 750 $1,050-1,264 ($900), Stan's Flow MK4 ~$995 ($650), Reserve gravel wheels $1,799 ($1,400), Kryptonite 1415 $168-259 ($140).
+
+### Left without specs
+
+- **reserve-27-5-carbon-gravel-wheelset**: no 27.5 in Reserve gravel wheelset found; Reserve's gravel wheels are 700c (40|44 GR).
+- **serial-1-mosh-cty-evo**: no published specs.
+
+### Other flags
+
+- topeak-mtx-trunk-bag-rack: sold as bag and rack, photo shows the bag only.
+- universal-48v-2a-smart-charger: photo carries an ADDMOTOR logo.

@@ -516,14 +516,15 @@
     "categoryName": "Adult Electric Dirt Bikes",
     "price": 6500,
     "description": "The Bonnell 775 MX is priced at $6,500, tied with the E Ride Pro SS 2.0, for riders stepping up from entry-level electric dirt bikes into serious trail-and-track performance.",
-    "fullDescription": "The 775 MX is Bonnell's mid-flagship, positioned for riders who've outgrown entry-level electric dirt bikes but aren't ready to spend $10,000 or more on a KTM or Zero. At $6,500 it lands exactly where the E Ride Pro SS 2.0 does, above the median $5,000 price point across our 29-model adult lineup — a bracket where instant torque and near-silent operation stop being novelties and start being the baseline expectation. Bonnell is chosen here for build quality and long-term ownership rather than headline claims, which matters more at this price tier than at the entry level, where most riders are still deciding if electric dirt bikes are for them. Riders cross-shopping the 775 MX often also look at the Zero XE at $6,495, almost identical in price but from a brand with street-motorcycle engineering roots. As an off-highway vehicle, the 775 MX is meant for private land and trail use, not public roads — street legality would require registration, insurance and licensing specific to your area, so always wear a helmet and proper safety gear and confirm local OHV laws first. The bike ships free given it clears our $2,000 threshold comfortably.",
+    "fullDescription": "The 775 MX is Bonnell's mid-flagship, positioned for riders who've outgrown entry-level electric dirt bikes but aren't ready to spend $10,000 or more on a KTM or Zero. At $6,500 it lands exactly where the E Ride Pro SS 2.0 does, above the median $5,000 price point across our 29-model adult lineup — a bracket where instant torque and near-silent operation stop being novelties and start being the baseline expectation. Bonnell is chosen here for build quality and long-term ownership rather than headline claims, which matters more at this price tier than at the entry level, where most riders are still deciding if electric dirt bikes are for them. Riders cross-shopping the 775 MX often also look at the Zero XE at $6,295, almost identical in price but from a brand with street-motorcycle engineering roots. As an off-highway vehicle, the 775 MX is meant for private land and trail use, not public roads — street legality would require registration, insurance and licensing specific to your area, so always wear a helmet and proper safety gear and confirm local OHV laws first. The bike ships free given it clears our $2,000 threshold comfortably.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
-      "bonnell-775-mx.webp",
-      "bonnell-775-mx-2.webp",
-      "bonnell-775-mx-3.webp",
-      "bonnell-775-mx-4.webp"
+      "bonnell-775-mx-graphite-side.webp",
+      "bonnell-775-mx-slate-side.webp",
+      "bonnell-775-mx-graphite-cockpit.webp",
+      "bonnell-775-mx-graphite-motor.webp",
+      "bonnell-775-mx-graphite-suspension.webp"
     ],
     "sku": "bonnell-775-mx",
     "primaryKeyword": "bonnell 775 mx price",
@@ -2624,8 +2625,8 @@
     "category": "electric-mountain-bikes",
     "categoryName": "Electric Mountain Bikes",
     "price": 9000,
-    "description": "Pivot's lighter-weight SL platform, built as a precision full-suspension eMTB at $9,000 — priced identically to the Yeti 160E C2 for riders comparing Pivot against Yeti.",
-    "fullDescription": "Pivot builds two Shuttle platforms into our lineup, and the Shuttle SL Pro XT/XTR is the lighter of the pair, priced at $9,000 — just above the middle of our entire electric mountain bike range, which spans $2,950 to $14,000. It's built for riders who want Pivot's precision suspension feel without the extra mass of the full-power Shuttle LT Team XTR, which sits above it at $10,500 in Pivot's own lineup. At $9,000, it's also priced exactly the same as the Yeti 160E C2, a natural comparison if you're weighing Pivot's Shuttle SL against Yeti's benchmark 160E platform — both are precision-built full-suspension eMTBs aimed at serious trail riders who cross-shop Santa Cruz's Heckler SL as a third option. The SL designation means a lighter overall package than a full-power eMTB, without giving up genuine suspension travel or trail capability. Umbra Electric ships the Shuttle SL Pro XT/XTR to the United States, Europe and worldwide, with free shipping included well above our $2,000 threshold. A 10% discount applies for BTC or USDT payment. Our team confirms current stock and exact build details through the email order form or WhatsApp before your order is finalized.",
+    "description": "Pivot's lighter-weight SL platform, built as a precision full-suspension eMTB at $9,000 — $500 above the Yeti 160E C2 for riders comparing Pivot against Yeti.",
+    "fullDescription": "Pivot builds two Shuttle platforms into our lineup, and the Shuttle SL Pro XT/XTR is the lighter of the pair, priced at $9,000 — just above the middle of our entire electric mountain bike range, which spans $2,950 to $14,000. It's built for riders who want Pivot's precision suspension feel without the extra mass of the full-power Shuttle LT Team XTR, which sits above it at $10,500 in Pivot's own lineup. At $9,000, it's $500 more than the Yeti 160E C2, a natural comparison if you're weighing Pivot's Shuttle SL against Yeti's benchmark 160E platform — both are precision-built full-suspension eMTBs aimed at serious trail riders who cross-shop Santa Cruz's Heckler SL as a third option. The SL designation means a lighter overall package than a full-power eMTB, without giving up genuine suspension travel or trail capability. Umbra Electric ships the Shuttle SL Pro XT/XTR to the United States, Europe and worldwide, with free shipping included well above our $2,000 threshold. A 10% discount applies for BTC or USDT payment. Our team confirms current stock and exact build details through the email order form or WhatsApp before your order is finalized.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -2654,7 +2655,7 @@
       },
       {
         "q": "How does the Shuttle SL compare to the Yeti 160E C2?",
-        "a": "The Pivot Shuttle SL Pro XT/XTR and Yeti 160E C2 are both priced at $9,000, and both flagship-tier full suspension electric mountain bike builds, a natural comparison if you're weighing Pivot against Yeti Cycles. Both are chosen for build quality; our team can help match either to your riding style."
+        "a": "The Pivot Shuttle SL Pro XT/XTR is $9,000 and the Yeti 160E C2 is $8,500. Both are flagship-tier full suspension electric mountain bike builds, a natural comparison if you're weighing Pivot against Yeti Cycles. Both are chosen for build quality; our team can help match either to your riding style."
       },
       {
         "q": "What sets the Shuttle SL apart from the Shuttle LT?",
@@ -3637,8 +3638,8 @@
     "category": "electric-mountain-bikes",
     "categoryName": "Electric Mountain Bikes",
     "price": 12500,
-    "description": "Santa Cruz's downhill-leaning flagship, priced at $12,500 with a premium CC carbon frame and X0 AXS wireless drivetrain — priced identically to the Yeti 160E T2.",
-    "fullDescription": "Where the Heckler line covers Santa Cruz's trail and enduro eMTB range, the Bullit CC X0 AXS is built with more downhill intent, priced at $12,500 with the same top-tier CC carbon frame and X0 AXS wireless drivetrain as the flagship Heckler SL CC X0 AXS. That puts it firmly in the top tier of our electric mountain bike lineup, well above the $8,500 median across the 29 models we carry. At $12,500, it's priced exactly the same as the Yeti 160E T2, a useful comparison if you're weighing Santa Cruz's more descending-focused geometry against Yeti's benchmark 160E platform — both brands are built for riders who cross-shop Specialized's Turbo Levo SL as a third option and won't compromise on suspension feel. The Bullit sits alongside the Heckler SL as the two Santa Cruz models we carry, giving Santa Cruz shoppers a genuine trail-versus-downhill choice within one brand. Umbra Electric ships the Bullit CC X0 AXS to the United States, Europe and worldwide, with free shipping included far above our $2,000 threshold. A 10% discount applies for BTC or USDT payment. Our team confirms stock and pricing before any order is placed.",
+    "description": "Santa Cruz's downhill-leaning flagship, priced at $12,500 with a premium CC carbon frame and X0 AXS wireless drivetrain — a step above the $10,800 Yeti 160E T2.",
+    "fullDescription": "Where the Heckler line covers Santa Cruz's trail and enduro eMTB range, the Bullit CC X0 AXS is built with more downhill intent, priced at $12,500 with the same top-tier CC carbon frame and X0 AXS wireless drivetrain as the flagship Heckler SL CC X0 AXS. That puts it firmly in the top tier of our electric mountain bike lineup, well above the $8,500 median across the 29 models we carry. At $12,500, it's $1,700 more than the Yeti 160E T2, a useful comparison if you're weighing Santa Cruz's more descending-focused geometry against Yeti's benchmark 160E platform — both brands are built for riders who cross-shop Specialized's Turbo Levo SL as a third option and won't compromise on suspension feel. The Bullit sits alongside the Heckler SL as the two Santa Cruz models we carry, giving Santa Cruz shoppers a genuine trail-versus-downhill choice within one brand. Umbra Electric ships the Bullit CC X0 AXS to the United States, Europe and worldwide, with free shipping included far above our $2,000 threshold. A 10% discount applies for BTC or USDT payment. Our team confirms stock and pricing before any order is placed.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -3667,7 +3668,7 @@
       },
       {
         "q": "How does the Bullit CC X0 AXS compare to the Yeti 160E T2?",
-        "a": "Both the Santa Cruz Bullit CC X0 AXS and Yeti 160E T2 are priced at $12,500, making them a close comparison among our flagship carbon electric mountain bike builds. Both are chosen for premium build kits and long-term ownership; our team can help weigh Santa Cruz against Yeti Cycles for your riding style."
+        "a": "The Santa Cruz Bullit CC X0 AXS is $12,500 and the Yeti 160E T2 is $10,800. Both are flagship carbon electric mountain bike builds. Both are chosen for premium build kits and long-term ownership; our team can help weigh Santa Cruz against Yeti Cycles for your riding style."
       },
       {
         "q": "What is the Bullit CC X0 AXS built for?",
@@ -3800,7 +3801,7 @@
     "categoryName": "Electric Mountain Bikes",
     "price": 14000,
     "description": "At $14,000, the Santa Cruz Heckler SL CC X0 AXS is the single most expensive electric mountain bike in our entire 29-model lineup — Santa Cruz's flagship SL build.",
-    "fullDescription": "No eMTB in our range costs more than the Santa Cruz Heckler SL CC X0 AXS, priced at $14,000 against a category that starts at $4,000 with the Giant Trance X Advanced E+ Elite 3. It's the top of the Heckler SL line, pairing the top-tier CC carbon frame with an X0 AXS wireless drivetrain — a step above the Heckler SL C GX AXS at $10,500 and the standard, full-power Heckler Carbon CC X0 AXS at $9,500 in the same family. At this price it sits closest to the Trek Rail 9.9 XTR at $11,500 and the Yeti 160E T2 at $12,500, the other two flagship-tier builds nearest the top of our range, all aimed at riders who want the single best component spec their brand offers rather than the best value. Santa Cruz's Heckler SL is generally cross-shopped against Yeti's 160E and Pivot's Shuttle LT by riders unwilling to compromise on suspension feel at any price. Umbra Electric ships the Heckler SL CC X0 AXS to the United States, Europe and worldwide, with free shipping included well above our $2,000 threshold. A 10% discount applies for BTC or USDT payment. At this price point especially, our team confirms stock and exact configuration before any payment is taken.",
+    "fullDescription": "No eMTB in our range costs more than the Santa Cruz Heckler SL CC X0 AXS, priced at $14,000 against a category that starts at $4,000 with the Giant Trance X Advanced E+ Elite 3. It's the top of the Heckler SL line, pairing the top-tier CC carbon frame with an X0 AXS wireless drivetrain — a step above the Heckler SL C GX AXS at $10,500 and the standard, full-power Heckler Carbon CC X0 AXS at $9,500 in the same family. At this price it sits closest to the Santa Cruz Bullit CC X0 AXS at $12,500 and the Trek Rail 9.9 XTR at $11,500, two other flagship-tier builds near the top of our range, all aimed at riders who want the single best component spec their brand offers rather than the best value. Santa Cruz's Heckler SL is generally cross-shopped against Yeti's 160E and Pivot's Shuttle LT by riders unwilling to compromise on suspension feel at any price. Umbra Electric ships the Heckler SL CC X0 AXS to the United States, Europe and worldwide, with free shipping included well above our $2,000 threshold. A 10% discount applies for BTC or USDT payment. At this price point especially, our team confirms stock and exact configuration before any payment is taken.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -4698,8 +4699,8 @@
     "category": "electric-mountain-bikes",
     "categoryName": "Electric Mountain Bikes",
     "price": 9000,
-    "description": "Specialized's lighter SL take on the enduro-focused Kenevo platform, priced at $9,000 — priced identically to the Yeti 160E C2 and Pivot Shuttle SL Pro XT/XTR.",
-    "fullDescription": "Specialized builds two Kenevo platforms into our range, and the Turbo Kenevo SL Expert is the lighter of the pair, priced at $9,000 — the same SL approach the brand applies to its trail-focused Turbo Levo SL, but built for enduro riding instead. It sits below the full-power Turbo Kenevo Expert at $9,500 in Specialized's own lineup, trading some raw output for a lighter overall package on demanding descents. At exactly $9,000, it lines up with both the Yeti 160E C2 and the Pivot Shuttle SL Pro XT/XTR, giving riders three genuinely comparable carbon-framed, SL-style eMTBs to weigh against each other just above the $8,500 median of our 29-model range. All three are built for serious trail and enduro riders who value a lighter feel without giving up suspension performance. Umbra Electric ships the Turbo Kenevo SL Expert to the United States, Europe and worldwide, with free shipping included well above our $2,000 threshold. Paying with BTC or USDT saves 10%. Our team confirms current stock and exact build configuration through the email order form or WhatsApp before checkout is completed.",
+    "description": "Specialized's lighter SL take on the enduro-focused Kenevo platform, priced at $9,000 — priced identically to the Pivot Shuttle SL Pro XT/XTR.",
+    "fullDescription": "Specialized builds two Kenevo platforms into our range, and the Turbo Kenevo SL Expert is the lighter of the pair, priced at $9,000 — the same SL approach the brand applies to its trail-focused Turbo Levo SL, but built for enduro riding instead. It sits below the full-power Turbo Kenevo Expert at $9,500 in Specialized's own lineup, trading some raw output for a lighter overall package on demanding descents. At exactly $9,000, it lines up with the Pivot Shuttle SL Pro XT/XTR and sits $500 above the Yeti 160E C2, giving riders three genuinely comparable carbon-framed, SL-style eMTBs to weigh against each other just above the $8,500 median of our 29-model range. All three are built for serious trail and enduro riders who value a lighter feel without giving up suspension performance. Umbra Electric ships the Turbo Kenevo SL Expert to the United States, Europe and worldwide, with free shipping included well above our $2,000 threshold. Paying with BTC or USDT saves 10%. Our team confirms current stock and exact build configuration through the email order form or WhatsApp before checkout is completed.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -4728,7 +4729,7 @@
       },
       {
         "q": "How does the Turbo Kenevo SL Expert compare to the Yeti 160E C2?",
-        "a": "Both the Specialized Turbo Kenevo SL Expert and Yeti 160E C2 are priced at $9,000 and are carbon electric mountain bike builds aimed at serious trail and enduro riders. Comparing Specialized against Yeti Cycles at this price point comes down to ride feel and brand preference; our team can help."
+        "a": "The Specialized Turbo Kenevo SL Expert is $9,000 and the Yeti 160E C2 is $8,500. Both are carbon electric mountain bike builds aimed at serious trail and enduro riders. Comparing Specialized against Yeti Cycles at this price point comes down to ride feel and brand preference; our team can help."
       },
       {
         "q": "What makes the Turbo Kenevo SL Expert different from the standard Kenevo?",
@@ -5199,7 +5200,7 @@
     "categoryName": "Adult Electric Dirt Bikes",
     "price": 4400,
     "description": "The Sur-Ron Light Bee X is the original lightweight e-moto and the benchmark for aftermarket customization, priced at $4,400 as the entry point into the Sur-Ron lineup.",
-    "fullDescription": "Every lightweight e-moto on the market today traces back to the Light Bee X — it's the original in this category and remains the benchmark other brands' aftermarket ecosystems get measured against, which matters if parts, tuning and mod support are part of your decision. At $4,400, it's the most accessible of the three Sur-Ron models we carry, priced well under the Ultra Bee's $5,500 and far under the flagship Storm Bee's $8,500, while sitting almost exactly level with the Zero XB at $4,395 — two very different brands landing at nearly the same entry price point. Riders who prioritize light weight and agility over outright power tend to prefer the Light Bee X over the larger Ultra Bee, and the depth of aftermarket support built up around this specific platform over the years is hard for newer brands to match. It's a reasonable starting point into the Sur-Ron ecosystem for someone who wants room to customize as they figure out what they actually want from the bike. As an off-highway vehicle, the Light Bee X is intended for private-land and trail use, not public roads — it isn't street-legal without appropriate registration, insurance and licensing where required, so always wear a helmet and proper safety gear and check state and local OHV laws before riding. It ships free worldwide.",
+    "fullDescription": "Every lightweight e-moto on the market today traces back to the Light Bee X — it's the original in this category and remains the benchmark other brands' aftermarket ecosystems get measured against, which matters if parts, tuning and mod support are part of your decision. At $4,400, it's the most accessible of the three Sur-Ron models we carry, priced well under the Ultra Bee's $5,500 and far under the flagship Storm Bee's $8,500, while the Zero XB at $3,995 is about $400 cheaper — two very different brands competing for the same first-time buyer. Riders who prioritize light weight and agility over outright power tend to prefer the Light Bee X over the larger Ultra Bee, and the depth of aftermarket support built up around this specific platform over the years is hard for newer brands to match. It's a reasonable starting point into the Sur-Ron ecosystem for someone who wants room to customize as they figure out what they actually want from the bike. As an off-highway vehicle, the Light Bee X is intended for private-land and trail use, not public roads — it isn't street-legal without appropriate registration, insurance and licensing where required, so always wear a helmet and proper safety gear and check state and local OHV laws before riding. It ships free worldwide.",
     "highlight": "The original lightweight e-moto and the benchmark for aftermarket customization.",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -5257,7 +5258,7 @@
     "categoryName": "Adult Electric Dirt Bikes",
     "price": 8500,
     "description": "The Sur-Ron Storm Bee is the brand's flagship, priced at $8,500 — above the Light Bee X and Ultra Bee, for riders who've outgrown the smaller platforms.",
-    "fullDescription": "Storm Bee sits at the top of the Sur-Ron range, above both the Light Bee X ($4,400) and Ultra Bee ($5,500), positioned as the most capable Sur-Ron bike we carry for riders who've spent time on the smaller platforms and want more. At $8,500, it's well above our $5,000 category median and lands in flagship territory alongside machines like the Zero XE ($6,495) — though the comparison between the two comes down to pedigree: Storm Bee leans on Sur-Ron's status as the brand that started the modern e-moto category, while the Zero XE brings genuine street-motorcycle engineering from a different tradition entirely. Sur-Ron's reputation is built on the depth of its aftermarket and the trust riders have built up over years of putting the smaller Light Bee X and Ultra Bee through real trail use, and the Storm Bee inherits that same credibility at the top of the range. This isn't a first electric dirt bike — it's the one riders move up to once they know exactly what they want. As an off-highway vehicle, the Storm Bee is built for private-land and trail use, not public roads — it's not street-legal without appropriate registration, insurance and licensing where required, so always wear a helmet and proper gear and check your local OHV laws. It ships free to the US, Europe and worldwide given its price.",
+    "fullDescription": "Storm Bee sits at the top of the Sur-Ron range, above both the Light Bee X ($4,400) and Ultra Bee ($5,500), positioned as the most capable Sur-Ron bike we carry for riders who've spent time on the smaller platforms and want more. At $8,500, it's well above our $5,000 category median and lands in flagship territory alongside machines like the Zero XE ($6,295) — though the comparison between the two comes down to pedigree: Storm Bee leans on Sur-Ron's status as the brand that started the modern e-moto category, while the Zero XE brings genuine street-motorcycle engineering from a different tradition entirely. Sur-Ron's reputation is built on the depth of its aftermarket and the trust riders have built up over years of putting the smaller Light Bee X and Ultra Bee through real trail use, and the Storm Bee inherits that same credibility at the top of the range. This isn't a first electric dirt bike — it's the one riders move up to once they know exactly what they want. As an off-highway vehicle, the Storm Bee is built for private-land and trail use, not public roads — it's not street-legal without appropriate registration, insurance and licensing where required, so always wear a helmet and proper gear and check your local OHV laws. It ships free to the US, Europe and worldwide given its price.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -5283,7 +5284,7 @@
       },
       {
         "q": "How does the Storm Bee compare to the Zero XE?",
-        "a": "Both are higher-end machines — the Storm Bee at $8,500 versus the Zero XE at $6,495 — aimed at riders who want flagship-level build quality. The Storm Bee leans on Sur-Ron's e-moto pedigree, while the Zero XE brings genuine street-motorcycle engineering; ask our team how they compare on ride feel."
+        "a": "Both are higher-end machines — the Storm Bee at $8,500 versus the Zero XE at $6,295 — aimed at riders who want flagship-level build quality. The Storm Bee leans on Sur-Ron's e-moto pedigree, while the Zero XE brings genuine street-motorcycle engineering; ask our team how they compare on ride feel."
       },
       {
         "q": "Is the Sur-Ron Storm Bee street legal?",
@@ -6245,7 +6246,7 @@
     "categoryName": "Electric Mountain Bikes",
     "price": 11500,
     "description": "Trek's flagship Rail build at $11,500, the most expensive Trek model in our lineup, carrying a Shimano XTR-level build kit for aggressive trail and enduro riding.",
-    "fullDescription": "At the top of Trek's Rail line sits the Rail 9.9 XTR, carrying a Shimano XTR-level build kit above the Rail 9.8 XT and Rail 7 beneath it, priced at $11,500 — the most expensive Trek model in our electric mountain bike range and well into the top tier of the full 29-model lineup, which peaks at $14,000. It's built for aggressive trail and enduro riding, the fullest expression of the enduro-focused geometry Trek uses to compete directly with Specialized's Turbo Levo SL and Santa Cruz's Heckler platform. In price, it sits closest to the Yeti 160E C3 at $11,000, another flagship-tier eMTB worth comparing if you're weighing Trek's Rail platform against Yeti's benchmark 160E — both are chosen by riders who want the best build kit their brand offers rather than the best price. Umbra Electric ships the Rail 9.9 XTR to the United States, Europe and worldwide, with free shipping included as it's far above our $2,000 threshold. A 10% discount applies for BTC or USDT payment. Our team confirms stock and final pricing directly with you before your order is placed and shipped.",
+    "fullDescription": "At the top of Trek's Rail line sits the Rail 9.9 XTR, carrying a Shimano XTR-level build kit above the Rail 9.8 XT and Rail 7 beneath it, priced at $11,500 — the most expensive Trek model in our electric mountain bike range and well into the top tier of the full 29-model lineup, which peaks at $14,000. It's built for aggressive trail and enduro riding, the fullest expression of the enduro-focused geometry Trek uses to compete directly with Specialized's Turbo Levo SL and Santa Cruz's Heckler platform. In price, it sits closest to the Yeti 160E T2 at $10,800, another flagship-tier eMTB worth comparing if you're weighing Trek's Rail platform against Yeti's benchmark 160E — both are chosen by riders who want the best build kit their brand offers rather than the best price. Umbra Electric ships the Rail 9.9 XTR to the United States, Europe and worldwide, with free shipping included as it's far above our $2,000 threshold. A 10% discount applies for BTC or USDT payment. Our team confirms stock and final pricing directly with you before your order is placed and shipped.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -6274,7 +6275,7 @@
       },
       {
         "q": "How does the Rail 9.9 XTR compare to the Yeti 160E C3?",
-        "a": "The Trek Rail 9.9 XTR ($11,500) is close in price to the Yeti 160E C3 ($11,000), both premium electric mountain bike builds at the top of their respective brand lineups. Comparing Trek's Rail platform against Yeti's 160E comes down to suspension feel and component spec; our team can help."
+        "a": "The Trek Rail 9.9 XTR ($11,500) is $900 more than the Yeti 160E C3 ($10,600), both premium electric mountain bike builds at the top of their respective brand lineups. Comparing Trek's Rail platform against Yeti's 160E comes down to suspension feel and component spec; our team can help."
       },
       {
         "q": "What makes the Rail 9.9 XTR the top Rail build?",
@@ -6411,9 +6412,9 @@
     "brand": "Yeti Cycles",
     "category": "electric-mountain-bikes",
     "categoryName": "Electric Mountain Bikes",
-    "price": 9000,
-    "description": "The entry build in Yeti Cycles' benchmark 160E platform, priced at $9,000 — priced identically to the Pivot Shuttle SL Pro XT/XTR and Specialized Turbo Kenevo SL Expert.",
-    "fullDescription": "Yeti Cycles' 160E is widely regarded as a benchmark full-suspension eMTB platform, and the 160E C2 is the entry point into it in our range, priced at $9,000 — just above the $8,500 median of our 29-model electric mountain bike lineup. It sits below the mid-tier 160E C3 at $11,000 and the flagship 160E T2 at $12,500, giving Yeti shoppers a genuine entry into the platform without the flagship price. At exactly $9,000, it's also priced the same as the Pivot Shuttle SL Pro XT/XTR and the Specialized Turbo Kenevo SL Expert, three carbon-framed, precision-built eMTBs worth comparing side by side if you're weighing Yeti's suspension feel against Pivot's or Specialized's at this price point. Yeti's 160E is the model riders most often cross-shop in our lineup against the Santa Cruz Heckler SL and Pivot's own Shuttle LT. Umbra Electric ships the 160E C2 to the United States, Europe and worldwide, with free shipping included since it's above our $2,000 threshold. A 10% discount applies for BTC or USDT payment. Our team confirms current stock and pricing before any order is placed.",
+    "price": 8500,
+    "description": "The entry build in Yeti Cycles' benchmark 160E platform, priced at $8,500 — $500 less than the Pivot Shuttle SL Pro XT/XTR and Specialized Turbo Kenevo SL Expert.",
+    "fullDescription": "Yeti Cycles' 160E is widely regarded as a benchmark full-suspension eMTB platform, and the 160E C2 is the entry point into it in our range, priced at $8,500 — right at the median of our 29-model electric mountain bike lineup. It sits below the mid-tier 160E C3 at $10,600 and the flagship 160E T2 at $10,800, giving Yeti shoppers a genuine entry into the platform without the flagship price. It also undercuts the Pivot Shuttle SL Pro XT/XTR and the Specialized Turbo Kenevo SL Expert, both $9,000, three carbon-framed, precision-built eMTBs worth comparing side by side if you're weighing Yeti's suspension feel against Pivot's or Specialized's at this price point. Yeti's 160E is the model riders most often cross-shop in our lineup against the Santa Cruz Heckler SL and Pivot's own Shuttle LT. Umbra Electric ships the 160E C2 to the United States, Europe and worldwide, with free shipping included since it's above our $2,000 threshold. A 10% discount applies for BTC or USDT payment. Our team confirms current stock and pricing before any order is placed.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -6434,7 +6435,7 @@
     "faqs": [
       {
         "q": "Does the Yeti 160E C2 qualify for the crypto payment discount?",
-        "a": "Yes, a 10% discount applies for BTC or USDT payment on the $9,000 price. Our team confirms current stock and pricing before any order."
+        "a": "Yes, a 10% discount applies for BTC or USDT payment on the $8,500 price. Our team confirms current stock and pricing before any order."
       },
       {
         "q": "Does the 160E C2 ship to Europe?",
@@ -6442,7 +6443,7 @@
       },
       {
         "q": "How does the 160E C2 compare to the Pivot Shuttle SL Pro XT/XTR?",
-        "a": "Both the Yeti 160E C2 and Pivot Shuttle SL Pro XT/XTR are priced at $9,000 and are full suspension electric mountain bike builds aimed at serious trail riders. Weighing Yeti Cycles against Pivot at this price point comes down to ride feel and brand preference; our team can help."
+        "a": "The Yeti 160E C2 is $8,500 and the Pivot Shuttle SL Pro XT/XTR is $9,000. Both are full suspension electric mountain bike builds aimed at serious trail riders. Weighing Yeti Cycles against Pivot at this price point comes down to ride feel and brand preference; our team can help."
       },
       {
         "q": "What is the Yeti 160E C2 built for?",
@@ -6467,9 +6468,9 @@
     "brand": "Yeti Cycles",
     "category": "electric-mountain-bikes",
     "categoryName": "Electric Mountain Bikes",
-    "price": 11000,
-    "description": "The mid-tier build in Yeti's 160E line, priced at $11,000 between the entry C2 and flagship T2 — priced close to the Trek Rail 9.9 XTR at $11,500.",
-    "fullDescription": "One step up from the entry 160E C2 is the 160E C3, priced at $11,000 and carrying a higher-spec component build within the same benchmark 160E platform, positioned below the flagship 160E T2 at $12,500. It's built for trail riders who want more than the entry-level build kit but don't need the very top component spec Yeti reserves for the T2. At $11,000, it sits close in price to the Trek Rail 9.9 XTR at $11,500, both flagship-tier eMTBs near the top of our range worth comparing if you're weighing Yeti's suspension platform against Trek's Rail geometry — a decision that typically comes down to ride feel more than spec sheet at this level. Yeti's 160E is generally cross-shopped against Santa Cruz's Heckler SL and Pivot's Shuttle LT throughout our range. Umbra Electric ships the 160E C3 to the United States, Europe and worldwide, with free shipping included since it's well above our $2,000 threshold. A 10% discount applies for BTC or USDT payment. Our team confirms availability and final pricing directly with you before your order is placed and shipped.",
+    "price": 10600,
+    "description": "The mid-tier build in Yeti's 160E line, priced at $10,600 between the entry C2 and flagship T2 — $900 below the Trek Rail 9.9 XTR.",
+    "fullDescription": "One step up from the entry 160E C2 is the 160E C3, priced at $10,600 and carrying a higher-spec component build within the same benchmark 160E platform, positioned just below the flagship 160E T2 at $10,800. It's built for trail riders who want more than the entry-level build kit but don't need the very top component spec Yeti reserves for the T2. At $10,600, it sits close in price to the Trek Rail 9.9 XTR at $11,500, both flagship-tier eMTBs near the top of our range worth comparing if you're weighing Yeti's suspension platform against Trek's Rail geometry — a decision that typically comes down to ride feel more than spec sheet at this level. Yeti's 160E is generally cross-shopped against Santa Cruz's Heckler SL and Pivot's Shuttle LT throughout our range. Umbra Electric ships the 160E C3 to the United States, Europe and worldwide, with free shipping included since it's well above our $2,000 threshold. A 10% discount applies for BTC or USDT payment. Our team confirms availability and final pricing directly with you before your order is placed and shipped.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -6490,7 +6491,7 @@
     "faqs": [
       {
         "q": "Does the Yeti 160E C3 qualify for the crypto payment discount?",
-        "a": "Yes, a 10% discount applies for BTC or USDT payment on the $11,000 price. Our team confirms current stock and pricing first."
+        "a": "Yes, a 10% discount applies for BTC or USDT payment on the $10,600 price. Our team confirms current stock and pricing first."
       },
       {
         "q": "Does the 160E C3 ship worldwide?",
@@ -6498,7 +6499,7 @@
       },
       {
         "q": "How does the 160E C3 compare to the Trek Rail 9.9 XTR?",
-        "a": "The Yeti 160E C3 ($11,000) sits close in price to the Trek Rail 9.9 XTR ($11,500), both premium electric mountain bike builds near the top of our range. Comparing Yeti Cycles' 160E platform against Trek's Rail comes down to suspension feel and geometry preference; our team can help."
+        "a": "The Yeti 160E C3 ($10,600) sits close in price to the Trek Rail 9.9 XTR ($11,500), both premium electric mountain bike builds near the top of our range. Comparing Yeti Cycles' 160E platform against Trek's Rail comes down to suspension feel and geometry preference; our team can help."
       },
       {
         "q": "What sets the 160E C3 apart from the C2?",
@@ -6523,9 +6524,9 @@
     "brand": "Yeti Cycles",
     "category": "electric-mountain-bikes",
     "categoryName": "Electric Mountain Bikes",
-    "price": 12500,
-    "description": "Yeti's flagship 160E build at $12,500, the top of the C2/C3/T2 line and the most expensive Yeti model in our range — priced identically to the Santa Cruz Bullit CC X0 AXS.",
-    "fullDescription": "At the top of Yeti Cycles' 160E platform sits the T2, carrying the highest-spec component build above the C2 and C3 beneath it, priced at $12,500 — the most expensive Yeti model in our electric mountain bike range and firmly in the top tier of the full 29-model lineup. It's built for demanding trail riding where Yeti's suspension platform is asked to perform at its absolute best, the reason riders choose the 160E T2 over the lower builds in the first place. At exactly $12,500, it's priced the same as the Santa Cruz Bullit CC X0 AXS, giving Yeti-versus-Santa-Cruz shoppers a direct comparison at the flagship level — Yeti's 160E leans toward trail-focused suspension feel, while the Bullit is built with more downhill intent. Yeti's 160E is the platform most often cross-shopped in our lineup against Santa Cruz's Heckler SL and Pivot's Shuttle LT. Umbra Electric ships the 160E T2 to the United States, Europe and worldwide, with free shipping included as it's far above our $2,000 threshold. A 10% discount applies for BTC or USDT payment. Our team confirms stock and final pricing directly with you before your order is placed and shipped.",
+    "price": 10800,
+    "description": "Yeti's flagship 160E build at $10,800, the top of the C2/C3/T2 line and the most expensive Yeti model in our range — $1,700 less than the Santa Cruz Bullit CC X0 AXS.",
+    "fullDescription": "At the top of Yeti Cycles' 160E platform sits the T2, carrying the highest-spec component build above the C2 and C3 beneath it, priced at $10,800 — the most expensive Yeti model in our electric mountain bike range and firmly in the top tier of the full 29-model lineup. It's built for demanding trail riding where Yeti's suspension platform is asked to perform at its absolute best, the reason riders choose the 160E T2 over the lower builds in the first place. The Santa Cruz Bullit CC X0 AXS costs $1,700 more at our listed price, giving Yeti-versus-Santa-Cruz shoppers a clear choice at the flagship level — Yeti's 160E leans toward trail-focused suspension feel, while the Bullit is built with more downhill intent. Yeti's 160E is the platform most often cross-shopped in our lineup against Santa Cruz's Heckler SL and Pivot's Shuttle LT. Umbra Electric ships the 160E T2 to the United States, Europe and worldwide, with free shipping included as it's far above our $2,000 threshold. A 10% discount applies for BTC or USDT payment. Our team confirms stock and final pricing directly with you before your order is placed and shipped.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -6546,7 +6547,7 @@
     "faqs": [
       {
         "q": "Does the Yeti 160E T2 qualify for the crypto payment discount?",
-        "a": "Yes, a 10% discount applies for BTC or USDT payment on the $12,500 price. Our team confirms current stock and pricing before ordering."
+        "a": "Yes, a 10% discount applies for BTC or USDT payment on the $10,800 price. Our team confirms current stock and pricing before ordering."
       },
       {
         "q": "Does the 160E T2 ship to Europe and beyond?",
@@ -6554,7 +6555,7 @@
       },
       {
         "q": "How does the 160E T2 compare to the Santa Cruz Bullit CC X0 AXS?",
-        "a": "Both the Yeti 160E T2 and Santa Cruz Bullit CC X0 AXS are priced at $12,500, making them a close comparison among our flagship carbon electric mountain bike builds. Both are chosen for premium build kits; our team can help weigh Yeti Cycles against Santa Cruz for your riding style."
+        "a": "The Yeti 160E T2 is $10,800 and the Santa Cruz Bullit CC X0 AXS is $1,700 more. Both are flagship carbon electric mountain bike builds. Both are chosen for premium build kits; our team can help weigh Yeti Cycles against Santa Cruz for your riding style."
       },
       {
         "q": "What makes the 160E T2 the top build in the 160E line?",
@@ -6581,7 +6582,7 @@
     "categoryName": "Adult Electric Dirt Bikes",
     "price": 10995,
     "description": "The Zero FX brings genuine street-motorcycle engineering to the dirt bike world, Zero's flagship at $10,995, the most affordable of the true flagship tier we carry.",
-    "fullDescription": "Zero Motorcycles is better known for street-legal electric motorcycles than dirt bikes, and the FX carries that engineering pedigree into a dual-sport-oriented flagship — a different foundation than most of the category's e-moto-derived platforms like Sur-Ron or Talaria. At $10,995, it's the most affordable of the true flagship tier in our lineup, undercutting the KTM Freeride E-XC ($11,299), KTM Freeride E-SM ($11,499) and both Stark Varg models ($12,900 and $13,500), while still sitting well above our $5,000 category median. The FX is also the entry point into Zero's own three-model range here, priced above the XB ($4,395) and XE ($6,495) by a wide margin — reflecting a genuinely different tier of build rather than an incremental step up. Riders drawn to the FX are typically valuing motorcycle-grade engineering and Zero's manufacturing scale over the aftermarket depth that defines the Sur-Ron ecosystem or the newer-brand energy of Talaria and Segway. In this configuration, it's positioned as an off-highway vehicle for private land and trail use, not registered for public roads — it isn't street-legal here without appropriate registration, insurance and licensing where required, so always wear a helmet and proper gear and check your local OHV laws. It ships free to the US, Europe and worldwide given its price.",
+    "fullDescription": "Zero Motorcycles is better known for street-legal electric motorcycles than dirt bikes, and the FX carries that engineering pedigree into a dual-sport-oriented flagship — a different foundation than most of the category's e-moto-derived platforms like Sur-Ron or Talaria. At $10,995, it's the most affordable of the true flagship tier in our lineup, undercutting the KTM Freeride E-XC ($11,299), KTM Freeride E-SM ($11,499) and both Stark Varg models ($12,900 and $13,500), while still sitting well above our $5,000 category median. The FX is also the entry point into Zero's own three-model range here, priced above the XB ($3,995) and XE ($6,295) by a wide margin — reflecting a genuinely different tier of build rather than an incremental step up. Riders drawn to the FX are typically valuing motorcycle-grade engineering and Zero's manufacturing scale over the aftermarket depth that defines the Sur-Ron ecosystem or the newer-brand energy of Talaria and Segway. In this configuration, it's positioned as an off-highway vehicle for private land and trail use, not registered for public roads — it isn't street-legal here without appropriate registration, insurance and licensing where required, so always wear a helmet and proper gear and check your local OHV laws. It ships free to the US, Europe and worldwide given its price.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -6636,9 +6637,9 @@
     "brand": "Zero Motorcycles",
     "category": "adult-electric-dirt-bikes",
     "categoryName": "Adult Electric Dirt Bikes",
-    "price": 4395,
-    "description": "The Zero XB is Zero's more accessible 2026 model at $4,395, under half the price of the flagship FX, for riders who want Zero's engineering without flagship spending.",
-    "fullDescription": "The XB is where Zero Motorcycles' 2026 lineup starts, priced at $4,395 — under half of what the flagship FX costs at $10,995, and the most accessible way into Zero's street-motorcycle engineering pedigree without the flagship price tag. It lands below our $5,000 category median and almost exactly level with the Sur-Ron Light Bee X at $4,400, two very different brands converging on nearly the same entry price: the Light Bee X leans on Sur-Ron's deep aftermarket ecosystem, while the XB leans on Zero's manufacturing background in road-going electric motorcycles. That's a real point of differentiation worth weighing if you're deciding between an established e-moto specialist and a brand that builds full-size street motorcycles as its core business. The XB carries the same instant-torque, near-silent, low-maintenance approach the rest of the category is built around, just at Zero's more accessible price point rather than the XE's ($6,495) or FX's flagship tiers. As an off-highway vehicle, the XB is built for private land and trail use, not public roads — it isn't street-legal without appropriate registration, insurance and licensing where required, so always wear a helmet and proper gear and check your local OHV laws. It ships free to the US, Europe and worldwide.",
+    "price": 3995,
+    "description": "The Zero XB is Zero's more accessible 2026 model at $3,995, under half the price of the flagship FX, for riders who want Zero's engineering without flagship spending.",
+    "fullDescription": "The XB is where Zero Motorcycles' 2026 lineup starts, priced at $3,995 — under half of what the flagship FX costs at $10,995, and the most accessible way into Zero's street-motorcycle engineering pedigree without the flagship price tag. It lands below our $5,000 category median and about $400 under the Sur-Ron Light Bee X at $4,400, two very different brands competing for the same buyer: the Light Bee X leans on Sur-Ron's deep aftermarket ecosystem, while the XB leans on Zero's manufacturing background in road-going electric motorcycles. That's a real point of differentiation worth weighing if you're deciding between an established e-moto specialist and a brand that builds full-size street motorcycles as its core business. The XB carries the same instant-torque, near-silent, low-maintenance approach the rest of the category is built around, just at Zero's more accessible price point rather than the XE's ($6,295) or FX's flagship tiers. As an off-highway vehicle, the XB is built for private land and trail use, not public roads — it isn't street-legal without appropriate registration, insurance and licensing where required, so always wear a helmet and proper gear and check your local OHV laws. It ships free to the US, Europe and worldwide.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -6659,7 +6660,7 @@
     "faqs": [
       {
         "q": "Does paying with crypto get a discount on the Zero XB?",
-        "a": "Yes, paying with BTC or USDT gets you a 10% discount off the $4,395 price. That's over our $2,000 threshold, so shipping is free."
+        "a": "Yes, paying with BTC or USDT gets you a 10% discount off the $3,995 price. That's over our $2,000 threshold, so shipping is free."
       },
       {
         "q": "What's the XB's place in the Zero Motorcycles lineup?",
@@ -6667,7 +6668,7 @@
       },
       {
         "q": "How does the Zero XB compare to the Sur-Ron Light Bee X?",
-        "a": "The XB at $4,395 is close in price to the Sur-Ron Light Bee X's $4,400, both positioned as approachable entries into their respective brand lineups. The Light Bee X leans on Sur-Ron's aftermarket ecosystem; the XB leans on Zero's electric motorcycle for adults engineering pedigree. Our team can help you compare the two."
+        "a": "The XB at $3,995 is about $400 less than the Sur-Ron Light Bee X's $4,400, both positioned as approachable entries into their respective brand lineups. The Light Bee X leans on Sur-Ron's aftermarket ecosystem; the XB leans on Zero's electric motorcycle for adults engineering pedigree. Our team can help you compare the two."
       },
       {
         "q": "Does the Zero XB ship to Europe?",
@@ -6694,9 +6695,9 @@
     "brand": "Zero Motorcycles",
     "category": "adult-electric-dirt-bikes",
     "categoryName": "Adult Electric Dirt Bikes",
-    "price": 6495,
-    "description": "The Zero XE sits between Zero's accessible XB ($4,395) and flagship FX ($10,995), priced at $6,495 for riders who want more than entry-level power without going full flagship.",
-    "fullDescription": "Zero's 2026 lineup has three clear tiers, and the XE is the middle one — priced at $6,495, well above the XB's $4,395 but still a fraction of the flagship FX's $10,995, positioned for riders who want more performance headroom than the entry model without committing to flagship-level spending. That puts it above our $5,000 category median, in the same general bracket as the Bonnell 775 MX and E Ride Pro SS 2.0, both priced at $6,500 — a useful set of comparisons for anyone shopping this specific price range across brands rather than sticking with one name. The XE carries forward Zero's street-motorcycle engineering background, the same pedigree that defines the FX, just without the full flagship investment — instant torque, near-silent operation and low maintenance for serious trail and track riding. It's a reasonable middle-ground pick for a rider who's tried an entry-tier machine and knows they want more, but isn't ready to spend flagship money on the FX or a KTM Freeride model. As an off-highway vehicle, the XE is built for private land and trail use, not public roads — it isn't street-legal without appropriate registration, insurance and licensing where required, so always wear a helmet and proper gear and check your local OHV laws. Worldwide shipping is included.",
+    "price": 6295,
+    "description": "The Zero XE sits between Zero's accessible XB ($3,995) and flagship FX ($10,995), priced at $6,295 for riders who want more than entry-level power without going full flagship.",
+    "fullDescription": "Zero's 2026 lineup has three clear tiers, and the XE is the middle one — priced at $6,295, well above the XB's $3,995 but still a fraction of the flagship FX's $10,995, positioned for riders who want more performance headroom than the entry model without committing to flagship-level spending. That puts it above our $5,000 category median, in the same general bracket as the Bonnell 775 MX and E Ride Pro SS 2.0, both a little higher at $6,500 — a useful set of comparisons for anyone shopping this specific price range across brands rather than sticking with one name. The XE carries forward Zero's street-motorcycle engineering background, the same pedigree that defines the FX, just without the full flagship investment — instant torque, near-silent operation and low maintenance for serious trail and track riding. It's a reasonable middle-ground pick for a rider who's tried an entry-tier machine and knows they want more, but isn't ready to spend flagship money on the FX or a KTM Freeride model. As an off-highway vehicle, the XE is built for private land and trail use, not public roads — it isn't street-legal without appropriate registration, insurance and licensing where required, so always wear a helmet and proper gear and check your local OHV laws. Worldwide shipping is included.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -6716,7 +6717,7 @@
     "faqs": [
       {
         "q": "How does the Zero XE compare to the Zero XB?",
-        "a": "The XE at $6,495 sits above the XB's $4,395 within Zero's 2026 lineup — more performance headroom, still under the flagship FX at $10,995. If you want more than entry-level power without going full flagship, the XE is the middle ground."
+        "a": "The XE at $6,295 sits above the XB's $3,995 within Zero's 2026 lineup — more performance headroom, still under the flagship FX at $10,995. If you want more than entry-level power without going full flagship, the XE is the middle ground."
       },
       {
         "q": "What's the XE built for?",
@@ -6724,7 +6725,7 @@
       },
       {
         "q": "Does paying with crypto get a discount on the Zero XE?",
-        "a": "Yes, paying with BTC or USDT gets you a 10% discount off the $6,495 price. That's over our $2,000 threshold, so shipping is free."
+        "a": "Yes, paying with BTC or USDT gets you a 10% discount off the $6,295 price. That's over our $2,000 threshold, so shipping is free."
       },
       {
         "q": "Is the Zero XE street legal?",
@@ -6904,49 +6905,59 @@
   },
   {
     "slug": "leatt-3df-50-chest-protector",
-    "name": "Leatt 3DF 5.0 Chest Protector",
+    "name": "Leatt ReaFlex Chest Protector",
     "brand": "Leatt",
     "category": "gear-accessories",
     "categoryName": "Gear & Accessories",
     "price": 180,
-    "description": "Leatt's 3DF 5.0 body armor uses multi-impact foam technology to protect the chest, back and shoulders on every off-road ride.",
-    "fullDescription": "The Leatt 3DF 5.0 Chest Protector is body armor built for motocross and off-road riding, using Leatt's 3DF multi-impact foam technology to absorb repeated hits rather than just the first one. It covers the chest, back and shoulders, and can be worn under or over a jersey depending on how you like to layer up before a ride. It's the kind of protection that belongs on anyone riding from our adult electric dirt bike lineup, where falls and branch strikes are part of the territory. At $180, the 3DF 5.0 ships across the United States, to Europe, and worldwide, with a 10% discount for paying in BTC or USDT. Add it to an order alongside any bike and that bike gets an automatic 5% bundle discount, part of Umbra Electric's gear-plus-bike promotion. Our team confirms exact stock, sizing and pricing by email, our primary ordering channel with WhatsApp as a secondary option, before any order is finalized, so you can be confident it fits your build before it ships.",
+    "description": "Leatt's ReaFlex Chest Protector is a light, flexible vest with CE-certified chest and back protection, weighing about 727 grams.",
+    "fullDescription": "The Leatt ReaFlex Chest Protector is a slim, flexible vest that covers the chest and back. It weighs about 727 grams, so it suits riders who find a full hard-shell protector hot and bulky. The impact foam stays soft while you move and stiffens when it's hit. Both the chest and the back panels are CE certified to Level 1.\n\nIt has ventilation slots for warm days, padded sides and shoulder points that work with a Leatt neck brace. You can wear it under a jersey or over one. Be clear about what it doesn't do: it has no shoulder or elbow protection, and Level 1 is the lower of the two CE levels. If you race or ride hard, rocky trails, ask us about a hard-shell protector with Level 2 panels instead.\n\nIt pairs well with anything in our adult electric dirt bike lineup, where falls and branch strikes are part of the territory. At $180, the ReaFlex ships across the United States, to Europe, and worldwide, with a 10% discount for paying in BTC or USDT. Add it to an order alongside any bike and that bike gets an automatic 5% bundle discount. Our team confirms exact stock, sizing and pricing by email, our primary ordering channel with WhatsApp as a secondary option, before any order is finalized.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
       "leatt-3df-50-chest-protector.webp"
     ],
     "sku": "leatt-3df-50-chest-protector",
-    "primaryKeyword": "Leatt 3DF 5.0 Chest Protector",
+    "primaryKeyword": "Leatt ReaFlex Chest Protector",
     "supportingKeywords": [
       "motocross chest protector",
       "off-road body armor",
-      "Leatt 3DF 5.0",
       "dirt bike protective gear",
-      "MX back protector"
+      "MX back protector",
+      "leatt"
     ],
     "faqs": [
       {
-        "q": "Who is the Leatt 3DF 5.0 Chest Protector for?",
-        "a": "It's built for motocross and off-road riders who want real chest, back and shoulder protection. Leatt's 3DF multi-impact foam is designed to absorb repeated hits, not just a single impact, and it can be worn under or over a jersey."
+        "q": "Who is the Leatt ReaFlex Chest Protector for?",
+        "a": "It's for trail and off-road riders who want real chest and back protection without the bulk of a hard shell. It weighs about 727 grams and flexes with your body, so it's comfortable on long, warm rides."
       },
       {
-        "q": "How much is the 3DF 5.0, and is there a crypto discount?",
+        "q": "What protection level is the ReaFlex?",
+        "a": "The chest panel is certified to CE EN 1621-3 Level 1 and the back panel to CE EN 1621-2 Level 1. It does not cover the shoulders or elbows, so add separate pads if you want that."
+      },
+      {
+        "q": "How much is the ReaFlex, and is there a crypto discount?",
         "a": "It's priced at $180 through Umbra Electric. Paying with BTC or USDT takes 10% off the total."
       },
       {
         "q": "Do I get a discount if I buy this with a bike?",
-        "a": "Yes. Buying the 3DF 5.0 alongside any bike in the same order automatically applies a 5% bundle discount to that bike, part of Umbra Electric's gear-plus-bike promotion."
+        "a": "Yes. Buying the ReaFlex alongside any bike in the same order automatically applies a 5% bundle discount to that bike, part of Umbra Electric's gear-plus-bike promotion."
       },
       {
         "q": "Does Umbra Electric ship this outside the US?",
-        "a": "Yes, we ship the Leatt 3DF 5.0 across the United States, to Europe, and worldwide. Orders over $2,000 ship free; smaller orders carry a flat $248 shipping charge. Our team confirms stock and final pricing by email before any order is finalized."
+        "a": "Yes, we ship the ReaFlex across the United States, to Europe, and worldwide. Orders over $2,000 ship free; smaller orders carry a flat $248 shipping charge. Our team confirms stock and final pricing by email before any order is finalized."
       },
       {
         "q": "Can I wear this under my riding jersey?",
-        "a": "Yes, the 3DF 5.0 is designed to be worn under or over a jersey depending on your preference. Our team can help with sizing questions by email before your order is finalized."
+        "a": "Yes, the ReaFlex is slim enough to wear under a jersey, and it also works over one. It comes in S/M, L/XL and XXL, and our team can help with sizing by email."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~727 g",
+      "coverage": "Chest and back",
+      "certification": "CE EN 1621-3 Level 1 (chest), EN 1621-2 Level 1 (back)",
+      "sizes": "S/M, L/XL, XXL"
+    }
   },
   {
     "slug": "100-percent-armega-goggles",
@@ -6954,9 +6965,9 @@
     "brand": "100%",
     "category": "gear-accessories",
     "categoryName": "Gear & Accessories",
-    "price": 260,
+    "price": 120,
     "description": "A top-rated 2026 buyer's-guide pick for motocross goggles, with an HD-clarity lens, fast lens-interchange system and race-ready anti-fog ventilation.",
-    "fullDescription": "The 100% Armega is a premium motocross and off-road goggle that shows up as a top overall performer across 2026 buyer's guides, and it earns the reputation with genuinely useful features rather than just branding. The HD-clarity lens keeps detail sharp at speed, a fast lens-interchange system means swapping tints or clearing debris takes seconds rather than minutes mid-ride, and race-ready ventilation resists fogging on long, hard motos. It's a natural match for any bike in our adult electric dirt bike lineup, where clear vision matters as much as horsepower. At $260, the Armega ships across the United States, to Europe, and worldwide, with a 10% discount for paying in BTC or USDT. Buy a pair alongside any bike in the same order and that bike gets an automatic 5% bundle discount, part of Umbra Electric's gear-plus-bike promotion. Our team confirms exact stock and pricing by email, our primary ordering channel with WhatsApp as a secondary option, before any order is finalized.",
+    "fullDescription": "The 100% Armega is a premium motocross and off-road goggle that shows up as a top overall performer across 2026 buyer's guides, and it earns the reputation with genuinely useful features rather than just branding. The HD-clarity lens keeps detail sharp at speed, a fast lens-interchange system means swapping tints or clearing debris takes seconds rather than minutes mid-ride, and race-ready ventilation resists fogging on long, hard motos. It's a natural match for any bike in our adult electric dirt bike lineup, where clear vision matters as much as horsepower. At $120, the Armega ships across the United States, to Europe, and worldwide, with a 10% discount for paying in BTC or USDT. Buy a pair alongside any bike in the same order and that bike gets an automatic 5% bundle discount, part of Umbra Electric's gear-plus-bike promotion. Our team confirms exact stock and pricing by email, our primary ordering channel with WhatsApp as a secondary option, before any order is finalized.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -6978,7 +6989,7 @@
       },
       {
         "q": "How much is the 100% Armega, and is there a crypto discount?",
-        "a": "It's priced at $260 through Umbra Electric. Paying with BTC or USDT takes 10% off the total."
+        "a": "It's priced at $120 through Umbra Electric. Paying with BTC or USDT takes 10% off the total."
       },
       {
         "q": "Do I get a discount if I buy this with a bike?",
@@ -7005,9 +7016,9 @@
     "brand": "Klim",
     "category": "gear-accessories",
     "categoryName": "Gear & Accessories",
-    "price": 70,
+    "price": 45,
     "description": "Klim's Dakar Gloves bring durable, off-road-ready construction favored by Klim's sponsored riders to an accessible price point in Klim's glove range.",
-    "fullDescription": "The Klim Dakar Gloves are built for aggressive off-road and motocross riding, part of a glove range that Klim's own sponsored off-road riders favor when they're pushing hard on rough terrain. They sit at a more accessible price point within Klim's off-road lineup without giving up the durability the brand is known for, making them a solid everyday pick for riders who don't want to babying their gear between motos. They pair naturally with anything from our adult electric dirt bike lineup for full-hand protection and grip on the bars. At $70, the Dakar Gloves ship across the United States, to Europe, and worldwide, with a 10% discount for paying in BTC or USDT. Add a pair to an order alongside any bike and that bike gets an automatic 5% bundle discount, part of Umbra Electric's gear-plus-bike promotion. Our team confirms exact stock and pricing by email, our primary ordering channel with WhatsApp as a secondary option, before any order is finalized.",
+    "fullDescription": "The Klim Dakar Gloves are built for aggressive off-road and motocross riding, part of a glove range that Klim's own sponsored off-road riders favor when they're pushing hard on rough terrain. They sit at a more accessible price point within Klim's off-road lineup without giving up the durability the brand is known for, making them a solid everyday pick for riders who don't want to babying their gear between motos. They pair naturally with anything from our adult electric dirt bike lineup for full-hand protection and grip on the bars. At $45, the Dakar Gloves ship across the United States, to Europe, and worldwide, with a 10% discount for paying in BTC or USDT. Add a pair to an order alongside any bike and that bike gets an automatic 5% bundle discount, part of Umbra Electric's gear-plus-bike promotion. Our team confirms exact stock and pricing by email, our primary ordering channel with WhatsApp as a secondary option, before any order is finalized.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -7029,7 +7040,7 @@
       },
       {
         "q": "How much are the Klim Dakar Gloves, and is there a crypto discount?",
-        "a": "They're priced at $70 through Umbra Electric. Paying with BTC or USDT takes 10% off the total."
+        "a": "They're priced at $45 through Umbra Electric. Paying with BTC or USDT takes 10% off the total."
       },
       {
         "q": "Do I get a discount if I buy these with a bike?",
@@ -7104,50 +7115,62 @@
   },
   {
     "slug": "surron-talaria-60v-spare-battery",
-    "name": "Sur-Ron / Talaria Compatible 60V Spare Battery Pack",
-    "brand": "Luna Cycle",
+    "name": "eWatt 60V 53Ah Battery for Sur-Ron Light Bee",
+    "brand": "eWatt",
     "category": "gear-accessories",
     "categoryName": "Gear & Accessories",
     "price": 1600,
-    "description": "A compatible aftermarket 60V spare battery pack for Sur-Ron and Talaria e-moto platforms, letting you swap in a charged pack instead of waiting on a recharge.",
-    "fullDescription": "This 60V lithium spare battery pack is built to be compatible with Sur-Ron and Talaria e-moto platforms, giving riders a way to extend a ride or keep a bike running while the original battery charges. It's important to be clear about what this is: a compatible aftermarket spare battery, not an official Sur-Ron or Talaria product, sourced from a specialist battery supplier rather than either manufacturer directly. That distinction matters for fitment, which is exactly why our team confirms the exact compatibility for your specific bike model by email before any order is finalized. It's the kind of accessory that pairs naturally with our adult electric dirt bike lineup, where Sur-Ron- and Talaria-style platforms live. At $1,600, this pack ships across the United States, to Europe, and worldwide, with a 10% discount for paying in BTC or USDT. Buy it alongside any bike in the same order and that bike gets an automatic 5% bundle discount, part of Umbra Electric's gear-plus-bike promotion. Email is our primary ordering channel, with WhatsApp as a secondary option, and nothing ships until fitment and stock are confirmed.",
+    "description": "A 60V 53Ah drop-in battery for the Sur-Ron Light Bee with 3,180Wh on board, over 50% more than most factory 60V packs.",
+    "fullDescription": "The eWatt 60V 53Ah is an aftermarket battery made to drop straight into a 60V Sur-Ron Light Bee. It stores 3,180Wh, while most original 60V Light Bee packs hold about 2,040Wh, so you get over half as much energy again for longer rides. It's rated for 180A continuous and 400A peak, and it works with the bike's original controller, motor and 60V charger.\n\nYou can use it as a second battery to swap at the truck, or as a replacement when the original is worn out. It weighs 36 pounds and carries an IP65 rating against dust and water spray. The leads use the connector found on most Light Bees. The 2025 bikes have a different power lead and need an adapter cable, so tell us your model year.\n\nPlease check the fit before ordering. It's for the 60V Light Bee only. It doesn't fit the 72V Light Bee, the Ultra Bee, the Storm Bee or Talaria bikes, which all use different packs. It isn't an official Sur-Ron product.\n\nAt $1,600, it carries a flat $248 shipping charge unless your order goes over $2,000. Large lithium batteries are subject to carrier rules, so our team confirms delivery to your address by email before you pay. Paying in BTC or USDT saves 10%, and buying it with any bike takes 5% off that bike. Email is our primary ordering channel, with WhatsApp as a secondary option.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
-      "surron-talaria-60v-spare-battery.webp",
-      "surron-talaria-60v-spare-battery-2.webp"
+      "ewatt-60v-53ah-surron-battery.webp"
     ],
     "sku": "surron-talaria-60v-spare-battery",
     "primaryKeyword": "60v surron battery",
     "supportingKeywords": [
-      "surron battery 60v 40ah",
       "surron 60v battery",
-      "Sur-Ron spare battery",
-      "Talaria replacement battery",
-      "60V e-moto battery pack"
+      "sur ron light bee battery",
+      "surron lbx battery",
+      "upgrade surron battery",
+      "Sur-Ron spare battery"
     ],
     "faqs": [
       {
-        "q": "Is this an official Sur-Ron or Talaria battery?",
-        "a": "No. This is a compatible aftermarket 60V spare battery pack sourced from a specialist supplier, built to work with Sur-Ron and Talaria e-moto platforms rather than manufactured by either brand directly. We're upfront about that so there's no confusion about what you're buying."
+        "q": "Which bikes does the eWatt 60V 53Ah battery fit?",
+        "a": "It fits the 60V Sur-Ron Light Bee. It doesn't fit the 72V Light Bee, Ultra Bee, Storm Bee or any Talaria. The 2025 60V bikes need an extra adapter cable, so send us your model year before you order."
       },
       {
-        "q": "How much is this spare battery, and is there a crypto discount?",
-        "a": "It's priced at $1,600 through Umbra Electric. Paying with BTC or USDT takes 10% off the total, which is a meaningful saving at this price point."
+        "q": "How much more range does it give than the original battery?",
+        "a": "It holds 3,180Wh against about 2,040Wh for most original 60V Light Bee packs, which is over 50% more energy. Real range depends on speed, terrain and rider weight."
+      },
+      {
+        "q": "Is this an official Sur-Ron battery?",
+        "a": "No. It's an aftermarket battery made by eWatt for the Light Bee. It works with the original controller, motor and 60V charger."
+      },
+      {
+        "q": "How much is this battery, and is there a crypto discount?",
+        "a": "It's $1,600 through Umbra Electric. Paying with BTC or USDT takes 10% off the total, which is a meaningful saving at this price."
       },
       {
         "q": "Do I get a discount if I buy this with a bike?",
         "a": "Yes. Buying this battery alongside any bike in the same order automatically applies a 5% bundle discount to that bike, part of Umbra Electric's gear-plus-bike promotion."
       },
       {
-        "q": "Does Umbra Electric ship this battery outside the US?",
-        "a": "Yes, we ship this spare battery pack across the United States, to Europe, and worldwide. At $1,600, this item alone falls under our $2,000 free-shipping threshold, so a flat $248 shipping charge applies unless it's combined with other items in the same order to clear that threshold. Our team confirms stock and final pricing by email before any order is finalized."
-      },
-      {
-        "q": "Which bikes is this compatible with?",
-        "a": "It's built to be compatible with Sur-Ron and Talaria e-moto platforms generally, but exact fitment can vary by model and year. Our team confirms exact compatibility for your specific bike by email before your order is finalized, so you're never guessing on fit."
+        "q": "Can you ship this battery to my country?",
+        "a": "Large lithium batteries are subject to carrier rules that vary by country. Our team confirms whether we can deliver to your address, and the exact cost, by email before you pay."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "36 lbs",
+      "battery": "60V 53Ah (3,180Wh)",
+      "output": "180A continuous, 400A peak",
+      "voltageRange": "44-67V",
+      "waterResistance": "IP65",
+      "fits": "Sur-Ron Light Bee (60V)",
+      "warranty": "2 years, manufacturer"
+    }
   },
   {
     "slug": "specialized-levo-range-extender-battery",
@@ -7155,9 +7178,9 @@
     "brand": "Specialized",
     "category": "gear-accessories",
     "categoryName": "Gear & Accessories",
-    "price": 550,
+    "price": 700,
     "description": "An official Specialized range-extender pack for the Turbo Levo platform, adding real extra range for longer eMTB rides beyond the bike's internal battery.",
-    "fullDescription": "The Specialized Turbo Levo Range-Extender Battery is an official accessory for Specialized's Turbo Levo eMTB platform, designed to pair with the bike's main internal battery to stretch range on longer rides. It holds 280Wh and fits the current Levo 4 generation, adding a meaningful buffer for riders who push past the distance their internal battery alone comfortably covers. It's built specifically for Turbo Levo owners, making it a natural add-on for anyone shopping our electric mountain bike lineup who wants more trail time between charges. At $550, it ships across the United States, to Europe, and worldwide, with a 10% discount for paying in BTC or USDT. Buy it alongside any bike in the same order and that bike gets an automatic 5% bundle discount, part of Umbra Electric's gear-plus-bike promotion. Our team confirms exact stock, compatibility with your specific Turbo Levo configuration, and pricing by email, our primary ordering channel with WhatsApp as a secondary option, before any order is finalized.",
+    "fullDescription": "The Specialized Turbo Levo Range-Extender Battery is an official accessory for Specialized's Turbo Levo eMTB platform, designed to pair with the bike's main internal battery to stretch range on longer rides. It holds 280Wh and fits the current Levo 4 generation, adding a meaningful buffer for riders who push past the distance their internal battery alone comfortably covers. It's built specifically for Turbo Levo owners, making it a natural add-on for anyone shopping our electric mountain bike lineup who wants more trail time between charges. At $700, it ships across the United States, to Europe, and worldwide, with a 10% discount for paying in BTC or USDT. Buy it alongside any bike in the same order and that bike gets an automatic 5% bundle discount, part of Umbra Electric's gear-plus-bike promotion. Our team confirms exact stock, compatibility with your specific Turbo Levo configuration, and pricing by email, our primary ordering channel with WhatsApp as a secondary option, before any order is finalized.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -7179,7 +7202,7 @@
       },
       {
         "q": "How much does it cost, and is there a crypto discount?",
-        "a": "It's priced at $550 through Umbra Electric. Paying with BTC or USDT takes 10% off the total."
+        "a": "It's priced at $700 through Umbra Electric. Paying with BTC or USDT takes 10% off the total."
       },
       {
         "q": "Do I get a discount if I buy this with a bike?",
@@ -7256,34 +7279,42 @@
   },
   {
     "slug": "universal-48v-commuter-ebike-battery",
-    "name": "Universal 48V Commuter E-Bike Spare Battery",
-    "brand": "Umbra Electric",
+    "name": "Grin 48V 21Ah Downtube Battery (UL Listed)",
+    "brand": "Grin Technologies",
     "category": "gear-accessories",
     "categoryName": "Gear & Accessories",
     "price": 450,
-    "description": "A compatible aftermarket 48V spare battery sized for commuter e-bikes, so you can extend your daily range or keep riding while the primary battery charges.",
-    "fullDescription": "This 48V lithium spare battery is sized for commuter e-bikes, giving riders a way to extend daily range or keep riding while a primary battery is on the charger — useful for anyone whose commute or daily use pushes past a single charge. To be clear about what this is: it's a compatible aftermarket spare battery, not an official manufacturer part, so exact fitment and connector type matter more than usual. That's exactly why our team confirms compatibility for your specific commuter e-bike model by email before any order is finalized. It's built to pair with our electric commuter bike lineup, and works well alongside our folding electric bike models too for riders who need backup range on the go. At $450, this battery ships across the United States, to Europe, and worldwide, with a 10% discount for paying in BTC or USDT. Buy it alongside any bike in the same order and that bike gets an automatic 5% bundle discount, part of Umbra Electric's gear-plus-bike promotion. Email is our primary ordering channel, with WhatsApp as a secondary option, and nothing ships until fitment is confirmed.",
+    "description": "A UL-listed 48V 21Ah downtube battery from Grin Technologies with Samsung cells and about 1,010Wh, for conversions and bikes that take a frame-mounted pack.",
+    "fullDescription": "The Grin 48V 21Ah is a UL-listed downtube battery holding about 1,010Wh, which is roughly double the pack on a typical commuter e-bike. It's built with Samsung 53G cells and a battery management system rated for 50A continuous, and Grin tests each one individually. The rigid case bolts to the down tube and locks with a key.\n\nUL listing matters more than any other line on this page. Cheap, uncertified lithium packs have been linked to house fires, and more apartment buildings and workplaces now ask for certified batteries. If you charge indoors, choose a certified pack.\n\nIt's an aftermarket battery, not a direct swap for a factory pack. It suits conversion kits and e-bikes that accept a 48V downtube battery, and the connector and mounting plate have to match your setup. Send us your bike or kit model and a photo of the current battery and connector, and our team will confirm whether it fits before you order.\n\nAt $450, this battery carries a flat $248 shipping charge unless your order goes over $2,000. Lithium batteries are subject to carrier rules, so we confirm delivery to your address by email before you pay. There's a 10% discount for paying in BTC or USDT, and any bike in the same order gets an automatic 5% bundle discount. Email is our primary ordering channel, with WhatsApp as a secondary option.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
-      "universal-48v-commuter-ebike-battery.webp"
+      "grin-48v-21ah-downtube-battery.webp"
     ],
     "sku": "universal-48v-commuter-ebike-battery",
-    "primaryKeyword": "Universal 48V Commuter E-Bike Spare Battery",
+    "primaryKeyword": "48V e-bike battery pack",
     "supportingKeywords": [
       "commuter e-bike spare battery",
-      "48V e-bike battery pack",
       "aftermarket e-bike battery",
       "e-bike backup battery",
-      "commuter electric bike battery"
+      "commuter electric bike battery",
+      "electric bike spare battery"
     ],
     "faqs": [
       {
-        "q": "Is this an official manufacturer battery?",
-        "a": "No. This is a compatible aftermarket 48V spare battery sized for commuter e-bikes, not an official part from any specific manufacturer. We're upfront about that so there's no confusion about what you're buying."
+        "q": "Will this 48V battery fit my e-bike?",
+        "a": "It fits conversion kits and e-bikes that take a 48V downtube battery with a separate mounting plate. It isn't a direct swap for most factory-integrated packs. Send us a photo of your battery and connector and we'll confirm before you order."
       },
       {
-        "q": "How much is this spare battery, and is there a crypto discount?",
+        "q": "Is this battery UL listed?",
+        "a": "Yes. Grin sells this pack as UL listed, and it uses Samsung 53G cells with a 50A battery management system."
+      },
+      {
+        "q": "How far will a 48V 21Ah battery take me?",
+        "a": "It stores about 1,010Wh. Many commuters use around 20Wh per mile with moderate assist, which works out near 50 miles, but hills, throttle use, wind and cold weather can cut that a lot."
+      },
+      {
+        "q": "How much is this battery, and is there a crypto discount?",
         "a": "It's priced at $450 through Umbra Electric. Paying with BTC or USDT takes 10% off the total."
       },
       {
@@ -7291,14 +7322,18 @@
         "a": "Yes. Buying this battery alongside any bike in the same order automatically applies a 5% bundle discount to that bike, part of Umbra Electric's gear-plus-bike promotion."
       },
       {
-        "q": "Does Umbra Electric ship this battery outside the US?",
-        "a": "Yes, we ship this spare battery across the United States, to Europe, and worldwide. Orders over $2,000 ship free; smaller orders carry a flat $248 shipping charge. Our team confirms stock and final pricing by email before any order is finalized."
-      },
-      {
-        "q": "Will this fit my commuter e-bike?",
-        "a": "It's sized for commuter e-bikes generally, but exact fitment and connector type vary by model. Our team confirms compatibility for your specific bike by email before your order is finalized, so you're not guessing on connectors or dimensions."
+        "q": "Can you ship this battery to my country?",
+        "a": "Lithium batteries are subject to carrier rules that vary by country. Our team confirms whether we can deliver to your address, and the exact cost, by email before you pay."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~11 lbs (5 kg)",
+      "battery": "48V 21Ah (~1,010Wh)",
+      "cells": "Samsung 53G",
+      "output": "50A continuous",
+      "safety": "UL listed",
+      "mounting": "Rigid downtube case with key lock"
+    }
   },
   {
     "slug": "ecoflow-portable-power-station",
@@ -7398,7 +7433,14 @@
         "q": "Will this work with any bike or device?",
         "a": "Yes, this is a broad, bike-agnostic accessory suited to charging phones, GPS units and other electronics regardless of which bike you ride. Our team can answer any device-specific questions by email before ordering."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "630 g",
+      "capacity": "24,000mAh (86.4Wh)",
+      "output": "140W maximum",
+      "ports": "2 USB-C, 1 USB-A",
+      "dimensions": "155.7 x 54.6 x 49.5 mm"
+    }
   },
   {
     "slug": "fly-racing-kinetic-youth-helmet",
@@ -7444,7 +7486,14 @@
         "q": "How do I know it will fit my child and meets the right safety certification?",
         "a": "Youth helmet sizing varies by head circumference and age, so our team confirms the correct size and certification details for your child by email before your order is finalized."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~1,342 g (youth L)",
+      "shell": "Polymer",
+      "liner": "Dual-density EPS",
+      "certification": "DOT (some versions also ECE)",
+      "sizes": "Youth S, M and L (47-52 cm)"
+    }
   },
   {
     "slug": "leatt-youth-3df-chest-protector",
@@ -7490,7 +7539,12 @@
         "q": "How do I pick the right size for my child?",
         "a": "Youth armor sizing depends on your child's height and build, so our team confirms the correct fit by email before your order is finalized."
       }
-    ]
+    ],
+    "specs": {
+      "coverage": "Chest, back and shoulders",
+      "certification": "CE Level 1",
+      "sizes": "Junior S/M (134-146 cm), L/XL (147-159 cm)"
+    }
   },
   {
     "slug": "poc-pocito-joint-vpd-air-set",
@@ -7536,7 +7590,12 @@
         "q": "Does this run true to size?",
         "a": "No — this set is known to run small compared to standard youth sizing, so our team confirms the right size for your child by email before your order is finalized."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "280 g (S), 320 g (M), 360 g (L)",
+      "padding": "VPD Air",
+      "sizes": "S, M and L (about ages 5-14)"
+    }
   },
   {
     "slug": "7idp-transition-elbow-pads",
@@ -7582,7 +7641,12 @@
         "q": "How do I pick the right size?",
         "a": "Fit depends on arm size and whether you're a youth or smaller adult rider, so our team confirms the right size by email before your order is finalized."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~201-245 g per pair, depending on size",
+      "certification": "CE EN 1621-1:2012",
+      "sizes": "S to XL (bicep 20-40 cm)"
+    }
   },
   {
     "slug": "poc-tectal-race-mips",
@@ -7628,7 +7692,15 @@
         "q": "How do I know which size to order?",
         "a": "Helmet fit depends on head circumference, so our team confirms the right size and current stock by email before your order is finalized."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "365-385 g (size M/L)",
+      "impactProtection": "Mips Integra",
+      "shell": "Polycarbonate with aramid bridges",
+      "vents": "15",
+      "certification": "EN 1078",
+      "sizes": "S (51-54 cm), M (55-58 cm), L (59-62 cm)"
+    }
   },
   {
     "slug": "fox-racing-flexair-gloves",
@@ -7675,7 +7747,11 @@
         "q": "How do I choose the right glove size?",
         "a": "Sizing runs by hand measurement, so our team confirms the right fit and current stock by email before your order is finalized."
       }
-    ]
+    ],
+    "specs": {
+      "palm": "Single-layer Clarino",
+      "fingers": "Stretch mesh gussets"
+    }
   },
   {
     "slug": "garmin-edge-mtb",
@@ -7722,7 +7798,14 @@
         "q": "Will this work with any electric mountain bike?",
         "a": "It's designed as a standalone GPS computer that mounts to any bike's handlebars, and our team confirms current stock and pricing by email before your order is finalized."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~58 g",
+      "display": "2.13 in, 240 x 320, button controlled",
+      "batteryLife": "Up to 14 hours, 26 hours in battery saver",
+      "storage": "32 GB",
+      "waterResistance": "IPX7"
+    }
   },
   {
     "slug": "peak-design-out-front-mount",
@@ -7769,7 +7852,12 @@
         "q": "Will this fit my bike's handlebars and my phone?",
         "a": "Handlebar diameter and phone-case compatibility can vary, so our team confirms exact fit by email before your order is finalized."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~93 g",
+      "material": "6061 aluminum",
+      "handlebarSize": "22-35 mm"
+    }
   },
   {
     "slug": "kryptonite-ny-fahgettaboudit-chain",
@@ -7815,7 +7903,13 @@
         "q": "Will this work with any bike I own?",
         "a": "Yes — it's a standalone chain lock that isn't tied to a specific bike model, so it suits any bike in our lineup, from commuters to fat-tire models."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~15.2 lbs with lock",
+      "length": "5 ft (150 cm)",
+      "links": "14 mm hardened manganese steel",
+      "securityRating": "Sold Secure Diamond"
+    }
   },
   {
     "slug": "hiplok-d1000",
@@ -7861,7 +7955,13 @@
         "q": "Will this work with any bike I buy?",
         "a": "Yes — it's a standalone D-lock, not tied to a specific bike model, so it suits any bike in our lineup, from commuters to folding models."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~1.8-1.9 kg",
+      "internalSize": "155 x 92 mm",
+      "shackle": "20 mm Ferosafe graphene-reinforced steel",
+      "securityRating": "Sold Secure Powered Cycle Diamond"
+    }
   },
   {
     "slug": "quad-lock-out-front-mount",
@@ -7907,7 +8007,11 @@
         "q": "Will this fit my phone and handlebars?",
         "a": "Phone-case compatibility and handlebar or stem-cap mounting options can vary, so our team confirms exact fit by email before your order is finalized."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "44 g",
+      "handlebarSize": "22, 25.4, 31.8 and 35 mm"
+    }
   },
   {
     "slug": "niterider-lumina-1200",
@@ -7921,7 +8025,7 @@
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
-      "niterider-lumina-1200.webp"
+      "niterider-lumina-1200-boost.webp"
     ],
     "sku": "niterider-lumina-1200",
     "primaryKeyword": "NiteRider Lumina 1200",
@@ -7953,7 +8057,14 @@
         "q": "Will this mount to any bike?",
         "a": "It's a standalone USB-rechargeable headlight designed to mount to standard handlebars, and our team confirms current stock and pricing by email before your order is finalized."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "190 g including mount",
+      "output": "1,200 lumens maximum",
+      "runtime": "~65 minutes at full power",
+      "charging": "USB",
+      "waterResistance": "IP66"
+    }
   },
   {
     "slug": "topeak-mtx-trunk-bag-rack",
@@ -7999,7 +8110,13 @@
         "q": "Will this rack fit my bike frame?",
         "a": "Rack mounting points and frame compatibility can vary by bike model, so our team confirms exact fit by email before your order is finalized."
       }
-    ]
+    ],
+    "specs": {
+      "bagCapacity": "12.3 liters, expandable",
+      "bagWeight": "985 g",
+      "mounting": "MTX QuickTrack",
+      "maximumLoad": "Set by the rack fitted"
+    }
   },
   {
     "slug": "bosch-powertube-750wh-battery",
@@ -8008,12 +8125,12 @@
     "category": "gear-accessories",
     "categoryName": "Gear & Accessories",
     "price": 900,
-    "description": "Bosch's largest PowerTube pack — a genuine 750Wh battery for Bosch eBike Systems-equipped electric mountain and commuter bikes, built for riders who want real all-day range.",
-    "fullDescription": "The Bosch PowerTube 750Wh is a genuine Bosch eBike Systems battery, the largest capacity in Bosch's PowerTube lineup and the pack serious distance riders reach for when a standard-capacity battery leaves them planning rides around range anxiety. It's built for bikes running the Bosch Smart System, so fitment depends on your specific frame and mount orientation — our team confirms exact compatibility by email before any order is finalized, since PowerTube batteries aren't universally interchangeable across Bosch-equipped models. This is the kind of upgrade that pairs naturally with our electric mountain bike and electric commuter bike lineups, both of which include Bosch-powered models. At $900, it ships across the United States, to Europe, and worldwide, with a 10% discount for paying in BTC or USDT. Buy it alongside any bike in the same order and that bike gets an automatic 5% bundle discount, part of Umbra Electric's gear-plus-bike promotion. Email is our primary ordering channel, with WhatsApp as a secondary option, and nothing ships until fitment and stock are confirmed.",
+    "description": "A genuine 750Wh Bosch PowerTube battery for Bosch eBike Systems-equipped electric mountain and commuter bikes, built for riders who want real all-day range.",
+    "fullDescription": "The Bosch PowerTube 750Wh is a genuine Bosch eBike Systems battery, one of the largest capacities in Bosch's PowerTube lineup and the pack serious distance riders reach for when a standard-capacity battery leaves them planning rides around range anxiety. It's built for bikes running the Bosch Smart System, so fitment depends on your specific frame and mount orientation — our team confirms exact compatibility by email before any order is finalized, since PowerTube batteries aren't universally interchangeable across Bosch-equipped models. This is the kind of upgrade that pairs naturally with our electric mountain bike and electric commuter bike lineups, both of which include Bosch-powered models. At $900, it ships across the United States, to Europe, and worldwide, with a 10% discount for paying in BTC or USDT. Buy it alongside any bike in the same order and that bike gets an automatic 5% bundle discount, part of Umbra Electric's gear-plus-bike promotion. Email is our primary ordering channel, with WhatsApp as a secondary option, and nothing ships until fitment and stock are confirmed.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
-      "bosch-powertube-750wh-battery.webp"
+      "bosch-powertube-750-smart-system.webp"
     ],
     "sku": "bosch-powertube-750wh-battery",
     "primaryKeyword": "Bosch PowerTube 750Wh battery",
@@ -8027,7 +8144,7 @@
     "faqs": [
       {
         "q": "Is the Bosch PowerTube 750Wh a genuine Bosch part?",
-        "a": "Yes, this is a genuine Bosch eBike Systems battery, not an aftermarket or compatible pack. It's the largest capacity in Bosch's PowerTube lineup."
+        "a": "Yes, this is a genuine Bosch eBike Systems battery, not an aftermarket or compatible pack. It's one of the largest capacities in Bosch's PowerTube lineup."
       },
       {
         "q": "Will this fit any Bosch-equipped e-bike?",
@@ -8045,7 +8162,13 @@
         "q": "Does Umbra Electric ship this battery internationally?",
         "a": "Yes, we ship across the United States, to Europe, and worldwide. Orders over $2,000 ship free; orders under that carry a flat $248 shipping charge."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "4.4 kg (9.7 lbs)",
+      "battery": "36V 20.1Ah (750Wh)",
+      "worksWith": "Bosch Smart System only",
+      "mounting": "Horizontal or vertical versions"
+    }
   },
   {
     "slug": "shimano-steps-bt-e8036-630wh-battery",
@@ -8092,7 +8215,13 @@
         "q": "Does Umbra Electric ship this battery internationally?",
         "a": "Yes, we ship across the United States, to Europe, and worldwide. Orders over $2,000 ship free; orders under that carry a flat $248 shipping charge."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "3.7 kg (8.2 lbs)",
+      "battery": "36V 17.5Ah (630Wh)",
+      "chargeTime": "~6 hours full, ~2.5 hours to 50%",
+      "mounting": "Integrated in the down tube"
+    }
   },
   {
     "slug": "bafang-52v-17-5ah-battery-pack",
@@ -8138,7 +8267,12 @@
         "q": "Does Umbra Electric ship this battery internationally?",
         "a": "Yes, we ship across the United States, to Europe, and worldwide. Orders over $2,000 ship free; orders under that carry a flat $248 shipping charge."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~8-10 lbs, typical for this size",
+      "battery": "52V 17.5Ah (910Wh)",
+      "worksWith": "Bafang mid-drive kits"
+    }
   },
   {
     "slug": "rad-power-bikes-radrover-spare-battery",
@@ -8184,7 +8318,12 @@
         "q": "Does Umbra Electric ship this battery internationally?",
         "a": "Yes, we ship across the United States, to Europe, and worldwide. Orders over $2,000 ship free; orders under that carry a flat $248 shipping charge."
       }
-    ]
+    ],
+    "specs": {
+      "voltage": "48V",
+      "fits": "Rad Power Bikes RadRover line",
+      "type": "Aftermarket spare"
+    }
   },
   {
     "slug": "bosch-fast-charger-6a",
@@ -8194,7 +8333,7 @@
     "categoryName": "Gear & Accessories",
     "price": 180,
     "description": "Bosch's genuine 6A fast charger for PowerTube and PowerPack batteries — roughly double the charge rate of the standard charger, for riders who need a quick turnaround between rides.",
-    "fullDescription": "The Bosch Fast Charger 6A is a genuine Bosch eBike Systems charger, built to cut charge time roughly in half compared to Bosch's standard 2A/4A chargers for riders who need a quick turnaround between rides rather than an overnight wait. It's compatible with Bosch PowerTube and PowerPack batteries across the Smart System and Active/Performance line — our team confirms exact compatibility for your specific battery by email before any order is finalized. At $180, it ships across the United States, to Europe, and worldwide, with a 10% discount for paying in BTC or USDT. Buy it alongside any bike in the same order and that bike gets an automatic 5% bundle discount, part of Umbra Electric's gear-plus-bike promotion. Email is our primary ordering channel, with WhatsApp as a secondary option, and nothing ships until compatibility and stock are confirmed.",
+    "fullDescription": "The Bosch Fast Charger 6A is a genuine Bosch eBike Systems charger, built to cut charge time roughly in half compared to Bosch's standard 2A/4A chargers for riders who need a quick turnaround between rides rather than an overnight wait. It works with PowerTube and PowerPack batteries on Bosch's eBike System 2, which covers the Active Line, Performance Line and Performance Line CX. It does not work with the newer Bosch Smart System, so check which one your bike has — our team confirms exact compatibility for your specific battery by email before any order is finalized. At $180, it ships across the United States, to Europe, and worldwide, with a 10% discount for paying in BTC or USDT. Buy it alongside any bike in the same order and that bike gets an automatic 5% bundle discount, part of Umbra Electric's gear-plus-bike promotion. Email is our primary ordering channel, with WhatsApp as a secondary option, and nothing ships until compatibility and stock are confirmed.",
     "highlight": "",
     "warranty": "Manufacturer warranty",
     "images": [
@@ -8207,7 +8346,7 @@
       "Bosch 6A fast charger price",
       "genuine Bosch charger",
       "PowerTube fast charger",
-      "Bosch Smart System charger"
+      "bosch ebike battery charger"
     ],
     "faqs": [
       {
@@ -8220,7 +8359,7 @@
       },
       {
         "q": "Will this charger work with my Bosch battery?",
-        "a": "It's compatible with Bosch PowerTube and PowerPack batteries across the Smart System and Active/Performance line, but our team confirms exact compatibility for your specific battery by email before any order is finalized."
+        "a": "It works with PowerTube and PowerPack batteries on Bosch's eBike System 2. It does not work with bikes that use the newer Bosch Smart System. If you're not sure which you have, our team confirms exact compatibility for your specific battery by email before any order is finalized."
       },
       {
         "q": "How much does the Bosch Fast Charger 6A cost, and is there a crypto discount?",
@@ -8230,7 +8369,14 @@
         "q": "Does Umbra Electric ship this charger internationally?",
         "a": "Yes, we ship across the United States, to Europe, and worldwide. Orders over $2,000 ship free; orders under that carry a flat $248 shipping charge."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~0.8-1.0 kg",
+      "output": "6A",
+      "chargeTime": "~3 hours for a 500Wh battery",
+      "worksWith": "Bosch eBike System 2",
+      "doesNotFit": "Bosch Smart System"
+    }
   },
   {
     "slug": "shimano-steps-smart-charger-ec-e6000",
@@ -8276,7 +8422,12 @@
         "q": "Does Umbra Electric ship this charger internationally?",
         "a": "Yes, we ship across the United States, to Europe, and worldwide. Orders over $2,000 ship free; orders under that carry a flat $248 shipping charge."
       }
-    ]
+    ],
+    "specs": {
+      "worksWith": "Shimano STEPS batteries, including BT-E8036",
+      "chargeTime": "~3 hours to 80% (BT-E8036)",
+      "operatingTemperature": "0-40°C"
+    }
   },
   {
     "slug": "universal-48v-2a-smart-charger",
@@ -8322,7 +8473,11 @@
         "q": "Does Umbra Electric ship this charger internationally?",
         "a": "Yes, we ship across the United States, to Europe, and worldwide. Orders over $2,000 ship free; orders under that carry a flat $248 shipping charge."
       }
-    ]
+    ],
+    "specs": {
+      "output": "2A",
+      "worksWith": "48V lithium-ion batteries with a matching connector"
+    }
   },
   {
     "slug": "santa-cruz-reserve-30-wheelset",
@@ -8368,7 +8523,12 @@
         "q": "Does Umbra Electric ship this wheelset internationally?",
         "a": "Yes, we ship across the United States, to Europe, and worldwide. This order clears our $2,000 free-shipping threshold only when combined with another item — on its own it carries a flat $248 shipping charge."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~1,700-1,850 g, depending on hubs",
+      "rim": "Carbon",
+      "internalWidth": "30 mm"
+    }
   },
   {
     "slug": "dt-swiss-h1900-spline-emtb-wheelset",
@@ -8414,7 +8574,13 @@
         "q": "Does Umbra Electric ship this wheelset internationally?",
         "a": "Yes, we ship across the United States, to Europe, and worldwide. Orders over $2,000 ship free; orders under that carry a flat $248 shipping charge."
       }
-    ]
+    ],
+    "specs": {
+      "rim": "Aluminum",
+      "internalWidth": "30 mm",
+      "maximumSystemWeight": "150 kg (330 lbs)",
+      "use": "e-MTB and hybrid"
+    }
   },
   {
     "slug": "stans-notubes-flow-mk4-wheelset",
@@ -8460,7 +8626,13 @@
         "q": "Does Umbra Electric ship this wheelset internationally?",
         "a": "Yes, we ship across the United States, to Europe, and worldwide. Orders over $2,000 ship free; orders under that carry a flat $248 shipping charge."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "1,882 g (29 in), 1,792 g (27.5 in)",
+      "rim": "Aluminum",
+      "internalWidth": "30 mm",
+      "tireWidth": "2.3-2.6 in"
+    }
   },
   {
     "slug": "reserve-27-5-carbon-gravel-wheelset",
@@ -8552,7 +8724,13 @@
         "q": "Does Umbra Electric ship this rack internationally?",
         "a": "Yes, we ship across the United States, to Europe, and worldwide. This order clears our $2,000 free-shipping threshold only when combined with another item — on its own it carries a flat $248 shipping charge."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "45 lbs",
+      "bikes": "2",
+      "maximumLoad": "65 lbs per bike, 130 lbs total",
+      "receiver": "1.25 in and 2 in"
+    }
   },
   {
     "slug": "rockymounts-backstage-swing-away-hitch-rack",
@@ -8599,7 +8777,13 @@
         "q": "Does Umbra Electric ship this rack internationally?",
         "a": "Yes, we ship across the United States, to Europe, and worldwide. Orders over $2,000 ship free; orders under that carry a flat $248 shipping charge."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "62.4 lbs",
+      "bikes": "2",
+      "maximumLoad": "60 lbs per bike, 120 lbs total",
+      "receiver": "2 in"
+    }
   },
   {
     "slug": "garmin-edge-power-mount-charging-pack",
@@ -8645,6 +8829,12 @@
         "q": "Does Umbra Electric ship this accessory internationally?",
         "a": "Yes, we ship across the United States, to Europe, and worldwide. Orders over $2,000 ship free; orders under that carry a flat $248 shipping charge."
       }
-    ]
+    ],
+    "specs": {
+      "weight": "~132 g",
+      "capacity": "3,100mAh",
+      "extraBatteryLife": "Up to 24 hours",
+      "charging": "USB"
+    }
   }
 ]

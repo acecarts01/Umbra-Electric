@@ -2,19 +2,15 @@
 
 Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Checks everything verifiable from `src/data/posts.json` and the blog page template alone. Does **not** verify live link health, YouTube oEmbed status, or Semrush volume/KD/intent for any keyword -- those need a live pass and are listed separately below.
 
-**13/86 posts have zero locally-detectable issues.**
+**14/86 posts have zero locally-detectable issues.**
 
 ## Issue frequency
 
 - **72** posts: `no-tags-field`
 - **16** posts: `keyword-not-in-title`
-- **3** posts: `primary-keyword-collides-with-product-or-category`
+- **2** posts: `primary-keyword-collides-with-product-or-category`
 
 ## Per-post detail
-
-### electric-dirt-bike-battery-care-guide (1526 words)
-
-- primary-keyword-collides-with-product-or-category
 
 ### how-much-does-it-cost-to-charge-an-ebike (1501 words)
 
@@ -56,7 +52,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### electric-dirt-bike-watt-hours-explained (1504 words)
+### electric-dirt-bike-watt-hours-explained (1508 words)
 
 - no-tags-field
 
@@ -76,11 +72,11 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### talaria-sting-mx3-vs-sting-r-mx4 (1526 words)
+### talaria-sting-mx3-vs-sting-r-mx4 (1527 words)
 
 - no-tags-field
 
-### talaria-sting-r-mx4-vs-komodo (1518 words)
+### talaria-sting-r-mx4-vs-komodo (1519 words)
 
 - no-tags-field
 
@@ -244,7 +240,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 - no-tags-field
 - keyword-not-in-title
 
-### off-road-gear-guide-what-actually-protects-you (1501 words)
+### off-road-gear-guide-what-actually-protects-you (1524 words)
 
 - no-tags-field
 - keyword-not-in-title
@@ -267,7 +263,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 - no-tags-field
 - keyword-not-in-title
 
-### battery-replacement-and-upgrade-guide-for-electric-bikes (1515 words)
+### battery-replacement-and-upgrade-guide-for-electric-bikes (1513 words)
 
 - no-tags-field
 - keyword-not-in-title
