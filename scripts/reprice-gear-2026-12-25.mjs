@@ -4,7 +4,7 @@ const F = 'src/data/products.json', P = JSON.parse(fs.readFileSync(F, 'utf8')), 
 const N = { 'thule-easyfold-xt-2-hitch-rack': [600, 1000], 'hiplok-d1000': [200, 300], 'garmin-edge-power-mount-charging-pack': [90, 180], 'leatt-youth-3df-chest-protector': [150, 252], 'bosch-powertube-750wh-battery': [900, 1050], 'stans-notubes-flow-mk4-wheelset': [650, 995], 'kryptonite-ny-fahgettaboudit-chain': [140, 168], 'leatt-3df-50-chest-protector': [180, 219], 'universal-48v-commuter-ebike-battery': [450, 600] };
 for (const [s, [a, b]] of Object.entries(N)) {
   const p = P.find(x => x.slug === s); if (!p || p.price !== a) { errs.push(s); continue; } p.price = b;
-  const re = new RegExp('\\$' + a + '(?![\\d,])', 'g'), to = '$' + b.toLocaleString('en-US'); let n = 0;
+  const re = new RegExp('\\$' + a + '(?!\\d|,\\d)', 'g'), to = '$' + b.toLocaleString('en-US'); let n = 0;
   const fix = t => t.replace(re, () => (n++, to)); p.description = fix(p.description); p.fullDescription = fix(p.fullDescription); p.faqs.forEach(f => { f.a = fix(f.a); });
   if (!n) errs.push(s + ' no text'); console.log(s, to, n);
 }

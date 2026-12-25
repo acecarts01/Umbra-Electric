@@ -370,3 +370,7 @@ US prices seen that differ a lot from ours: Hiplok D1000 $300-345 (ours $200), T
 
 - topeak-mtx-trunk-bag-rack: sold as bag and rack, photo shows the bag only.
 - universal-48v-2a-smart-charger: photo carries an ADDMOTOR logo.
+
+### Gear prices approved 2026-12-25 (`scripts/reprice-gear-2026-12-25.mjs`)
+
+Low end of the ranges above: Thule EasyFold XT 2 $1,000, Hiplok D1000 $300, Garmin charging pack $180, Leatt Youth $252, Bosch PowerTube 750 $1,050, Stan's Flow MK4 $995, Kryptonite 1415 $168, Leatt ReaFlex $219, Grin 48V battery $600. Owner confirmed the Topeak set includes the rack. Still open: Reserve gravel wheelset model.
