@@ -391,3 +391,4 @@ Low end of the ranges above: Thule EasyFold XT 2 $1,000, Hiplok D1000 $300, Garm
 - Rush/Cty Step-Thru $3,800 -> $2,999. Both prices are from serial1.com, 2026-12-25.
 - Rush/Cty stays $3,800: Serial 1's store no longer lists that version.
 - Commuter category is now 28 bikes, median $2,149. Catalog is 120 bikes and 40 gear items.
+- Owner confirmed MOSH/CTY $2,499 and Rush/Cty Step-Thru $2,999, and set the Rush/Cty to $2,900 (`scripts/reprice-rush-cty.mjs`).

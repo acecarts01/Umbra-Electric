@@ -144,7 +144,7 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - no-tags-field
 
-### serial-1-vs-trek-allant (1533 words)
+### serial-1-vs-trek-allant (1529 words)
 
 - no-tags-field
 
