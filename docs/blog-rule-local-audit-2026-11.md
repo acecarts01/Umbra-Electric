@@ -2,55 +2,15 @@
 
 Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Checks everything verifiable from `src/data/posts.json` and the blog page template alone. Does **not** verify live link health, YouTube oEmbed status, or Semrush volume/KD/intent for any keyword -- those need a live pass and are listed separately below.
 
-**34/86 posts have zero locally-detectable issues.**
+**44/86 posts have zero locally-detectable issues.**
 
 ## Issue frequency
 
-- **52** posts: `no-tags-field`
+- **42** posts: `no-tags-field`
 - **16** posts: `keyword-not-in-title`
 - **2** posts: `primary-keyword-collides-with-product-or-category`
 
 ## Per-post detail
-
-### best-electric-dirt-bike-brands-compared (1500 words)
-
-- no-tags-field
-
-### electric-dirt-bike-weight-rider-fit-guide (1510 words)
-
-- no-tags-field
-
-### zero-xb-vs-xe (1500 words)
-
-- no-tags-field
-
-### zero-xe-vs-fx (1500 words)
-
-- no-tags-field
-
-### yeti-160e-c2-vs-c3 (1500 words)
-
-- no-tags-field
-
-### santa-cruz-heckler-sl-vs-bullit (1500 words)
-
-- no-tags-field
-
-### santa-cruz-heckler-sl-vs-specialized-turbo-levo-sl (1500 words)
-
-- no-tags-field
-
-### pivot-shuttle-vs-yeti-160e (1500 words)
-
-- no-tags-field
-
-### cannondale-moterra-neo-vs-trek-rail (1512 words)
-
-- no-tags-field
-
-### trek-rail-7-vs-powerfly-fs-9-9 (1553 words)
-
-- no-tags-field
 
 ### carbon-vs-alloy-electric-mountain-bikes (1542 words)
 
