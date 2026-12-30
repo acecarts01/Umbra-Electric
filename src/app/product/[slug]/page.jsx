@@ -70,11 +70,11 @@ function productTitleTag(name) {
 // of how long a given product name is -- try the fullest phrasing first and
 // fall back to progressively shorter ones only when the name pushes it over.
 function productMetaDescription(p) {
-  const full = `${p.name} for sale — ${fmtPrice(p.price)}. ${p.categoryName} from ${p.brand} at ${SITE.name}, with worldwide shipping and a 10% crypto discount.`;
+  const full = `${p.name} for sale — ${fmtPrice(p.price)}. ${p.categoryName} from ${p.brand} at ${SITE.name}, with US shipping and a 10% crypto discount.`;
   if (full.length <= 160) return full;
-  const medium = `${p.name} for sale — ${fmtPrice(p.price)}. ${p.categoryName} from ${p.brand} at ${SITE.name}. Worldwide shipping, 10% crypto discount.`;
+  const medium = `${p.name} for sale — ${fmtPrice(p.price)}. ${p.categoryName} from ${p.brand} at ${SITE.name}. US shipping, 10% crypto discount.`;
   if (medium.length <= 160) return medium;
-  return `${p.name} for sale — ${fmtPrice(p.price)}. ${p.categoryName} from ${p.brand}. Worldwide shipping, 10% crypto discount.`;
+  return `${p.name} for sale — ${fmtPrice(p.price)}. ${p.categoryName} from ${p.brand}. US shipping, 10% crypto discount.`;
 }
 
 export async function generateMetadata({ params }) {

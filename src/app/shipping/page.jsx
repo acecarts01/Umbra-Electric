@@ -2,8 +2,8 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import { SITE, absUrl, fmtPrice } from '@/config/site';
 
 export const metadata = {
-  title: 'Electric Bike Shipping — USA, Europe & Worldwide',
-  description: `${SITE.name} electric bike shipping rates, processing times and delivery information for the United States, Europe and worldwide.`,
+  title: 'Electric Bike Shipping in the USA',
+  description: `${SITE.name} electric bike shipping rates, processing times and delivery information for riders in the United States.`,
   alternates: { canonical: absUrl('/shipping/') },
 };
 

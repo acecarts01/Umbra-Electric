@@ -50,7 +50,7 @@ export default function ReservationPage() {
     name: 'Electric Bike Reservation',
     serviceType: 'Bike reservation deposit',
     provider: { '@type': 'Organization', name: SITE.name, url: absUrl('/') },
-    areaServed: SITE.areaServed,
+    areaServed: { '@type': 'Country', name: 'United States' },
     description: metadata.description,
     url: absUrl('/reservation/'),
     keywords: [PRIMARY_KEYWORD, ...SUPPORTING_KEYWORDS].join(', '),

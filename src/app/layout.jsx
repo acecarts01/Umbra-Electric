@@ -15,7 +15,7 @@ const fraunces = Fraunces({ subsets: ['latin'], weight: ['500', '600'], variable
 const inter = Inter({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-inter', display: 'swap' });
 
 const DEFAULT_DESCRIPTION =
-  'Premium electric dirt bikes, e-motos & e-bikes for adults and kids. Curated flagship brands and worldwide shipping from Umbra Electric.';
+  'Premium electric dirt bikes, e-motos & e-bikes for adults and kids. Curated flagship brands and US shipping from Umbra Electric.';
 
 export const metadata = {
   metadataBase: new URL(absUrl('/')),
@@ -54,7 +54,7 @@ export default function RootLayout({ children }) {
     foundingDate: SITE.founded,
     foundingLocation: { '@type': 'Place', name: SITE.hqPlace },
     address: { '@type': 'PostalAddress', addressLocality: SITE.hqCity, addressRegion: SITE.hqRegion, addressCountry: SITE.hqCountry },
-    areaServed: SITE.areaServed,
+    areaServed: { '@type': 'Country', name: 'United States' },
     taxID: SITE.taxpayerNumber,
     identifier: [
       { '@type': 'PropertyValue', propertyID: 'Texas Comptroller Taxpayer Number', value: SITE.taxpayerNumber },
@@ -90,7 +90,7 @@ export default function RootLayout({ children }) {
   };
 
   return (
-    <html lang="en" className={`${fraunces.variable} ${inter.variable}`}>
+    <html lang="en-US" className={`${fraunces.variable} ${inter.variable}`}>
       <body>
         <a className="skip-link" href="#main">
           Skip to content

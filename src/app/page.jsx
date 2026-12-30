@@ -13,12 +13,12 @@ import { SITE, PRODUCTS, POSTS, FAQS, REVIEWS, REVIEW_STATS, getProduct, absUrl 
 export const metadata = {
   title: `${SITE.name} — Premium Electric Dirt Bikes & E-Bikes`,
   description:
-    'Premium electric dirt bikes, e-motos & e-bikes for adults and kids. Curated flagship brands and worldwide shipping from Umbra Electric.',
+    'Premium electric dirt bikes, e-motos & e-bikes for adults and kids. Curated flagship brands and US shipping from Umbra Electric.',
   alternates: { canonical: absUrl('/') },
   openGraph: {
     type: 'website',
     title: `${SITE.name} — Premium Electric Dirt Bikes & E-Bikes`,
-    description: 'Premium electric dirt bikes, e-motos & e-bikes for adults and kids. Curated flagship brands and worldwide shipping.',
+    description: 'Premium electric dirt bikes, e-motos & e-bikes for adults and kids. Curated flagship brands and US shipping.',
     url: absUrl('/'),
     siteName: SITE.name,
     locale: SITE.locale,

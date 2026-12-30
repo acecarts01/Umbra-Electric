@@ -6,7 +6,7 @@ import { SITE, PRODUCTS, absUrl } from '@/config/site';
 
 export const metadata = {
   title: 'Shop All Electric Dirt Bikes & E-Bikes',
-  description: `Browse all ${PRODUCTS.length} premium electric dirt bikes, e-motos and e-bikes at ${SITE.name}. Worldwide shipping.`,
+  description: `Browse all ${PRODUCTS.length} premium electric dirt bikes, e-motos and e-bikes at ${SITE.name}. US shipping.`,
   alternates: { canonical: absUrl('/shop/') },
 };
 
