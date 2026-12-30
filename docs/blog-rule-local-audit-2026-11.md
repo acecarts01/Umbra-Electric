@@ -2,55 +2,15 @@
 
 Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Checks everything verifiable from `src/data/posts.json` and the blog page template alone. Does **not** verify live link health, YouTube oEmbed status, or Semrush volume/KD/intent for any keyword -- those need a live pass and are listed separately below.
 
-**44/86 posts have zero locally-detectable issues.**
+**54/86 posts have zero locally-detectable issues.**
 
 ## Issue frequency
 
-- **42** posts: `no-tags-field`
+- **32** posts: `no-tags-field`
 - **16** posts: `keyword-not-in-title`
 - **2** posts: `primary-keyword-collides-with-product-or-category`
 
 ## Per-post detail
-
-### carbon-vs-alloy-electric-mountain-bikes (1542 words)
-
-- no-tags-field
-
-### specialized-turbo-creo-sl-comp-carbon-vs-expert-evo (1500 words)
-
-- no-tags-field
-
-### rad-power-bikes-vs-aventon (1534 words)
-
-- no-tags-field
-
-### serial-1-vs-trek-allant (1529 words)
-
-- no-tags-field
-
-### electric-commuter-vs-folding-ebike (1500 words)
-
-- no-tags-field
-
-### electric-fat-tire-bikes-for-snow-and-sand (1527 words)
-
-- no-tags-field
-
-### kids-electric-dirt-bike-buying-guide-by-age (1543 words)
-
-- no-tags-field
-
-### best-electric-dirt-bikes-under-5000 (1531 words)
-
-- no-tags-field
-
-### best-premium-electric-dirt-bikes-over-10000 (1501 words)
-
-- no-tags-field
-
-### best-electric-mountain-bikes-under-8000 (1506 words)
-
-- no-tags-field
 
 ### best-electric-gravel-road-bikes-under-6000 (1505 words)
 

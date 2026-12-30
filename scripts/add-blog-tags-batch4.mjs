@@ -1,0 +1,23 @@
+// Tags from live Semrush Keyword Magic Tool pulls (US database), 2026-12-30.
+import fs from 'node:fs';
+const FILE = new URL('../src/data/posts.json', import.meta.url);
+const TAGS = {
+  'carbon-vs-alloy-electric-mountain-bikes': ['aluminum vs carbon mountain bike', 'carbon vs aluminum mountain bike', 'aluminum vs carbon fiber mountain bike', 'aluminum vs carbon mountain bike frame', 'carbon fiber mountain bikes vs aluminum', 'carbon fiber vs aluminum mountain bike', 'carbon frame vs aluminum mountain bike', 'carbon vs aluminum mountain bike durability', 'carbon vs aluminum mountain bike frame weight', 'full suspension mountain bike carbon vs aluminum'],
+  'specialized-turbo-creo-sl-comp-carbon-vs-expert-evo': ['specialized turbo creo sl', 'specialized turbo creo sl comp carbon', 'specialized turbo creo sl comp carbon evo', 'specialized turbo creo sl expert', 'specialized turbo creo sl comp e5', 'turbo creo sl', '2021 specialized turbo creo sl comp carbon evo', '2023 specialized turbo creo sl comp carbon', 'creo sl turbo', 'creo turbo sl'],
+  'rad-power-bikes-vs-aventon': ['aventon vs rad power', 'rad power vs aventon', 'rad power bike vs aventon', 'rad power bikes vs aventon', 'aventon vs rad power bikes', 'aventon vs rad power reddit', 'rad power bikes vs aventon electric bike comparison', 'rad power bikes vs aventon vs lectric 2026 comparison', 'rad power bikes vs aventon vs lectric reviews 2026', 'rad vs aventon folding ebike'],
+  'serial-1-vs-trek-allant': ['serial 1 ebike', 'harley davidson serial 1 ebike', 'serial 1 ebike price', 'serial 1 ebike review', 'serial 1 rush cty speed ebike', 'trek allant', 'trek allant+', 'trek allant+ 7s', 'trek allant+ 8s', 'trek allant+ 9.9s'],
+  'electric-commuter-vs-folding-ebike': ['folding commuter ebike', 'folding ebike vs normal ebike', 'folding commuter ebike for sale', 'eb7 elite commuter folding ebike', 'ebike commute 36v electric folding bike', 'fiido x if design award-winning folding commute ebike', 'gotrax vs lectric folding ebike', 'rad vs aventon folding ebike', 'velotric fold 1 ebike vs fold plus', 'folding ebike fat tire rad mini vs best'],
+  'electric-fat-tire-bikes-for-snow-and-sand': ['fat tire ebike for snow', 'fat tire ebike in snow', 'fat tire ebike snow', 'best fat tire ebike for snow', 'are fat tire ebikes good in snow', 'best ebike for beach sand', 'best ebike for sand', 'ebike for beach sand', 'ebike for sand', 'best fat ebike tires for sand'],
+  'kids-electric-dirt-bike-buying-guide-by-age': ['electric dirt bike for 12 year old', 'electric dirt bike for 10 year old', 'electric dirt bikes for 8 year olds', 'electric dirt bikes for 11 year olds', 'best electric dirt bike for 10 year old', 'best electric dirt bike for 12 year old', 'electric dirt bikes for 13 year olds', 'electric dirt bike for 7 year old', 'electric dirt bike for 14 year old boy', 'electric dirt bikes for 12 year olds'],
+  'best-electric-dirt-bikes-under-5000': ['best electric dirt bike under $5000', 'best electric dirt bike under 5000', 'electric dirt bike under $5000', 'electric dirt bike under 5000', 'best electric dirt bikes under $5000', 'best electric dirt bikes under $5000 2026', 'best electric dirt bike under $5000 2026', 'best electric dirt bike for adults', 'best electric dirt bikes for adults', 'best electric dirt bike for adults under $3000'],
+  'best-premium-electric-dirt-bikes-over-10000': ['high performance electric dirt bike', 'high performance electric dirt bikes', 'best high performance electric dirt bikes 2026', 'fastest electric dirt bike', 'fastest electric dirt bikes', 'what is the fastest electric dirt bike', 'fastest electric dirt bike for adults', 'fastest electric dirt bike in the world', 'best electric dirt bike for adults 2026', 'best full size electric dirt bike for adults'],
+  'best-electric-mountain-bikes-under-8000': ['best electric mountain bike', 'best electric mountain bikes', 'best electric mountain bikes 2026', 'best electric mountain bike for the money', 'best full suspension electric mountain bike', 'best electric mountain bike under $5000', 'best electric mountain bike under $4000', 'best electric mountain bike under $3000', 'best full suspension electric mountain bike under $3000', 'best mountain electric bike'],
+};
+const posts = JSON.parse(fs.readFileSync(FILE, 'utf8'));
+for (const [slug, tags] of Object.entries(TAGS)) {
+  const p = posts.find((x) => x.slug === slug);
+  if (!p || p.tags || new Set(tags).size !== 10) throw new Error(`bad entry ${slug}`);
+  p.tags = tags;
+}
+fs.writeFileSync(FILE, JSON.stringify(posts, null, 2) + '\n');
+console.log('tagged', Object.keys(TAGS).length);
