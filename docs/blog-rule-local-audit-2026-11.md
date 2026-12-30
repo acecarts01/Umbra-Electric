@@ -2,86 +2,12 @@
 
 Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Checks everything verifiable from `src/data/posts.json` and the blog page template alone. Does **not** verify live link health, YouTube oEmbed status, or Semrush volume/KD/intent for any keyword -- those need a live pass and are listed separately below.
 
-**68/86 posts have zero locally-detectable issues.**
+**86/86 posts have zero locally-detectable issues.**
 
 ## Issue frequency
 
-- **16** posts: `keyword-not-in-title`
-- **2** posts: `primary-keyword-collides-with-product-or-category`
 
 ## Per-post detail
-
-### best-step-through-electric-bikes-for-comfort (1500 words)
-
-- primary-keyword-collides-with-product-or-category
-
-### best-sur-ron-talaria-alternatives-under-5000 (1577 words)
-
-- primary-keyword-collides-with-product-or-category
-
-### why-electric-dirt-bikes-are-quieter-and-why-that-matters (1519 words)
-
-- keyword-not-in-title
-
-### how-much-weight-can-an-electric-dirt-bike-actually-carry (1508 words)
-
-- keyword-not-in-title
-
-### off-road-gear-guide-what-actually-protects-you (1524 words)
-
-- keyword-not-in-title
-
-### ebike-theft-prevention-the-locks-that-actually-work (1500 words)
-
-- keyword-not-in-title
-
-### night-riding-lighting-guide-for-electric-bikes (1510 words)
-
-- keyword-not-in-title
-
-### battery-replacement-and-upgrade-guide-for-electric-bikes (1513 words)
-
-- keyword-not-in-title
-
-### off-grid-charging-how-to-charge-an-electric-bike-anywhere (1503 words)
-
-- keyword-not-in-title
-
-### riding-gear-by-season-what-changes-and-what-doesnt (1500 words)
-
-- keyword-not-in-title
-
-### commuter-ebike-vs-electric-dirt-bike-which-one-actually-fits-you (1516 words)
-
-- keyword-not-in-title
-
-### youth-to-adult-crossover-bikes-when-your-kid-outgrows-the-starter-model (1525 words)
-
-- keyword-not-in-title
-
-### gps-and-ride-tracking-for-electric-bikes-worth-it-or-not (1501 words)
-
-- keyword-not-in-title
-
-### new-for-2026-whats-actually-different-on-this-years-models (1500 words)
-
-- keyword-not-in-title
-
-### high-voltage-explained-what-72v-actually-means-for-riders (1500 words)
-
-- keyword-not-in-title
-
-### electric-dirt-bike-weight-capacity-and-suspension-setup (1532 words)
-
-- keyword-not-in-title
-
-### entry-level-electric-dirt-bikes-what-separates-the-good-ones (1524 words)
-
-- keyword-not-in-title
-
-### sur-ron-alternatives-what-youre-actually-trading-off (1532 words)
-
-- keyword-not-in-title
 
 
 ## Not locally verifiable (needs a live pass per post)
