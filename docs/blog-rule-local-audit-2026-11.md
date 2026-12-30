@@ -7,7 +7,6 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 ## Issue frequency
 
 - **16** posts: `keyword-not-in-title`
-- **12** posts: `no-tags-field`
 - **2** posts: `primary-keyword-collides-with-product-or-category`
 
 ## Per-post detail
@@ -38,62 +37,50 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 ### night-riding-lighting-guide-for-electric-bikes (1510 words)
 
-- no-tags-field
 - keyword-not-in-title
 
 ### battery-replacement-and-upgrade-guide-for-electric-bikes (1513 words)
 
-- no-tags-field
 - keyword-not-in-title
 
 ### off-grid-charging-how-to-charge-an-electric-bike-anywhere (1503 words)
 
-- no-tags-field
 - keyword-not-in-title
 
 ### riding-gear-by-season-what-changes-and-what-doesnt (1500 words)
 
-- no-tags-field
 - keyword-not-in-title
 
 ### commuter-ebike-vs-electric-dirt-bike-which-one-actually-fits-you (1516 words)
 
-- no-tags-field
 - keyword-not-in-title
 
 ### youth-to-adult-crossover-bikes-when-your-kid-outgrows-the-starter-model (1525 words)
 
-- no-tags-field
 - keyword-not-in-title
 
 ### gps-and-ride-tracking-for-electric-bikes-worth-it-or-not (1501 words)
 
-- no-tags-field
 - keyword-not-in-title
 
 ### new-for-2026-whats-actually-different-on-this-years-models (1500 words)
 
-- no-tags-field
 - keyword-not-in-title
 
 ### high-voltage-explained-what-72v-actually-means-for-riders (1500 words)
 
-- no-tags-field
 - keyword-not-in-title
 
 ### electric-dirt-bike-weight-capacity-and-suspension-setup (1532 words)
 
-- no-tags-field
 - keyword-not-in-title
 
 ### entry-level-electric-dirt-bikes-what-separates-the-good-ones (1524 words)
 
-- no-tags-field
 - keyword-not-in-title
 
 ### sur-ron-alternatives-what-youre-actually-trading-off (1532 words)
 
-- no-tags-field
 - keyword-not-in-title
 
 

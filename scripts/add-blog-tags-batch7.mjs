@@ -1,0 +1,25 @@
+// Tags from live Semrush Keyword Magic Tool pulls (US database), 2026-12-30.
+import fs from 'node:fs';
+const FILE = new URL('../src/data/posts.json', import.meta.url);
+const TAGS = {
+  'night-riding-lighting-guide-for-electric-bikes': ['ebike lights', 'ebike light', 'ebike light bar', 'ebike brake light', 'best ebike light', 'best ebike lights', 'best ebike front light', 'best ebike bike lights', 'best front and rear lights for ebike', 'best led front and rear lights for ebike'],
+  'battery-replacement-and-upgrade-guide-for-electric-bikes': ['ebike battery replacement', 'replacement battery for ebike', 'ebike replacement battery', 'ebike replacement batteries', 'replacement ebike battery', 'ebike battery key replacement', 'ebike battery lock replacement', 'lectric ebike battery replacement', 'aventon ebike battery replacement', 'how to extend ebike battery life'],
+  'off-grid-charging-how-to-charge-an-electric-bike-anywhere': ['ebike solar charger', 'solar charger for ebike', 'solar ebike charger', '48v ebike solar charger', 'best ebike solar charger', 'can i charge my ebike with a solar panel', 'can you charge an ebike with a solar panel', 'can you charge an ebike with solar', 'charge ebike with solar panel', 'charging an ebike with solar'],
+  'riding-gear-by-season-what-changes-and-what-doesnt': ['winter dirt bike gear', 'dirt bike winter gear', 'winter dirt bike riding gear', 'dirt bike riding gear', 'riding gear dirt bike', 'trail riding gear dirt bike', 'dirt bike riding gear combo', 'womens dirt bike riding gear', 'youth dirt bike riding gear', 'mens dirt bike riding gear'],
+  'commuter-ebike-vs-electric-dirt-bike-which-one-actually-fits-you': ['dirt bike vs ebike', 'ebike vs dirt bike', 'ebike vs electric dirt bike', 'electric dirt bike vs ebike', 'commuter ebike', 'best commuter ebike', 'best ebike for commuting', 'ebike for commuting', 'commuting ebike', 'ebike for city commute'],
+  'youth-to-adult-crossover-bikes-when-your-kid-outgrows-the-starter-model': ['youth electric dirt bike', 'youth electric dirt bikes', 'electric dirt bikes for youth', 'best youth electric dirt bike', 'electric dirt bike youth', 'electric youth dirt bike', 'electric dirt bike for youth', 'surron light bee youth electric dirt bike', 'electric dirt bikes for 13 year olds', 'electric dirt bike for 14 year old boy'],
+  'gps-and-ride-tracking-for-electric-bikes-worth-it-or-not': ['gps tracker for ebike', 'ebike gps tracker', 'best ebike gps tracker', 'best gps tracker for ebike', 'best gps tracker for ebikes', 'gps tracker ebike', 'gps tracker for ebikes', 'ebike tracker gps', 'ebike with gps tracker', 'do ebikes have gps tracking'],
+  'new-for-2026-whats-actually-different-on-this-years-models': ['best electric dirt bikes 2026', 'best electric dirt bike 2026', 'best electric dirt bike for adults 2026', '2026 electric dirt bikes', 'top electric dirt bikes 2026', '2026 electric dirt bike', 'electric dirt bike 2026', 'new electric dirt bikes 2026', 'electric dirt bike reviews 2026', 'stark varg electric dirt bike price 2026'],
+  'high-voltage-explained-what-72v-actually-means-for-riders': ['72v electric dirt bike', '72v electric dirt bikes', 'electric dirt bike 72v', 'electric dirt bikes 72v', 'cheap 72v electric dirt bike', '72v ebike', '72v ebike battery', '72v battery for ebike', 'ebike battery 72v', 'ebike 72v'],
+  'electric-dirt-bike-weight-capacity-and-suspension-setup': ['dirt bike suspension setup', 'how to setup dirt bike suspension', 'how to setup dirt bike suspension for my weight', 'how to setup dirt bike suspension for enduro', 'dirt bike front suspension setup', 'dirt bike rear suspension setup', 'dirt bike suspension sag setup', 'dirt bike suspension setup for trail riding', 'dirt bike suspension setup for woods', 'dirt bike suspension setup for sand'],
+  'entry-level-electric-dirt-bikes-what-separates-the-good-ones': ['electric dirt bike for beginners', 'electric dirt bikes for beginners', 'best beginner electric dirt bike', 'best electric dirt bike for beginners', 'best electric dirt bikes for beginners', 'beginner electric dirt bike', 'what is the best electric dirt bike for beginners', 'what is the best beginner electric dirt bike', 'safest electric dirt bike for beginners', 'beginner electric dirt bike for kids'],
+  'sur-ron-alternatives-what-youre-actually-trading-off': ['surron vs talaria', 'talaria vs surron', 'surron alternatives', 'surron alternative', 'best surron alternatives', 'cheaper alternative to surron', 'surron light bee vs talaria', 'surron light bee vs talaria sting', 'surron e bike vs talaria', 'surron lbx vs talaria x3'],
+};
+const posts = JSON.parse(fs.readFileSync(FILE, 'utf8'));
+for (const [slug, tags] of Object.entries(TAGS)) {
+  const p = posts.find((x) => x.slug === slug);
+  if (!p || p.tags || new Set(tags).size !== 10) throw new Error(`bad entry ${slug}`);
+  p.tags = tags;
+}
+fs.writeFileSync(FILE, JSON.stringify(posts, null, 2) + '\n');
+console.log('tagged', Object.keys(TAGS).length);
