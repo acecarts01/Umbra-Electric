@@ -2,57 +2,23 @@
 
 Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Checks everything verifiable from `src/data/posts.json` and the blog page template alone. Does **not** verify live link health, YouTube oEmbed status, or Semrush volume/KD/intent for any keyword -- those need a live pass and are listed separately below.
 
-**54/86 posts have zero locally-detectable issues.**
+**62/86 posts have zero locally-detectable issues.**
 
 ## Issue frequency
 
-- **32** posts: `no-tags-field`
+- **22** posts: `no-tags-field`
 - **16** posts: `keyword-not-in-title`
 - **2** posts: `primary-keyword-collides-with-product-or-category`
 
 ## Per-post detail
 
-### best-electric-gravel-road-bikes-under-6000 (1505 words)
-
-- no-tags-field
-
-### best-electric-commuter-bikes-under-2000 (1510 words)
-
-- no-tags-field
-
 ### best-step-through-electric-bikes-for-comfort (1500 words)
 
-- no-tags-field
 - primary-keyword-collides-with-product-or-category
-
-### best-fat-tire-electric-bikes-under-2000 (1523 words)
-
-- no-tags-field
-
-### best-folding-electric-bikes-under-1500 (1528 words)
-
-- no-tags-field
 
 ### best-sur-ron-talaria-alternatives-under-5000 (1577 words)
 
-- no-tags-field
 - primary-keyword-collides-with-product-or-category
-
-### how-the-reservation-deposit-works (1620 words)
-
-- no-tags-field
-
-### how-to-buy-an-electric-dirt-bike-online-ordering-guide (1509 words)
-
-- no-tags-field
-
-### best-kids-electric-dirt-bikes-under-2000 (1627 words)
-
-- no-tags-field
-
-### best-kids-electric-bikes-under-1500 (1517 words)
-
-- no-tags-field
 
 ### best-electric-dirt-bikes-for-farm-ranch-trail-work (1553 words)
 
