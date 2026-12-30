@@ -2,55 +2,15 @@
 
 Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Checks everything verifiable from `src/data/posts.json` and the blog page template alone. Does **not** verify live link health, YouTube oEmbed status, or Semrush volume/KD/intent for any keyword -- those need a live pass and are listed separately below.
 
-**14/86 posts have zero locally-detectable issues.**
+**24/86 posts have zero locally-detectable issues.**
 
 ## Issue frequency
 
-- **72** posts: `no-tags-field`
+- **62** posts: `no-tags-field`
 - **16** posts: `keyword-not-in-title`
 - **2** posts: `primary-keyword-collides-with-product-or-category`
 
 ## Per-post detail
-
-### how-much-does-it-cost-to-charge-an-ebike (1501 words)
-
-- no-tags-field
-
-### how-to-transport-an-electric-dirt-bike (1500 words)
-
-- no-tags-field
-
-### cold-weather-riding-tips-electric-bikes (1516 words)
-
-- no-tags-field
-
-### choosing-the-right-size-electric-mountain-bike (1518 words)
-
-- no-tags-field
-
-### fat-tire-vs-standard-ebike (1523 words)
-
-- no-tags-field
-
-### folding-ebike-buyers-guide (1521 words)
-
-- no-tags-field
-
-### e-bike-vs-electric-dirt-bike-difference (1543 words)
-
-- no-tags-field
-
-### throttle-emotos-vs-pedal-assist-emtbs (1541 words)
-
-- no-tags-field
-
-### how-fast-do-electric-dirt-bikes-go (1518 words)
-
-- no-tags-field
-
-### electric-dirt-bike-motor-types-explained (1501 words)
-
-- no-tags-field
 
 ### electric-dirt-bike-watt-hours-explained (1508 words)
 
