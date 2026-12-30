@@ -2,12 +2,12 @@
 
 Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Checks everything verifiable from `src/data/posts.json` and the blog page template alone. Does **not** verify live link health, YouTube oEmbed status, or Semrush volume/KD/intent for any keyword -- those need a live pass and are listed separately below.
 
-**62/86 posts have zero locally-detectable issues.**
+**68/86 posts have zero locally-detectable issues.**
 
 ## Issue frequency
 
-- **22** posts: `no-tags-field`
 - **16** posts: `keyword-not-in-title`
+- **12** posts: `no-tags-field`
 - **2** posts: `primary-keyword-collides-with-product-or-category`
 
 ## Per-post detail
@@ -20,48 +20,20 @@ Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Chec
 
 - primary-keyword-collides-with-product-or-category
 
-### best-electric-dirt-bikes-for-farm-ranch-trail-work (1553 words)
-
-- no-tags-field
-
-### stark-varg-vs-ktm-freeride-e-xc (1513 words)
-
-- no-tags-field
-
-### electric-dirt-bike-battery-warranty-and-degradation-explained (1512 words)
-
-- no-tags-field
-
-### electric-dirt-bike-resale-value-what-actually-holds-up (1500 words)
-
-- no-tags-field
-
 ### why-electric-dirt-bikes-are-quieter-and-why-that-matters (1519 words)
 
-- no-tags-field
 - keyword-not-in-title
 
 ### how-much-weight-can-an-electric-dirt-bike-actually-carry (1508 words)
 
-- no-tags-field
 - keyword-not-in-title
 
 ### off-road-gear-guide-what-actually-protects-you (1524 words)
 
-- no-tags-field
 - keyword-not-in-title
-
-### electric-dirt-bike-insurance-what-riders-get-wrong (1508 words)
-
-- no-tags-field
-
-### street-legal-electric-motorcycles-vs-off-road-only-models (1506 words)
-
-- no-tags-field
 
 ### ebike-theft-prevention-the-locks-that-actually-work (1500 words)
 
-- no-tags-field
 - keyword-not-in-title
 
 ### night-riding-lighting-guide-for-electric-bikes (1510 words)
