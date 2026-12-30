@@ -2,55 +2,15 @@
 
 Local (repo-only) audit of all 86 blog posts against the `blog-post` skill. Checks everything verifiable from `src/data/posts.json` and the blog page template alone. Does **not** verify live link health, YouTube oEmbed status, or Semrush volume/KD/intent for any keyword -- those need a live pass and are listed separately below.
 
-**24/86 posts have zero locally-detectable issues.**
+**34/86 posts have zero locally-detectable issues.**
 
 ## Issue frequency
 
-- **62** posts: `no-tags-field`
+- **52** posts: `no-tags-field`
 - **16** posts: `keyword-not-in-title`
 - **2** posts: `primary-keyword-collides-with-product-or-category`
 
 ## Per-post detail
-
-### electric-dirt-bike-watt-hours-explained (1508 words)
-
-- no-tags-field
-
-### how-to-ride-an-electric-dirt-bike-beginners-guide (1500 words)
-
-- no-tags-field
-
-### why-electric-dirt-bikes-are-quiet (1502 words)
-
-- no-tags-field
-
-### sur-ron-light-bee-x-vs-ultra-bee (1501 words)
-
-- no-tags-field
-
-### sur-ron-ultra-bee-vs-storm-bee (1504 words)
-
-- no-tags-field
-
-### talaria-sting-mx3-vs-sting-r-mx4 (1527 words)
-
-- no-tags-field
-
-### talaria-sting-r-mx4-vs-komodo (1519 words)
-
-- no-tags-field
-
-### segway-xaber-300-vs-talaria (1502 words)
-
-- no-tags-field
-
-### stark-varg-vs-varg-ex (1500 words)
-
-- no-tags-field
-
-### ktm-freeride-e-xc-vs-e-sm (1501 words)
-
-- no-tags-field
 
 ### best-electric-dirt-bike-brands-compared (1500 words)
 
