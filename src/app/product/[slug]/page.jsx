@@ -171,7 +171,6 @@ export default async function ProductPage({ params }) {
               <h1>{p.name}</h1>
               <div className="price">{fmtPrice(p.price)}</div>
               <p className="instock">✓ In stock · Ships United States, Europe &amp; Worldwide</p>
-              <p className="muted">{p.fullDescription}</p>
               <ProductBuyRow slug={p.slug} name={p.name} price={p.price} />
               <a className="btn-ghost btn-block" href="/reservation/">
                 Reserve with a 20% deposit →
@@ -191,6 +190,7 @@ export default async function ProductPage({ params }) {
                   local OHV laws before riding.
                 </div>
               )}
+              <p className="muted">{p.fullDescription}</p>
             </div>
           </div>
 

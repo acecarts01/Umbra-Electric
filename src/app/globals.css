@@ -392,6 +392,7 @@ button{font-family:inherit}
 /* ===== responsive ===== */
 @media(max-width:960px){
   .pd{grid-template-columns:1fr} .split{grid-template-columns:1fr}
+  .section:has(.pd){padding-top:1rem}
   .shop-wrap{grid-template-columns:1fr} .filters{position:static}
   .prod-grid{grid-template-columns:repeat(3,1fr)} .cat-grid{grid-template-columns:repeat(4,1fr)}
   .prod-grid.prod-grid-featured{grid-template-columns:repeat(4,1fr)}

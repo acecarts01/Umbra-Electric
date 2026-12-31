@@ -18,20 +18,16 @@ export function computeOrderTotals(items, { paymentMethod, orderType } = {}) {
   if (!resolved.length) return { error: 'No valid product slugs were provided.' };
 
   const subtotal = resolved.reduce((a, i) => a + i.lineTotal, 0);
-  const accessorySub = resolved.reduce((a, i) => a + (i.category === 'gear-accessories' ? i.lineTotal : 0), 0);
-  const bikeSub = subtotal - accessorySub;
-  const hasBundle = accessorySub > 0 && bikeSub > 0;
-  const bundleDiscount = hasBundle ? Math.round((bikeSub * SITE.bundleDiscountPct) / 100) : 0;
   const cryptoDiscount = paymentMethod === 'crypto' ? Math.round((subtotal * SITE.cryptoDiscountPct) / 100) : 0;
   const shipping = subtotal >= SITE.freeShipThreshold ? 0 : SITE.flatShip;
-  const total = subtotal - cryptoDiscount - bundleDiscount + shipping;
+  const total = subtotal - cryptoDiscount + shipping;
   const depositAmount = orderType === 'deposit' ? Math.round((total * SITE.reservationDepositPct) / 100) : null;
   const meetsMinimumOrder = subtotal >= SITE.minOrder;
 
   return {
     lines: resolved.map(({ slug, name, price, qty, lineTotal }) => ({ slug, name, price, qty, lineTotal })),
     unknownSlugs,
-    totals: { subtotal, bundleDiscount, cryptoDiscount, shipping, total, orderType: orderType === 'deposit' ? 'deposit' : 'full', depositAmount },
+    totals: { subtotal, cryptoDiscount, shipping, total, orderType: orderType === 'deposit' ? 'deposit' : 'full', depositAmount },
     meetsMinimumOrder,
   };
 }

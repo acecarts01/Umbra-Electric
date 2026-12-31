@@ -32,7 +32,6 @@
   "flatShip": 248,
   "cryptoDiscountPct": 10,
   "reservationDepositPct": 20,
-  "bundleDiscountPct": 5,
   "cryptoWallets": [
     { "coin": "Bitcoin", "ticker": "BTC", "network": "Bitcoin", "address": "bc1qdhgnlpctw37vg825eejkknurpm23a5lsthfdhg" },
     { "coin": "Ethereum", "ticker": "ETH", "network": "Ethereum (ERC-20)", "address": "0x2629c24d3720E5A24adBe7Bde4677334B559C36D" },
