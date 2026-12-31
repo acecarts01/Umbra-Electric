@@ -120,6 +120,11 @@ export default async function ProductPage({ params }) {
       price: String(p.price),
       availability: 'https://schema.org/InStock',
       seller: { '@type': 'Organization', name: SITE.name },
+      shippingDetails: {
+        '@type': 'OfferShippingDetails',
+        shippingRate: { '@type': 'MonetaryAmount', value: String(p.price >= SITE.freeShipThreshold ? 0 : SITE.flatShip), currency: SITE.currency },
+        shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'US' },
+      },
       hasMerchantReturnPolicy: {
         '@type': 'MerchantReturnPolicy',
         // GSC flagged "Invalid string length" here -- applicableCountry needs

@@ -30,5 +30,17 @@
   {
     "from": "/product/serial-1-mosh-cty-evo/",
     "to": "/product/serial-1-mosh-cty/"
+  },
+  {
+    "from": "/financing/",
+    "to": "/reservation/"
+  },
+  {
+    "from": "/finance-calculator/",
+    "to": "/reservation/"
+  },
+  {
+    "from": "/blog/how-to-finance-a-premium-electric-dirt-bike/",
+    "to": "/reservation/"
   }
 ]
